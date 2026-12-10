@@ -12,11 +12,13 @@
 \usepackage{newtxtext}
 \usepackage{newtxmath}
 \usepackage{tikz}
+\usepackage{xcolor}
 
 \usepackage[margin=1.5cm]{geometry}
 \usepackage{hyperref}
-\usetikzlibrary{arrows.meta, patterns, decorations.markings, decorations.pathreplacing}
-
+\usetikzlibrary{arrows.meta, patterns, decorations.markings, decorations.pathreplacing, positioning}
+\definecolor{blu}{RGB}{40,130,165}
+\definecolor{rosso}{RGB}{210,70,70}
 \tikzset{
     ->-/.style={decoration={markings, mark=at position #1 with \arrow{Stealth[length=2.5mm]}}, postaction={decorate}}
 }
@@ -1582,6 +1584,7 @@ $\begin{array}{l}
     y=(x+1)^3\\
     f^{-1}(x)=(x+1)^3
 \end{array}$
+
 \newpage
 \begin{thebibliography}{9}
 \bibitem{articolo1}
