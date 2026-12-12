@@ -15,6 +15,7 @@
 \usepackage{xcolor}
 \usepackage{accents}
 \usepackage{caption}
+\usepackage{graphicx}
 
 \usepackage[margin=1.5cm]{geometry}
 \usepackage{hyperref}
@@ -1945,6 +1946,302 @@ La funzione valore assoluto è costituita da due tratti lineari: una semiretta d
 	\end{minipage}
 \end{figure}
 
+\clearpage
+\subsection{Equazione generale della retta nel piano cartesiano}
+Una retta parallela all'asse delle ordinate è descritta da un'equazione della forma
+\begin{equation}
+	x=c, \qquad c\in\mathbb{R}.
+\end{equation}
+
+Analogamente, una retta parallela all'asse delle ascisse è descritta da un'equazione della forma
+\begin{equation}
+	y=c, \qquad c\in\mathbb{R}.
+\end{equation}
+
+In particolare, gli assi cartesiani rappresentano due casi speciali:
+\begin{itemize}
+	\item l'asse delle ordinate, la cui equazione è $x=0$;
+	\item l'asse delle ascisse, la cui equazione è $y=0$.
+\end{itemize} 
+\begin{prop}[Retta passante per l'origine]
+	Una retta $r$ passante per l'origine, distinta dall'asse delle ordinate, è rappresentata da un'equazione della forma
+	\begin{equation}
+		r:\ y=mx, \qquad m\in\R.
+	\end{equation}
+\end{prop}
+
+In particolare, le bisettrici dei quadranti sono rette passanti per l'origine e hanno rispettivamente equazioni:
+\begin{equation}
+	\begin{aligned}
+		y=x &\qquad \text{(bisettrice del I e III quadrante)},\\
+		y=-x &\qquad \text{(bisettrice del II e IV quadrante)}.
+	\end{aligned}
+\end{equation}
+\begin{prop}[Retta non parallela all'asse delle ordinate]
+	Ogni retta $r$ non parallela all'asse delle ordinate è rappresentata da un'equazione della forma
+	\begin{equation}
+		r:\ y=mx+q, \qquad m,q\in\R.
+	\end{equation}
+\end{prop}
+Una retta $r$ del piano cartesiano non parallela all'asse delle ordinate può essere espressa anche in forma implicita mediante un'equazione lineare del tipo
+\begin{equation}
+	r:\ ax+by+c=0, \qquad a,c\in\R,\ b\in\R\setminus\set{0}.
+\end{equation}
+\begin{figure}[htbp]
+	\centering
+	
+	% Prima immagine
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\begin{tikzpicture}[scale=0.85]
+			% Assi cartesiani
+			\draw[->] (-2.5,0) -- (2.5,0) node[right] {$x$};
+			\draw[->] (0,-2.5) -- (0,2.5) node[above] {$y$};
+			
+			% Retta x=c
+			\draw[blue, thick]
+			(1.3,-2.3) -- (1.3,2.3);
+			\node[blue] at (2.0,-0.85) {$x=c$};
+			
+			% Retta y=c
+			\draw[red, thick]
+			(-2.3,1.3) -- (2.3,1.3)
+			node[above right] {$y=c$};
+			
+			% Bisettrice y=x
+			\draw[green!50!black, thick, dashed]
+			(-2.2,-2.2) -- (2.2,2.2)
+			node[above right] {$y=x$};
+			
+			% Bisettrice y=-x
+			\draw[orange, thick, dashed]
+			(-2.2,2.2) -- (2.2,-2.2)
+			node[below right] {$y=-x$};
+			
+			% Origine
+			\node at (0.35,-0.55) {$O$};
+			
+		\end{tikzpicture}
+		\caption{Rette parallele agli assi e bisettrici.}
+		\label{fig:rette_particolari}
+	\end{minipage}
+	\hfill
+	% Seconda immagine
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\begin{tikzpicture}[scale=0.85]
+			% Assi cartesiani
+			\draw[->] (-2.5,0) -- (2.5,0) node[right] {$x$};
+			\draw[->] (0,-2.5) -- (0,2.5) node[above] {$y$};
+			
+			% Retta passante per l'origine
+			\draw[blue, thick]
+			(-2.2,-1.1) -- (2.2,1.1)
+			node[above right] {$y=mx$};
+			
+			% Retta in forma esplicita
+			\draw[red, thick]
+			(-2.2,-0.3) -- (2.2,1.9)
+			node[above right] {$y=mx+q$};
+			
+			% Forma implicita
+			\node[align=center] at (-1.5,-1.8)
+			{$ax+by+c=0$};
+			
+			% Origine
+			\node[below left=5pt] at (0,0) {$O$};
+		\end{tikzpicture}
+		\caption{Retta in forma esplicita e implicita.}
+		\label{fig:retta_generale}
+	\end{minipage}
+	
+\end{figure}
+\clearpage
+\subsection{Rette parallele e perpendicolari}
+\begin{teorema}[Condizione di parallelismo tra due rette]
+	Siano $r_1$ e $r_2$ due rette del piano cartesiano, di equazioni
+	\begin{equation}
+		r_1:\ y=m_1x+q_1,
+		\qquad
+		r_2:\ y=m_2x+q_2.
+	\end{equation}
+	Le due rette sono parallele se e solo se hanno lo stesso coefficiente angolare. In simboli:
+	\begin{equation}
+		r_1\parallel r_2 \iff m_1=m_2.
+	\end{equation}
+\end{teorema}
+
+\begin{proof}
+	Le rette $r_1$ e $r_2$ sono parallele se e solo se non hanno punti di intersezione oppure coincidono. Ciò equivale a dire che il sistema costituito dalle loro equazioni è impossibile oppure indeterminato:
+	\begin{equation}
+		\begin{cases}
+			m_1x-y=-q_1,\\
+			m_2x-y=-q_2.
+		\end{cases}
+	\end{equation}
+	Per il criterio dei determinanti, affinché il sistema sia impossibile o indeterminato, è necessario e sufficiente che il determinante della matrice dei coefficienti sia nullo. Pertanto:
+	\begin{equation}
+		\begin{vmatrix}
+			m_1 & -1\\
+			m_2 & -1
+		\end{vmatrix}=0.
+	\end{equation}
+	Calcolando il determinante, si ottiene
+	\begin{equation}
+		-m_1+m_2=0.
+	\end{equation}
+	Da cui segue
+	\begin{equation}
+		m_1=m_2.
+	\end{equation}
+	Quindi le due rette sono parallele se e solo se hanno lo stesso coefficiente angolare.
+\end{proof}
+La posizione reciproca di due rette può essere determinata a partire dai coefficienti delle loro equazioni.
+
+Nel caso di rette espresse in forma esplicita, siano
+\begin{equation}
+	r_1:y=m_1x+q_1,\qquad
+	r_2:y=m_2x+q_2.
+\end{equation}
+Si distinguono i seguenti casi:
+\begin{itemize}
+	\item \textbf{Rette incidenti:} se e solo se $m_1\neq m_2$;
+	\item \textbf{Rette parallele distinte:} se e solo se $m_1=m_2$ e $q_1\neq q_2$;
+	\item \textbf{Rette coincidenti:} se e solo se $m_1=m_2$ e $q_1=q_2$.
+\end{itemize}
+
+Nel caso di rette espresse in forma implicita, siano
+\begin{equation}
+	r_1:a_1x+b_1y+c_1=0,\qquad
+	r_2:a_2x+b_2y+c_2=0.
+\end{equation}
+La loro posizione reciproca può essere determinata mediante il criterio dei rapporti:
+\begin{itemize}
+	\item \textbf{Rette incidenti:}
+	\begin{equation}
+		\frac{a_1}{a_2}\neq\frac{b_1}{b_2};
+	\end{equation}
+	\item \textbf{Rette parallele distinte:}
+	
+	\begin{equation}
+		\frac{a_1}{a_2}=\frac{b_1}{b_2}
+		\neq\frac{c_1}{c_2};
+	\end{equation}
+	
+	\item \textbf{Rette coincidenti:}
+	\begin{equation}
+		\frac{a_1}{a_2}=\frac{b_1}{b_2}
+		=\frac{c_1}{c_2}.
+	\end{equation}
+\end{itemize}
+\begin{teorema}[Condizione di perpendicolarità tra due rette]
+	Siano $r_1$ e $r_2$ due rette del piano cartesiano, di equazioni
+	\begin{equation}
+		r_1:\ y=m_1x+q_1,\qquad
+		r_2:\ y=m_2x+q_2.
+	\end{equation}
+	Le due rette sono perpendicolari se e solo se i loro coefficienti angolari sono l'uno l'antireciproco dell'altro. In simboli:
+	\begin{equation}
+		r_1\perp r_2 \iff m_1m_2=-1
+		\iff m_1=-\frac{1}{m_2}.
+	\end{equation}
+\end{teorema}
+
+\begin{proof}
+	Consideriamo due rette $r_1'$ e $r_2'$ passanti per l'origine e parallele rispettivamente a $r_1$ e $r_2$. Poiché il parallelismo conserva l'ampiezza degli angoli, si ha
+	\begin{equation}
+		r_1\perp r_2 \iff r_1'\perp r_2'.
+	\end{equation}
+	
+	
+	
+	Sulle rette $r_1'$ e $r_2'$ individuiamo rispettivamente i punti $P(1,m_1)$ e $Q(1,m_2)$. Le rette $r_1'$ e $r_2'$ sono perpendicolari se e solo se il triangolo $OPQ$ è rettangolo in $O$, con $PQ$ come ipotenusa.
+	
+	Per il teorema di Pitagora, tale condizione equivale a
+	\begin{equation}
+		\overline{OP}^{\,2}+\overline{OQ}^{\,2}
+		=\overline{PQ}^{\,2}.
+	\end{equation}
+	
+	Esprimendo le lunghezze mediante la formula della distanza tra due punti, otteniamo
+	\begin{equation}
+		(1+m_1^2)+(1+m_2^2)=(m_1-m_2)^2.
+	\end{equation}
+	
+	Sviluppando i calcoli:
+	\begin{align}
+		2+m_1^2+m_2^2
+		&=m_1^2-2m_1m_2+m_2^2\\
+		2&=-2m_1m_2\\
+		m_1m_2&=-1.
+	\end{align}
+	
+	Di conseguenza,
+	\begin{equation}
+		m_1=-\frac{1}{m_2}.
+	\end{equation}
+	
+	Pertanto, due rette sono perpendicolari se e solo se i loro coefficienti angolari sono l'uno l'antireciproco dell'altro.
+\end{proof}
+
+\begin{figure}[htbp]
+	\centering
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\begin{tikzpicture}[scale=0.8, >=stealth]
+			% Assi cartesiani
+			\draw[->] (-3.2,0) -- (3.2,0) node[right] {$x$};
+			\draw[->] (0,-2.5) -- (0,3.2) node[above] {$y$};
+			
+			% Rette parallele
+			\draw[thick, blue] (-2.5,-0.5) -- (2.5,2.5)
+			node[above right] {$r_1$};
+			\draw[thick, red] (-2.5,-1.5) -- (2.5,1.5)
+			node[right] {$r_2$};
+			
+			% Titolo
+			\node[above] at (0,3.5) {\textbf{Rette parallele}};
+			
+			% Condizione
+			\node[below, align=center] at (0,-2.8)
+			{$r_1\parallel r_2 \iff m_1=m_2$};
+			\node[below, align=center] at (0,-3.5)
+			{$q_1\neq q_2 \quad \text{(distinte)}$};
+		\end{tikzpicture}
+	\end{minipage}
+	\hfill
+	\begin{minipage}{0.48\textwidth}
+		\centering
+		\begin{tikzpicture}[scale=0.8, >=stealth]
+			% Assi cartesiani
+			\draw[->] (-3.2,0) -- (3.2,0) node[right] {$x$};
+			\draw[->] (0,-3.2) -- (0,3.2) node[above] {$y$};
+			
+			% Rette perpendicolari
+			\draw[thick, blue] (-2.5,-2.5) -- (2.5,2.5)
+			node[above right] {$r_1$};
+			\draw[thick, red] (-2.5,2.5) -- (2.5,-2.5)
+			node[below right] {$r_2$};
+			
+			% Punto di intersezione
+			\fill (0,0) circle (2pt);
+			\node[below left] at (0,0) {$O$};
+			
+			% Angolo retto
+			\draw (0.25,0) -- (0.25,0.25) -- (0,0.25);
+			
+			% Titolo
+			\node[above] at (0,3.5) {\textbf{Rette perpendicolari}};
+			
+			% Condizione
+			\node[below, align=center] at (0,-3.5)
+			{$r_1\perp r_2 \iff m_1m_2=-1$};
+			\node[below, align=center] at (0,-4.2)
+			{$m_1=-\dfrac{1}{m_2}$};
+		\end{tikzpicture}
+	\end{minipage}
+	\caption{Condizioni di parallelismo e perpendicolarità tra rette.}
+\end{figure}
 
 \newpage
 \begin{thebibliography}{9}
