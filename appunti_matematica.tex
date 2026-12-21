@@ -16,6 +16,8 @@
 \usepackage{accents}
 \usepackage{caption}
 \usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{float}
 
 \usepackage[margin=1.5cm]{geometry}
 \usepackage{hyperref}
@@ -2241,6 +2243,101 @@ La loro posizione reciproca può essere determinata mediante il criterio dei rap
 		\end{tikzpicture}
 	\end{minipage}
 	\caption{Condizioni di parallelismo e perpendicolarità tra rette.}
+\end{figure}
+\clearpage
+\subsection{Come determinare l'equazione di una retta}
+
+\begin{prop}[Retta passante per un punto e di assegnato coefficiente angolare]
+	Conoscendo un punto $P(x_0,y_0)$ appartenente a una retta e il suo coefficiente angolare $m$, è possibile determinarne l'equazione mediante la seguente formula:
+	\begin{equation}
+		y-y_0=m(x-x_0)
+	\end{equation}
+\end{prop}
+
+Questa equazione prende il nome di \textit{equazione della retta in forma punto-coefficiente angolare}.
+
+Consideriamo ora $m$ come un parametro reale variabile. Al variare di $m$, l'equazione $y-y_0=m(x-x_0)$ genera un \textbf{fascio proprio di rette} avente centro $P(x_0,y_0)$. Si ottengono, infatti, tutte le rette passanti per $P$, ad eccezione della retta verticale di equazione $x=x_0$, che non può essere rappresentata mediante tale formula, poiché non possiede un coefficiente angolare finito.
+
+\medskip
+
+\noindent\textbf{Retta passante per due punti}
+
+Per determinare l'equazione della retta passante per due punti distinti $A(x_1,y_1)$ e $B(x_2,y_2)$, si procede in due passaggi:
+\begin{enumerate}
+	\item Si calcola il coefficiente angolare della retta utilizzando le coordinate dei due punti.
+	\item Si sostituiscono il coefficiente angolare ottenuto e le coordinate di uno dei due punti nella formula punto-coefficiente angolare.
+\end{enumerate}
+
+\begin{prop}[Coefficiente angolare della retta passante per due punti]
+	Il coefficiente angolare $m$ della retta passante per due punti distinti $A(x_1,y_1)$ e $B(x_2,y_2)$, con $x_1\ne x_2$, è dato dal rapporto tra la differenza delle ordinate e la differenza delle ascisse dei due punti:
+	\begin{equation}
+		m=\frac{y_2-y_1}{x_2-x_1}
+	\end{equation}
+\end{prop}
+
+Una volta calcolato il coefficiente angolare, l'equazione della retta si ottiene sostituendo le coordinate di uno dei due punti nella formula punto-coefficiente angolare:
+\begin{equation}
+	y-y_1=\frac{y_2-y_1}{x_2-x_1}(x-x_1)
+\end{equation}
+
+\begin{osservazione}
+	Se invece $x_1=x_2$, i due punti hanno la stessa ascissa e individuano una retta verticale, la cui equazione è:
+	\begin{equation}
+		x=x_1
+	\end{equation}
+	In questo caso il coefficiente angolare non è definito.
+\end{osservazione}
+\begin{figure}[htbp]
+	\centering
+	% --- Figura 1: forma punto-coefficiente angolare e fascio proprio ---
+	\begin{minipage}[t]{0.48\linewidth}
+		\centering
+		\begin{tikzpicture}[scale=0.8, >=stealth, font=\small]
+			\draw[->] (-0.6,0) -- (5.6,0) node[below] {$x$};
+			\draw[->] (0,-0.6) -- (0,5.4) node[left] {$y$};
+			\begin{scope}
+				\clip (0.1,0.1) rectangle (4.9,4.8);
+				\foreach \m in {-2,-0.7,0,2}
+				\draw[gray] plot[domain=0:5] (\x,{2.5+\m*(\x-2.5)});
+				\draw[blue, very thick] plot[domain=0:5] (\x,{2.5+0.6*(\x-2.5)});
+			\end{scope}
+			\draw[red, thick, dashed] (2.5,0) -- (2.5,5);
+			\node[red, above] at (2.5,5) {$x=x_0$ (esclusa)};
+			\draw[dotted] (0,2.5) node[left] {$y_0$} -- (2.5,2.5);
+			\node[below] at (2.5,0) {$x_0$};
+			\fill (2.5,2.5) circle (2.5pt) node[above left=1pt] {$P$};
+			\node[blue, right] at (4.9,3.95) {$m$};
+		\end{tikzpicture}
+		
+		\smallskip
+		$y-y_0=m(x-x_0)$\\
+		\footnotesize Fascio proprio di centro $P$
+	\end{minipage}\hfill
+	% --- Figura 2: retta per due punti ---
+	\begin{minipage}[t]{0.48\linewidth}
+		\centering
+		\begin{tikzpicture}[scale=0.8, >=stealth, font=\small]
+			\draw[->] (-0.6,0) -- (5.6,0) node[below] {$x$};
+			\draw[->] (0,-0.6) -- (0,5.4) node[left] {$y$};
+			\draw[blue, very thick] (0.3,0.8) -- (5,4.56);
+			\draw[orange!90!black, thick] (1.5,1.76) -- node[below] {$x_2-x_1$} (4,1.76)
+			-- node[right] {$y_2-y_1$} (4,3.76);
+			\draw[red, thick, dashed] (1.5,0) -- (1.5,5);
+			\node[red, above] at (1.5,5) {$x=x_1$};
+			\draw[dotted] (4,0) -- (4,1.76);
+			\node[below] at (1.5,0) {$x_1$};
+			\node[below] at (4,0) {$x_2$};
+			\fill (1.5,1.76) circle (2.5pt) node[above left] {$A$};
+			\fill (4,3.76) circle (2.5pt) node[above left] {$B$};
+			\fill[red] (1.5,4) circle (2.5pt) node[right] {$B'$};
+		\end{tikzpicture}
+		
+		\smallskip
+		$m=\dfrac{y_2-y_1}{x_2-x_1}$, \quad $x_1\neq x_2$\\
+		\footnotesize Se $B'$ ha ascissa $x_1$, la retta $AB'$ è $x=x_1$
+	\end{minipage}
+	\caption{Equazione di una retta: per un punto con coefficiente angolare $m$ (a sinistra) e per due punti (a destra).}
+	\label{fig:equazione-retta}
 \end{figure}
 
 \newpage
