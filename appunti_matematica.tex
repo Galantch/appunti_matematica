@@ -25,7 +25,7 @@
 \definecolor{blu}{RGB}{40,130,165}
 \definecolor{rosso}{RGB}{210,70,70}
 \tikzset{
-    ->-/.style={decoration={markings, mark=at position #1 with \arrow{Stealth[length=2.5mm]}}, postaction={decorate}}
+	->-/.style={decoration={markings, mark=at position #1 with \arrow{Stealth[length=2.5mm]}}, postaction={decorate}}
 }
 
 \setlength{\parindent}{0pt}
@@ -53,2303 +53,2303 @@
 \date{\today}
 
 \begin{document}
-
-\maketitle
-\tableofcontents
-
-\newpage
-\section{Equazioni e disequazioni di grado superiore al secondo}
-\subsection{Equazioni monomie, binomie e trinomie}
-\begin{definizione}
-    Un'equazione nell'incognita $x$ si dice monomia se è riconducibile alla forma
-    \begin{equation}
-        ax^n=0
-    \end{equation}
-    dove $a\in\R\setminus\set{0}$ ed $n\in\Z^+$.
-\end{definizione}
-Esempio: $3x^2=0\implies x=0$
-\begin{definizione}
-    Un'equazione nell'incognita $x$ si dice binomia se è riconducibile alla forma:
-    \begin{equation}
-        ax^n+b=0
-    \end{equation}
-    dove $a,b\in\R\setminus\set{0}$ ed $n\in\Z^+$.
-\end{definizione}
-L'equazione si riconduce a $x^n=-\dfrac{b}{a}$.
-
-Esempio 1: $(x+10)^3=-8$
-
-$\begin{array}{l}
-    (x+10)^3=-8\\
-    x+10=\sqrt[3]{-8}\\
-    x+10=-2\\
-    x=-12
-\end{array}$
-
-Esempio 2: $4(x-1)^4=25$
-
-$\begin{array}{l}
-    4(x-1)^4=25\\
-    (x-1)^4=\dfrac{25}{4}\\
-    x-1=\pm\sqrt[4]{\dfrac{25}{4}}\\
-    x=1\pm\sqrt{\dfrac{5}{2}}=1\pm\dfrac{\sqrt{10}}{2}
-\end{array}$
-\begin{definizione}
-    Un'equazione nell'incognita $x$ si dice trinomia se è riconducibile alla forma:
-    \begin{equation}
-        ax^{2n}+bx^n+c=0
-    \end{equation}
-    dove $a,b,c\in\R\setminus\set{0}$ ed $n\in\Z^+$.
-\end{definizione}
-Se $n=1$ l'equazione trinomia è riconducibile a un'equazione di $\mathrm{II}^\circ$ grado.
-
-Se $n=2$ l'equazione trinomia è nella forma $ax^4+bx^2+c=0$ ed è detta biquadratica.
-
-Per $n\geq2$ si pone $x^n=t$, riconducendo l'equazione trinomia in $at^2+bt+c=0$.
-
-L'equazione si risolve in $t$ e poi si pone $x^n=t_1$ e $x^n=t_2$ per risolvere l'equazione in $x$.
-\newpage
-Esempio 1: $x^4+2x^2-3=0$
-
-$\begin{array}{l}
-   x^4+2x^2-3=0\quad x^2=t\\
-   t^2+2t-3=0\\
-   t=-3\lor t=1\\
-   x^2=-3\lor x^2=1\\
-   \nexists x\in\R\lor x=\pm1\\
-   x=\pm1
-\end{array}$
-
-Esempio 2: $x^4+2x^2+3=0$
-
-$\begin{array}{l}
-    x^4+2x^2+3=0\quad x^2=t\\
-    t^2+2t+3=0\\
-    \Delta<0\implies\nexists t\in\R\\
-    \nexists x\in\R
-\end{array}$
-
-Esempio 3: $x^6+3x^3+2=0$
-
-$\begin{array}{l}
-    x^6+3x^3+2=0\quad x^3=t\\
-    t^2+3t+2=0\\
-    t=-2\lor t=-1\\
-    x^3=-2\lor x^3=-1\\
-    x=\sqrt[3]{-2}=-\sqrt[3]{2}\lor x=\sqrt[3]{-1}=-1\\
-    x=-\sqrt[3]{2}\lor x=-1
-\end{array}$
-
-Esempio 4: $x^8-5x^4+4=0$
-
-$\begin{array}{l}
-   x^8-5x^4+4=0\quad x^4=t\\
-   t^2-5t+4=0\\
-   t=1\lor t=4\\
-   x^4=1\lor x^4=4\\
-   x=\pm\sqrt[4]{1}=\pm1\lor x=\pm\sqrt[4]{4}=\pm\sqrt{2}\\
-   x=\pm1\lor x=\pm\sqrt{2}
-\end{array}$
-\newpage
-\subsection{Equazioni risolvibili mediante scomposizione in fattori}
-Un'equazione nella forma $P(x)=0$, dove $P(x)$ è un polinomio nella variabile $x$, può essere risolta ponendo ogni fattore uguale a $0$ sfruttando la legge di annullamento del prodotto.
-
-Esempio 1: $x^3+8=0$
-
-$\begin{array}{l}
-    x^3+8=0\\
-    (x+2)(x^2-2x+4)=0\\
-    x+2=0\lor x^2-2x+4=0\\
-    x=-2\lor\nexists x\in\R\quad(\Delta<0)\\
-    x=-2
-\end{array}$
-
-Esempio 2: $x^4-3x^2+2=0$
-
-$\begin{array}{l}
-    x^4-3x^2+2=0\\
-    (x^2-1)(x^2-2)=0\\
-    x^2-1=0\lor x^2-2=0\\
-    x=\pm1\lor x=\pm\sqrt{2}
-\end{array}$
-
-\newpage
-\subsection{Disequazioni intere di grado superiore al secondo}
-Si chiamano monomie le disequazioni nelle seguenti forme, con $a\ne0$ ed $n\in\N\setminus\set{0}$:
-\begin{equation}
-    ax^n<0\quad ax^n>0\quad ax^n\leq0\quad ax^n\geq0
-\end{equation}
-
-Esempio 1: $3x^4>0$
-
-Il primo membro è sempre positivo, eccetto che per il valore $x=0$ per cui si annulla.
-
-Di conseguenza la disequazione è verificata $\forall x\in\R\setminus\set{0}$.
-
-Esempio 2: $8x^5\leq0$
-
-Poiché una potenza di esponente dispari ha sempre lo stesso segno della base, la disequazione è verificata per $x\leq0$.
-
-Si chiamano binomie le disequazioni nelle seguenti forme, con $a\neq0$, $b\neq0$ ed $n\in\N\setminus\set{0}$:
-\begin{equation}
-    ax^n+b<0\quad ax^n+b>0\quad ax^n+b\leq0\quad ax^n+b\geq0
-\end{equation}
-
-Formule risolutive di $ax^n+b>0$ con $a>0$ e $b\ne0$:
-\begin{enumerate}
-    \item $n$ dispari: $x>\sqrt[n]{-\dfrac{b}{a}}$
-    \item $n$ pari:
-    \begin{enumerate}
-        \item $b>0$: $\forall x\in\R$
-        \item $b<0$: $x<-\sqrt[n]{-\dfrac{b}{a}}\lor x>\sqrt[n]{-\dfrac{b}{a}}$
-    \end{enumerate}
-\end{enumerate}
-Formule risolutive di $ax^n+b<0$ con $a>0$ e $b\ne0$:
-\begin{enumerate}
-    \item $n$ dispari: $x<\sqrt[n]{-\dfrac{b}{a}}$
-    \item $n$ pari:
-    \begin{enumerate}
-        \item $b>0$: $\nexists x\in\R$
-        \item $b<0$: $-\sqrt[n]{-\dfrac{b}{a}}<x<\sqrt[n]{-\dfrac{b}{a}}$
-    \end{enumerate}
-\end{enumerate}
-Esempio 1: $3x^5+1>0\implies 3x^5>-1\implies x^5>-\dfrac{1}{3}\implies x>\sqrt[5]{-\dfrac{1}{3}}\implies x>-\dfrac{1}{\sqrt[5]{3}}$
-
-Esempio 2: $-8x^3+1>0\implies -8x^3>-1\implies x^3<\dfrac{1}{8}\implies x<\sqrt[3]{\dfrac{1}{8}}\implies x<\dfrac{1}{2}$
-
-Si chiamano trinomie le disequazioni nelle seguenti forme:
-\begin{equation}
-    ax^{2n}+bx^n+c<0\quad ax^{2n}+bx^n+c>0\quad ax^{2n}+bx^n+c\leq0\quad ax^{2n}+bx^n+c\geq0
-\end{equation}
-
-Per risolvere queste disequazioni si pone $x^n=t$ e ci si riconduce a una disequazione di $\mathrm{II}^\circ$ grado.
-
-Esempio 1: $x^4-3x^2+4\leq0$
-
-$\begin{array}{l}
-   x^2=t\quad x^4=t^2\\
-   t^2-3t+4\leq0\\
-   \Delta<0\land a>0\implies t^2-3t+4>0\ \ \forall t\in\R\\
-   \text{diseq. }\nexists x\in\R
-\end{array}$
-
-Esempio 2: $x^6-3x^3+2\geq0$
-
-$\begin{array}{l}
-   x^3=t\quad x^6=t^2 \\
-   t^2-3t+2\geq0\\
-   t\leq1\lor t\geq2\\
-   x^3\leq1\lor x^3\geq2\\
-   x\leq1\lor x\geq\sqrt[3]{2}
-\end{array}$
-
-Per la risoluzione di una disequazione nelle forme, dove $P(x)$ è un polinomio nella variabile $x$:
-\begin{equation}
-    P(x)>0\quad P(x)<0\quad P(x)\geq0\quad P(x)\leq0
-\end{equation}
-si può ricorrere alla scomposizione in fattori e allo sfruttamento della legge di annullamento del prodotto.
-
-Esempio: $x^3-x^2\leq 4x-4$
-
-$\begin{array}{l}
-    x^3-x^2-4x+4\leq0\\
-    x^2(x-1)-4(x-1)\leq0\\
-    (x-1)(x^2-4)\leq0\\
-    F_1>0\quad x-1>0\implies x>1\\
-    F_2>0\quad x^2-4>0\implies x<-2\lor x>2
-\end{array}$
-
-\begin{tikzpicture}[x=0.5cm,y=0.5cm,font=\footnotesize]
-
-  \def\xa{1.5}
-  \def\xb{5.5}
-  \def\xc{8.5}
-
-  \draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (11,0) node[below left] {$x$};
-
-  \node[above] at (\xa,0.15) {$-2$};
-  \node[above] at (\xb,0.15) {$1$};
-  \node[above] at (\xc,0.15) {$2$};
-
-  \foreach \x in {\xa,\xb,\xc}
-    \draw[thick] (\x,0.2) -- (\x,-0.2);
-
-  \draw (-0.5,-1) -- (10,-1);
-  \draw (-0.5,-2) -- (10,-2);
-  \draw (-0.5,-3) -- (10,-3);
-
-  \draw[very thick] (\xa,0) -- (\xa,-1);
-  \draw[very thick] (\xc,0) -- (\xc,-1);
-  \draw[very thick] (\xb,-1) -- (\xb,-2);
-
-  \foreach \x in {\xa,\xb,\xc}
-    \draw[very thick] (\x,-3) -- (\x,-3.5);
-
-  \node at (0.5,-0.5) {$-$};
-  \node at (3.5,-0.5) {$-$};
-  \node at (\xb,-0.5) {$0$};
-  \node at (7,-0.5)   {$+$};
-  \node at (9.5,-0.5) {$+$};
-
-  \node at (0.5,-1.5) {$+$};
-  \node at (\xa,-1.5) {$0$};
-  \node at (3.5,-1.5) {$-$};
-  \node at (7,-1.5)   {$-$};
-  \node at (\xc,-1.5) {$0$};
-  \node at (9.5,-1.5) {$+$};
-
-  \node at (0.5,-2.5) {$-$};
-  \node at (\xa,-2.5) {$0$};
-  \node at (3.5,-2.5) {$+$};
-  \node at (\xb,-2.5) {$0$};
-  \node at (7,-2.5)   {$-$};
-  \node at (\xc,-2.5) {$0$};
-  \node at (9.5,-2.5) {$+$};
-
-\end{tikzpicture}
-
-$x\leq-2\lor1\leq x\leq2$
-
-Si chiamano fratte le disequazioni nelle seguenti forme, dove $A(x)$ e $B(x)$ sono polinomi nella variabile $x$:
-\begin{equation}
-    \dfrac{A(x)}{B(x)}<0\quad \dfrac{A(x)}{B(x)}>0\quad \dfrac{A(x)}{B(x)}\leq0\quad \dfrac{A(x)}{B(x)}\geq0
-\end{equation}
-
-Esempio: $\dfrac{x-5}{4-x^2}\leq0$
-
-$\begin{array}{l}
-    N>0\quad x-5>0\implies x>5\\
-    D>0\quad 4-x^2>0\implies -2<x<2
-\end{array}$
-
-\begin{tikzpicture}[x=0.5cm,y=0.5cm,font=\footnotesize,
-  v/.style={fill=white,inner sep=1pt}]
-
-  \def\xa{3}
-  \def\xb{7}
-  \def\xc{11}
-
-  \draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (14.5,0) node[below left] {$x$};
-
-  \node[above] at (\xa,0.15) {$-2$};
-  \node[above] at (\xb,0.15) {$2$};
-  \node[above] at (\xc,0.15) {$5$};
-
-  \draw (-0.5,-1) -- (13.5,-1);
-  \draw (-0.5,-2) -- (13.5,-2);
-  \draw (-0.5,-3) -- (13.5,-3);
-
-  \foreach \x in {\xa,\xb,\xc}
-    \draw[very thick] (\x,0.2) -- (\x,-3.5);
-
-  \node at (1,-0.5)   {$-$};
-  \node at (5,-0.5)   {$-$};
-  \node at (9,-0.5)   {$-$};
-  \node[v] at (\xc,-0.5) {$0$};
-  \node at (13,-0.5)  {$+$};
-
-  \node at (1,-1.5)   {$-$};
-  \node[v] at (\xa,-1.5) {$0$};
-  \node at (5,-1.5)   {$+$};
-  \node[v] at (\xb,-1.5) {$0$};
-  \node at (9,-1.5)   {$-$};
-  \node at (13,-1.5)  {$-$};
-
-  \node at (1,-2.5)   {$+$};
-  \node[v] at (\xa,-2.5) {$\nexists$};
-  \node at (5,-2.5)   {$-$};
-  \node[v] at (\xb,-2.5) {$\nexists$};
-  \node at (9,-2.5)   {$+$};
-  \node[v] at (\xc,-2.5) {$0$};
-  \node at (13,-2.5)  {$-$};
-
-\end{tikzpicture}
-
-$-2<x<2\lor x\geq5$
-\begin{definizione}
-    Un insieme di $2$ o più disequazioni, tutte nella stessa incognita, che si vuole siano soddisfatte contemporaneamente, si chiama sistema di disequazioni.
-\end{definizione}
-Esempio: $\begin{cases}
-    \dfrac{5-x}{x+2}\geq0\\
-    \dfrac{1}{2}x^2+x>4
-\end{cases}$
-
-$\begin{array}{l}
-    N>0\quad 5-x>0\implies -x>-5\implies x<5\\
-    D>0\quad x+2>0\implies x>-2
-\end{array}$
-
-\begin{tikzpicture}[x=0.5cm,y=0.5cm,font=\footnotesize,
-  v/.style={fill=white,inner sep=1pt}]
-
-  \def\xa{3}
-  \def\xb{9}
-
-  \draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (13,0) node[below left] {$x$};
-
-  \node[above] at (\xa,0.15) {$-2$};
-  \node[above] at (\xb,0.15) {$5$};
-
-  \draw (-0.5,-1) -- (12,-1);
-  \draw (-0.5,-2) -- (12,-2);
-  \draw (-0.5,-3) -- (12,-3);
-
-  \foreach \x in {\xa,\xb}
-    \draw[very thick] (\x,0.2) -- (\x,-3.5);
-
-  \node at (1,-0.5)   {$+$};
-  \node at (6,-0.5)   {$+$};
-  \node[v] at (\xb,-0.5) {$0$};
-  \node at (11,-0.5)  {$-$};
-
-  \node at (1,-1.5)   {$-$};
-  \node[v] at (\xa,-1.5) {$0$};
-  \node at (6,-1.5)   {$+$};
-  \node at (11,-1.5)  {$+$};
-
-  \node at (1,-2.5)   {$-$};
-  \node[v] at (\xa,-2.5) {$\nexists$};
-  \node at (6,-2.5)   {$+$};
-  \node[v] at (\xb,-2.5) {$0$};
-  \node at (11,-2.5)  {$-$};
-
-\end{tikzpicture}
-
-$\begin{array}{l}
-    -2<x\leq5\\
-    \dfrac{1}{2}x^2+x>4\implies x^2+2x>8\implies x^2+2x-8>0\\
-    x<-4\lor x>2
-\end{array}$
-
-\begin{tikzpicture}[x=0.5cm,y=0.5cm,font=\footnotesize,
-  open/.style={draw,fill=white,circle,inner sep=0pt,minimum size=4pt},
-  closed/.style={draw,fill=black,circle,inner sep=0pt,minimum size=4pt}]
-
-  \def\xa{3}
-  \def\xb{7}
-  \def\xc{11}
-  \def\xd{15}
-
-  \fill[gray!20] (\xc,0) rectangle (\xd,-7);
-
-  \draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (19.5,0) node[below left] {$x$};
-
-  \node[above] at (\xa,0.15) {$-4$};
-  \node[above] at (\xb,0.15) {$-2$};
-  \node[above] at (\xc,0.15) {$2$};
-  \node[above] at (\xd,0.15) {$5$};
-
-  \foreach \x in {\xa,\xb,\xc,\xd}
-    \draw[very thick] (\x,0.2) -- (\x,-7);
-
-  \draw[thick,dashed] (-0.5,-2) -- (\xb,-2);
-  \draw[thick]        (\xb,-2) -- (\xd,-2);
-  \draw[thick,dashed] (\xd,-2) -- (19,-2);
-  \node[open]   at (\xb,-2) {};
-  \node[closed] at (\xd,-2) {};
-
-  \draw[thick]        (-0.5,-4) -- (\xa,-4);
-  \draw[thick,dashed] (\xa,-4) -- (\xc,-4);
-  \draw[thick]        (\xc,-4) -- (19,-4);
-  \node[open] at (\xa,-4) {};
-  \node[open] at (\xc,-4) {};
-
-  \draw[thick,dashed] (-0.5,-6) -- (\xc,-6);
-  \draw[thick]        (\xc,-6) -- (\xd,-6);
-  \draw[thick,dashed] (\xd,-6) -- (19,-6);
-  \node[open]   at (\xc,-6) {};
-  \node[closed] at (\xd,-6) {};
-
-\end{tikzpicture}
-
-$2<x\leq5$
-\newpage
-\section{Equazioni e disequazioni irrazionali}
-\begin{definizione}
-    Un'equazione o una disequazione si chiama irrazionale quando contiene almeno un radicale nel cui radicando compare l'incognita.
-\end{definizione}
-Se l'indice del radicale è dispari, sia in un'equazione sia in una disequazione, elevando all'indice entrambi i membri si ottiene un'equazione, o una disequazione, equivalente.
-Se invece l'indice è pari allora si procede nel seguente modo, chiamato $n$ l'indice, con $n\in\N$ e $n\geq2$:
-\begin{equation}
-    \sqrt[n]{A(x)}=B(x)\iff\begin{cases}
-        B(x)\geq0\\
-        A(x)=B^n(x)
-    \end{cases}
-\end{equation}
-In questo sistema è esclusa la condizione di esistenza del radicale, $A(x)\geq0$, poiché è già soddisfatta nella seconda equazione, dovendo $A(x)$ essere uguale a una potenza di esponente pari. $B(x)\ge0$ è la concordanza del segno, dovendo un radicale con indice pari essere uguale a una quantità non negativa.
-
-Esempio: $\sqrt{x^2+4}=2x-2$
-
-$\begin{array}{l}
-    \begin{cases}
-        2x-2\geq0\\
-        x^2+4=(2x-2)^2
-    \end{cases}\\
-    \begin{cases}
-        x\geq1\\
-        3x^2-8x=0
-    \end{cases}\\
-    \begin{cases}
-        x\geq1\\
-        x=0\lor x=\dfrac{8}{3}
-    \end{cases} \\
-    x=\dfrac{8}{3}
-\end{array}$
-
-Se il secondo membro è un numero $k\in\R$ allora esistono delle tecniche per sveltire i calcoli:
-\begin{enumerate}
-    \item $k<0$: $\nexists x\in\R$
-    \item $k\geq0$: $A(x)=k^n$
-\end{enumerate}
-Se in un'equazione compare più di un radicale si procede nel seguente modo:
-\begin{enumerate}
-    \item Si determina il dominio dell'equazione ponendo ogni radicando non negativo e ogni denominatore non nullo;
-    \item Dopo aver isolato i radicali in modo che entrambi i membri siano non negativi, si elevano entrambi i membri all'indice comune dei radicali che vi compaiono.
-\end{enumerate}
-Esempio: $\sqrt{x}-\sqrt{x+5}=-\sqrt{x-3}$
-
-Condizioni di esistenza: $\begin{cases}
-    x\geq0\\
-    x+5\geq0\\
-    x-3\geq0
-\end{cases}\implies x\geq3$
-
-$\begin{array}{l}
-    \sqrt{x}+\sqrt{x-3}=\sqrt{x+5}\\
-    \left(\sqrt{x}+\sqrt{x-3}\right)^2=\left(\sqrt{x+5}\right)^2\\
-    x+x-3+2\sqrt{x^2-3x}=x+5\\
-    2\sqrt{x^2-3x}=8-x\\
-    \begin{cases}
-        8-x\geq0\\
-        4(x^2-3x)=(8-x)^2
-    \end{cases}\\
-    x=-\dfrac{16}{3}\lor x=4\\
-    \begin{cases}
-        3\leq x\leq8\\
-        x=-\dfrac{16}{3}\lor x=4
-    \end{cases} \implies x=4
-\end{array}$
-\newpage
-Per risolvere disequazioni irrazionali nella forma $\sqrt[n]{A(x)}<B(x)$ con $n$ pari si riconducono al seguente metodo:
-\begin{equation}
-    \sqrt[n]{A(x)}<B(x)\iff\begin{cases}
-        A(x)\geq0\\
-        B(x)>0\\
-        A(x)<B^n(x)
-    \end{cases}
-\end{equation}
-In caso venisse presa in considerazione anche l'uguaglianza si ricorre al seguente metodo:
-\begin{equation}
-    \sqrt[n]{A(x)}\leq B(x)\iff\begin{cases}
-        A(x)\geq0\\
-        B(x)\geq0\\
-        A(x)\leq B^n(x)
-    \end{cases}
-\end{equation}
-Esempio: $\sqrt{x}<x-2$
-
-$\begin{array}{l}
-   \begin{cases}
-       x\geq0\\
-       x-2>0\\
-       x<(x-2)^2
-   \end{cases}\implies\begin{cases}
-       x\geq0\\
-       x>2\\
-       x<1\lor x>4
-   \end{cases}
-\end{array}$
-
-\begin{tikzpicture}[x=0.5cm,y=0.5cm,font=\footnotesize,
-  open/.style={draw,fill=white,circle,inner sep=0pt,minimum size=4pt},
-  closed/.style={draw,fill=black,circle,inner sep=0pt,minimum size=4pt}]
-
-  \def\xa{3}
-  \def\xb{7}
-  \def\xc{11}
-  \def\xd{15}
-  \def\xe{19}
-
-  \fill[gray!20] (\xd,0) rectangle (\xe,-7);
-
-  \draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (20,0) node[below left] {$x$};
-
-  \node[above] at (\xa,0.15) {$0$};
-  \node[above] at (\xb,0.15) {$1$};
-  \node[above] at (\xc,0.15) {$2$};
-  \node[above] at (\xd,0.15) {$4$};
-
-  \foreach \x in {\xa,\xb,\xc,\xd}
-    \draw[very thick] (\x,0.2) -- (\x,-7);
-
-  \draw[thick,dashed] (-0.5,-2) -- (\xa,-2);
-  \draw[thick]        (\xa,-2) -- (\xe,-2);
-  \node[closed] at (\xa,-2) {};
-
-  \draw[thick,dashed] (-0.5,-4) -- (\xc,-4);
-  \draw[thick]        (\xc,-4) -- (\xe,-4);
-  \node[open] at (\xc,-4) {};
-
-  \draw[thick]        (-0.5,-6) -- (\xb,-6);
-  \draw[thick,dashed] (\xb,-6) -- (\xd,-6);
-  \draw[thick]        (\xd,-6) -- (\xe,-6);
-  \node[open] at (\xb,-6) {};
-  \node[open] at (\xd,-6) {};
-
-\end{tikzpicture}$\implies x>4$
-
-Se il secondo membro è un numero $k\in\R$ allora esistono delle tecniche per sveltire i calcoli:
-\begin{enumerate}
-    \item $\sqrt{A(x)}<k$, con $k<0$: $\nexists x\in\R$
-    \item $\sqrt{A(x)}\leq k$, con $k=0$: $\sqrt{A(x)}=0$
-    \item $\sqrt{A(x)}<k$, con $k>0$: $\begin{cases}
-        A(x)\geq0\\
-        A(x)<k^2
-    \end{cases}$
-\end{enumerate}
-Per risolvere disequazioni irrazionali nella forma $\sqrt[n]{A(x)}>B(x)$ con $n$ pari si riconducono al seguente metodo:
-\begin{equation}
-    \sqrt[n]{A(x)}>B(x)\iff\begin{cases}
-        B(x)<0\\
-        A(x)\geq0
-    \end{cases}\cup\begin{cases}
-        B(x)\geq0\\
-        A(x)>B^n(x)
-    \end{cases}
-\end{equation}
-In caso venisse presa in considerazione anche l'uguaglianza si ricorre al seguente metodo:
-\begin{equation}
-    \sqrt[n]{A(x)}\geq B(x)\iff\begin{cases}
-        B(x)<0\\
-        A(x)\geq0
-    \end{cases}\cup\begin{cases}
-        B(x)\geq0\\
-        A(x)\geq B^n(x)
-    \end{cases}
-\end{equation}
-Esempio: $\sqrt{9-x^2}>x+3$
-
-$\begin{array}{l}
-   \begin{cases}
-        x+3<0\\
-        9-x^2\geq0
-   \end{cases}\cup\begin{cases}
-       x+3\geq0\\
-       9-x^2>(x+3)^2
-   \end{cases}\\
-   \begin{cases}
-       x<-3\\
-       -3\leq x\leq3
-   \end{cases}\cup\begin{cases}
-       x\geq-3\\
-       -3<x<0
-   \end{cases}
-\end{array}$
-
-\begin{tikzpicture}[x=0.5cm,y=0.5cm,font=\footnotesize,
-  open/.style={draw,fill=white,circle,inner sep=0pt,minimum size=4pt},
-  closed/.style={draw,fill=black,circle,inner sep=0pt,minimum size=4pt}]
-
-  \begin{scope}
-    \def\xa{3}
-    \def\xb{7}
-
-    \draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (9.5,0) node[below left] {$x$};
-
-    \node[above] at (\xa,0.15) {$-3$};
-    \node[above] at (\xb,0.15) {$3$};
-
-    \foreach \x in {\xa,\xb}
-      \draw[very thick] (\x,0.2) -- (\x,-5);
-
-    \draw[thick,dashed] (-0.5,-2) -- (\xa,-2);
-    \draw[thick]        (\xa,-2) -- (\xb,-2);
-    \draw[thick,dashed] (\xb,-2) -- (9,-2);
-    \node[closed] at (\xa,-2) {};
-    \node[closed] at (\xb,-2) {};
-
-    \draw[thick]        (-0.5,-4) -- (\xa,-4);
-    \draw[thick,dashed] (\xa,-4) -- (9,-4);
-    \node[open] at (\xa,-4) {};
-
-    \node at (4.25,-6.5) {Primo sistema};
-  \end{scope}
-
-  \begin{scope}[xshift=7cm]
-    \def\xa{3}
-    \def\xb{7}
-
-    \fill[gray!20] (\xa,0) rectangle (\xb,-5);
-
-    \draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (9.5,0) node[below left] {$x$};
-
-    \node[above] at (\xa,0.15) {$-3$};
-    \node[above] at (\xb,0.15) {$0$};
-
-    \foreach \x in {\xa,\xb}
-      \draw[very thick] (\x,0.2) -- (\x,-5);
-
-    \draw[thick,dashed] (-0.5,-2) -- (\xa,-2);
-    \draw[thick]        (\xa,-2) -- (9,-2);
-    \node[closed] at (\xa,-2) {};
-
-    \draw[thick,dashed] (-0.5,-4) -- (\xa,-4);
-    \draw[thick]        (\xa,-4) -- (\xb,-4);
-    \draw[thick,dashed] (\xb,-4) -- (9,-4);
-    \node[open] at (\xa,-4) {};
-    \node[open] at (\xb,-4) {};
-
-    \node at (4.25,-6.5) {Secondo sistema};
-  \end{scope}
-
-\end{tikzpicture}
-
-$\implies-3<x<0$
-
-Se il secondo membro è un numero $k\in\R$ allora esistono delle tecniche per sveltire i calcoli:
-\begin{enumerate}
-    \item $\sqrt{A(x)}>k$, con $k<0$: $A(x)\geq0$
-    \item $\sqrt{A(x)}>k$, con $k=0$: $A(x)>0$
-    \item $\sqrt{A(x)}>k$, con $k>0$: $A(x)>k^2$
-\end{enumerate}
-In caso compaia più di un radicale occorre procedere nello stesso modo delle equazioni.
-\newpage
-\section{Equazioni e disequazioni con valori assoluti}
-\begin{definizione}
-    Dato $x\in \R$, si chiama valore assoluto di $x$, e si indica con il simbolo $|x|$, il numero reale così definito:
-    \begin{equation}
-        |x|=\begin{cases}
-            x&\text{se }x\geq0\\
-            -x&\text{se }x<0
-        \end{cases}
-    \end{equation}
-\end{definizione}
-\begin{definizione}
-    Data un'espressione algebrica $f(x)$, si chiama valore assoluto di $f(x)$, e si indica con il simbolo $|f(x)|$, l'espressione così definita:
-    \begin{equation}
-        |f(x)|=\begin{cases}
-            f(x)&\text{se }f(x)\geq0\\
-            -f(x)&\text{se }f(x)<0
-        \end{cases}
-    \end{equation}
-\end{definizione}
-Di seguito sono elencate le principali proprietà del valore assoluto:
-\begin{enumerate}
-    \item $|-x|=|x|\quad \forall x\in\R$
-    \item $|x|^2=x^2\quad \forall x\in\R$
-    \item $\sqrt{x^2}=|x|\quad \forall x\in\R$
-    \item $|x+y|\leq|x|+|y|\quad\forall x,y\in\R$
-    \item $|xy|=|x||y|\quad\forall x,y\in\R$
-    \item $\left|\dfrac{x}{y}\right|=\dfrac{|x|}{|y|}\quad\forall x,y\in\R\land y\ne0$
-    \item $|x|=|y|\iff x=\pm y\quad\forall x,y\in\R$
-\end{enumerate}
-Per risolvere equazioni del tipo $|A(x)|=B(x)$ si ricorre al seguente metodo:
-\begin{equation}
-    |A(x)|=B(x)\iff\begin{cases}
-        A(x)\geq0\\
-        A(x)=B(x)
-    \end{cases}\cup\begin{cases}
-        A(x)<0\\
-        -A(x)=B(x)
-    \end{cases}
-\end{equation}
-Se il secondo membro è un numero $k\in\R$ allora esistono delle tecniche per sveltire i calcoli:
-\begin{enumerate}
-    \item $|A(x)|=k$, con $k<0$: $\nexists x\in\R$
-    \item $|A(x)|=k$, con $k=0$: $A(x)=0$
-    \item $|A(x)|=k$, con $k>0$: $A(x)=\pm k$
-\end{enumerate}
-Per risolvere equazioni del tipo $|A(x)|=|B(x)|$ si sfrutta la $7^a$ proprietà dei moduli:
-\begin{equation}
-    |A(x)|=|B(x)|\iff A(x)=B(x)\lor A(x)=-B(x)
-\end{equation}
-Se invece compare più di un modulo in un'equazione bisogna studiare il segno di ogni modulo e costruire tanti sistemi quanti sono gli intervalli trovati dallo studio.
-
-Per risolvere disequazioni del tipo $|A(x)|<B(x)$ si ricorre al seguente metodo:
-\begin{equation}
-    |A(x)|<B(x)\iff \begin{cases}
-        A(x)<B(x)\\
-        A(x)>-B(x)
-    \end{cases}
-\end{equation}
-Per risolvere disequazioni del tipo $|A(x)|>B(x)$ si ricorre al seguente metodo:
-\begin{equation}
-    |A(x)|>B(x)\iff A(x)<-B(x)\lor A(x)>B(x)
-\end{equation}
-Per risolvere disequazioni del tipo $|A(x)|\lessgtr|B(x)|$ si sfrutta la $2^a$ proprietà dei moduli:
-\begin{equation}
-    |A(x)|\lessgtr|B(x)|\iff A^2(x)\lessgtr B^2(x)
-\end{equation}
-Se invece compare più di un modulo bisogna ricondursi allo stesso metodo delle equazioni con più moduli.
-\newpage
-\section{Funzioni}
-\subsection{Introduzione alle funzioni}
-\begin{definizione}
-    Siano $X$ e $Y$ due insiemi; si dice funzione da $X$ a $Y$ una relazione che associa a ogni elemento di $X$ un solo elemento di $Y$.
-\end{definizione}
-L'insieme di partenza $X$ si chiama dominio, mentre l'insieme di arrivo $Y$ si chiama codominio. Una funzione $f$ con dominio $X$ e codominio $Y$ si definisce tramite la scrittura $f:X\to Y$. L'immagine di un elemento $x$, l'elemento nel codominio che tramite $f$ corrisponde a $x$, viene indicata con $f(x)$. Simmetricamente si può dire che $x$ è la controimmagine di $y$, se $y$ è l'immagine di $x$. L'insieme immagine di una funzione viene indicato con $f(X)$.
-
-Le funzioni reali di variabile reale si possono indicare tramite un'equazione del tipo:
-\begin{equation}
-    y=f(x)
-\end{equation}
-dove $f(x)$ è l'espressione analitica della funzione, oppure mediante la seguente scrittura:
-\begin{equation}
-    f(x)=\dots
-\end{equation}
-dove al posto dei puntini c'è l'espressione analitica della funzione.
-
-Esempio 1: $f:\R\to\R_0^+$, funzione che associa a ogni numero reale il suo quadrato, può essere definita in una delle seguenti forme:
-
-$y=x^2\quad f(x)=x^2$
-
-Esempio 2: $f:\R\to\R$, funzione che associa a ogni numero reale sé stesso, detta funzione identità, può essere definita in una delle seguenti forme:
-
-$y=x\quad f(x)=x$
-
-In un'equazione $y=f(x)$, $x$ è la variabile indipendente e $y$ la variabile dipendente da $x$.
-
-Di seguito è riportata la suddivisione delle funzioni reali di variabile reale:
-\begin{enumerate}
-    \item Algebriche
-    \begin{enumerate}
-        \item Intere
-        \begin{enumerate}
-            \item Razionali, es: $y=x^4-x^2$
-            \item Irrazionali, es: $y=\sqrt{x^2+3x}$
-        \end{enumerate}
-        \item Frazionarie
-        \begin{enumerate}
-            \item Razionali, es: $y=\dfrac{1}{x^4-x^2}$
-            \item Irrazionali, es: $y=\dfrac{1}{\sqrt[3]{x+1}}$
-        \end{enumerate}
-    \end{enumerate}
-    \item Trascendenti, es: $y=x\cdot 6^x$
-\end{enumerate}
-Per calcolare il dominio di una funzione reale di variabile reale bisogna porre ogni denominatore diverso da $0$ e ogni radicando, di radicale con indice pari, maggiore o uguale a $0$.
-
-Esempio 1: $y=x^4-x^2$
-
-Non ci sono né denominatori né radicali con indici pari, quindi il dominio della funzione è $\R$.
-
-Esempio 2: $y=\dfrac{\sqrt{x-2}}{x^2+x+1}$
-
-Bisogna porre $x-2\geq0$ e $x^2+x+1\ne0$ contemporaneamente ricorrendo quindi a un sistema:
-
-$\begin{cases}
-    x-2\geq0\\
-    x^2+x+1\ne0
-\end{cases}\implies x\geq2$
-
-Quindi il dominio della funzione è l'intervallo $[2,+\infty[$.
-
-Il grafico di una funzione $f:X\to Y$ è l'insieme $\set{(x,f(x)):x\in X}$.
-
-Per capire se un grafico è un grafico di una funzione bisogna tracciare delle rette parallele all'asse $y$. Se almeno una retta interseca il grafico in più di un punto allora il grafico non rappresenta una funzione.
-\newpage
-Esempio 1: Grafico di una funzione
-
-\begin{center}
-\begin{tikzpicture}[scale=0.6, >=Stealth]
-
-  \draw[->] (-2.2,0) -- (4.6,0) node[below] {$x$};
-  \draw[->] (0,-2.8) -- (0,3.6) node[left] {$y$};
-  \node[above left] at (0,0) {$O$};
-
-  \begin{scope}
-    \clip (-2.1,-2.7) rectangle (4.5,3.5);
-    \draw[thick, smooth, samples=100, domain=-1.5:4.5]
-      plot (\x, {0.5*\x*\x*(\x-3)});
-  \end{scope}
-
-  \foreach \a in {-1,1,2}{
-    \draw[dashed] (\a,-2.8) -- (\a,3.6);
-  }
-
-  \foreach \a in {-1,1,2}{
-    \fill (\a, {0.5*\a*\a*(\a-3)}) circle (2pt);
-  }
-
-\end{tikzpicture}
-\end{center}
-Esempio 2: Grafico che non rappresenta una funzione
-
-\begin{center}
-\begin{tikzpicture}[scale=0.6, >=Stealth]
-
-  \draw[->] (-4.2,0) -- (4.6,0) node[below] {$x$};
-  \draw[->] (0,-4.2) -- (0,4.4) node[left] {$y$};
-  \node[below left, inner sep=2pt] at (0,0) {$O$};
-
-  \begin{scope}
-    \clip (-4.1,-4.1) rectangle (4.1,4.1);
-    \draw[thick, smooth, samples=100, domain=-4.2:4.2]
-      plot (\x, {sqrt(1+\x*\x)});
-    \draw[thick, smooth, samples=100, domain=-4.2:4.2]
-      plot (\x, {-sqrt(1+\x*\x)});
-  \end{scope}
-
-  \draw[dashed] (-2,-4.2) -- (-2,4.2);
-
-  \fill (-2, {sqrt(5)})  circle (2pt);
-  \fill (-2, {-sqrt(5)}) circle (2pt);
-
-\end{tikzpicture}
-\end{center}
-Per tracciare un grafico sapendo l'espressione analitica della funzione si può procedere a punti sostituendo alla $x$ dei valori opportuni alla costruzione del grafico.
-
-\begin{definizione}
-    Due funzioni $f$ e $g$ sono uguali se hanno lo stesso dominio $X$ e inoltre risulta:
-    \begin{equation}
-        f(x)=g(x)\quad\forall x\in X
-    \end{equation}
-\end{definizione}
-Esempio 1: $f(x)=x^2-1$ e $g(x)=\dfrac{x^4-1}{x^2+1}$
-
-Il dominio è uguale tra le due funzioni, il dominio è $\R$.
-
-Se poniamo $f(x)=g(x)$:
-
-$\begin{array}{l}
-    x^2-1=\dfrac{x^4-1}{x^2+1}\\
-    x^2-1=\dfrac{(x^2+1)(x^2-1)}{x^2+1}\\
-    x^2-1=x^2-1\\
-    \forall x\in\R
-\end{array}$
-
-Le due funzioni sono uguali per ogni $x$ nel dominio, quindi $f=g$.
-
-Esempio 2: $f(x)=x+1$ e $g(x)=\dfrac{x^2-1}{x-1}$
-
-Il dominio di $f(x)$ è $\R$, mentre il dominio di $g(x)$ è $\R\setminus\set{1}$ quindi $f\ne g$.
-\newpage
-\subsection{Prime proprietà delle funzioni reali di variabile reale}
-Studiare il segno di una funzione $f$ significa stabilire per quali valori del dominio $f(x)>0$, $f(x)=0$ e $f(x)<0$. Per i valori di $x$ tali che $f(x)>0$ la funzione si trova al di sopra dell'asse delle ascisse, per $f(x)=0$ si trovano gli zeri della funzione e per $f(x)<0$ la funzione si trova sotto l'asse delle ascisse.
-\begin{center}
-\begin{tikzpicture}[scale=0.55]
-
-    \fill[pattern=north east lines, pattern color=gray!65] (-4.5,0) rectangle (-4,3.5);
-    \fill[pattern=north east lines, pattern color=gray!65] (-4,-2.5) rectangle (1,0);
-    \fill[pattern=north east lines, pattern color=gray!65] (1,0) rectangle (3,3.5);
-    \fill[pattern=north east lines, pattern color=gray!65] (3,-2.5) rectangle (4.2,0);
-
-    \draw[dashed, thick, black!80] (-4,-2.5) -- (-4,3.5);
-    \draw[dashed, thick, black!80] (1,-2.5) -- (1,3.5);
-    \draw[dashed, thick, black!80] (3,-2.5) -- (3,3.5);
-
-    \draw[-{Stealth[length=2.5mm]}, thick] (-4.8,0) -- (4.8,0) node[below left, font=\small] {$x$};
-    \draw[-{Stealth[length=2.5mm]}, thick] (0,-2.8) -- (0,4.0) node[below left, font=\small] {$y$};
-
-    \draw[very thick, black, smooth, samples=100, domain=-4.1:3.15]
-        plot (\x, {0.1*(\x+4)*(\x-1)*(\x-3)});
-
-    \draw[very thick, dashed, black, smooth, samples=15, domain=-4.2:-4.1]
-        plot (\x, {0.1*(\x+4)*(\x-1)*(\x-3)});
-    \draw[very thick, dashed, black, smooth, samples=15, domain=3.15:3.25]
-        plot (\x, {0.1*(\x+4)*(\x-1)*(\x-3)});
-
-    \fill (-4, 0) circle (3pt);
-    \fill ( 1, 0) circle (3pt);
-    \fill ( 3, 0) circle (3pt);
-
-    \node[below left, fill=white, inner sep=1pt, font=\small] at (-4,-0.1) {$-4$};
-    \node[below left, fill=white, inner sep=1pt, font=\small] at (0,-0.1) {$O$};
-    \node[below right, fill=white, inner sep=1pt, font=\small] at (1,-0.1) {$1$};
-    \node[below right, fill=white, inner sep=1pt, font=\small] at (3,-0.1) {$3$};
-
-    \node[above left, font=\small] at (2.5, 2.2) {$y = f(x)$};
-
-\end{tikzpicture}
-\end{center}
-
-Le funzioni inoltre possono essere pari o dispari o nessuna delle due.
-\begin{definizione}
-    Una funzione definita da $y=f(x)$ si dice pari se per ogni $x$ appartenente al dominio della funzione anche $-x$ vi appartiene e risulta:
-    \begin{equation}
-        f(-x)=f(x)
-    \end{equation}
-    In tal caso, il grafico della funzione risulta simmetrico rispetto all'asse $y$.
-\end{definizione}
-\begin{definizione}
-    Una funzione definita da $y=f(x)$ si dice dispari se per ogni $x$ appartenente al dominio della funzione anche $-x$ vi appartiene e risulta:
-    \begin{equation}
-        f(-x)=-f(x)
-    \end{equation}
-    In tal caso, il grafico della funzione risulta simmetrico rispetto all'origine.
-\end{definizione}
-\begin{center}
-\begin{tikzpicture}[scale=0.55]
-
-    \begin{scope}
-        \draw[-{Stealth[length=2.5mm]}, thick] (-3.2,0) -- (3.2,0) node[below left, font=\small] {$x$};
-        \draw[-{Stealth[length=2.5mm]}, thick] (0,-2.2) -- (0,4.5) node[below left, font=\small] {$y$};
-        \node[above left, font=\small] at (0,0) {$O$};
-
-        \draw[very thick, black, smooth, samples=100, domain=-1.9:1.9]
-            plot (\x, {0.35*(\x)^4 - 1.4*(\x)^2});
-        \draw[very thick, dashed, black, smooth, samples=15, domain=-2.05:-1.9]
-            plot (\x, {0.35*(\x)^4 - 1.4*(\x)^2});
-        \draw[very thick, dashed, black, smooth, samples=15, domain=1.9:2.05]
-            plot (\x, {0.35*(\x)^4 - 1.4*(\x)^2});
-
-        \coordinate (P) at (1.6, {0.35*(1.6)^4 - 1.4*(1.6)^2});
-        \coordinate (P1) at (-1.6, {0.35*(-1.6)^4 - 1.4*(-1.6)^2});
-
-        \draw[dashed, thick] (P1) -- (P);
-        \fill (P) circle (3pt) node[right, font=\small] {$P$};
-        \fill (P1) circle (3pt) node[left, font=\small] {$P'$};
-
-        \node[font=\bfseries] at (0, -3.2) {funzione pari};
-    \end{scope}
-
-    \begin{scope}[xshift=9cm]
-        \draw[-{Stealth[length=2.5mm]}, thick] (-3.2,0) -- (3.2,0) node[below left, font=\small] {$x$};
-        \draw[-{Stealth[length=2.5mm]}, thick] (0,-3.2) -- (0,3.2) node[below left, font=\small] {$y$};
-        \node[above left, font=\small] at (0,0) {$O$};
-
-        \draw[very thick, black, smooth, samples=100, domain=-2.1:2.1]
-            plot (\x, {0.35*(\x)^3 - 1.5*(\x)});
-        \draw[very thick, dashed, black, smooth, samples=15, domain=-2.25:-2.1]
-            plot (\x, {0.35*(\x)^3 - 1.5*(\x)});
-        \draw[very thick, dashed, black, smooth, samples=15, domain=2.1:2.25]
-            plot (\x, {0.35*(\x)^3 - 1.5*(\x)});
-
-        \coordinate (Q) at (1.7, {0.35*(1.7)^3 - 1.5*(1.7)});
-        \coordinate (Q1) at (-1.7, {0.35*(-1.7)^3 - 1.5*(-1.7)});
-
-        \draw[dashed, thick] (Q1) -- (Q);
-        \fill (Q) circle (3pt) node[right, font=\small] {$P$};
-        \fill (Q1) circle (3pt) node[left, font=\small] {$P'$};
-
-        \node[font=\bfseries] at (0, -4.2) {funzione dispari};
-    \end{scope}
-
-\end{tikzpicture}
-\end{center}
-\newpage
-Inoltre si può anche studiare la monotonia di una funzione.
-\begin{center}
-\begin{tikzpicture}[scale=0.55]
-
-    \draw[-{Stealth[length=2.5mm]}, thick] (-8.5,0) -- (11.5,0) node[below left, font=\small] {$x$};
-    \draw[-{Stealth[length=2.5mm]}, thick] (0,-2.5) -- (0,7.5) node[below left, font=\small] {$y$};
-    \node[above left, font=\small] at (0,0) {$O$};
-
-    \draw[dashed, thin, black!60] (-7,0) -- (-7, 1);
-    \draw[dashed, thin, black!60] (-4,0) -- (-4, 5);
-    \draw[dashed, thin, black!60] (2,0)  -- (2, -1);
-    \draw[dashed, thin, black!60] (5,0)  -- (5, 6);
-    \draw[dashed, thin, black!60] (10,0) -- (10, 6);
-
-    \draw[very thick, black, ->-={0.5}] (-7, 1) -- (-4, 5);
-
-    \draw[very thick, black, smooth, samples=100, domain=-4:2]
-        plot (\x, { (1/18)*(\x)^3 + (1/6)*(\x)^2 - (4/3)*(\x) + (5/9) });
-    \draw[very thick, black, -{Stealth[length=2.5mm]}, samples=5, domain=-1.1:-1]
-        plot (\x, { (1/18)*(\x)^3 + (1/6)*(\x)^2 - (4/3)*(\x) + (5/9) });
-
-    \draw[very thick, black, smooth, samples=100, domain=2:5]
-        plot (\x, { (-14/27)*(\x-2)^3 + (7/3)*(\x-2)^2 - 1 });
-    \draw[very thick, black, -{Stealth[length=2.5mm]}, samples=5, domain=3.4:3.5]
-        plot (\x, { (-14/27)*(\x-2)^3 + (7/3)*(\x-2)^2 - 1 });
-
-    \draw[very thick, black, ->-={0.5}] (5, 6) -- (10, 6);
-
-    \fill (-7, 1)  circle (3pt) node[above left, font=\small] {$A$};
-    \fill (-4, 5)  circle (3pt) node[above, font=\small] {$B$};
-    \fill ( 2, -1) circle (3pt) node[below left, font=\small] {$C$};
-    \fill ( 5, 6)  circle (3pt) node[above left, font=\small] {$D$};
-    \fill (10, 6)  circle (3pt) node[above, font=\small] {$E$};
-
-    \node[below left, fill=white, inner sep=1pt, font=\small] at (-7,-0.1) {$-7$};
-    \node[below left, fill=white, inner sep=1pt, font=\small] at (-4,-0.1) {$-4$};
-    \node[above left, fill=white, inner sep=1pt, font=\small] at (2,0) {$2$};
-    \node[below right, fill=white, inner sep=1pt, font=\small] at (5,-0.1) {$5$};
-    \node[below right, fill=white, inner sep=1pt, font=\small] at (10,-0.1) {$10$};
-
-\end{tikzpicture}
-\end{center}
-Questa funzione è strettamente crescente in $[A,B]$, strettamente decrescente in $[B,C]$, strettamente crescente in $[C,D]$ e costante in $[D,E]$.
-\begin{definizione}
-    Considerando una funzione $f$, sia $I\subseteq D_f$.
-    \begin{enumerate}
-        \item $f$ si dice strettamente crescente in $I$ se:
-        \begin{equation}
-            x_1<x_2\implies f(x_1)<f(x_2)\quad \forall x_1,x_2\in I
-        \end{equation}
-        \item $f$ si dice strettamente decrescente in $I$ se:
-        \begin{equation}
-            x_1<x_2\implies f(x_1)>f(x_2)\quad \forall x_1,x_2\in I
-        \end{equation}
-        \item $f$ si dice costante in $I$ se:
-        \begin{equation}
-            f(x_1)=f(x_2)\quad \forall x_1,x_2\in I
-        \end{equation}
-    \end{enumerate}
-\end{definizione}
-\begin{definizione}
-    Considerando una funzione $f$, sia $I\subseteq D_f$.
-    \begin{enumerate}
-        \item $f$ si dice crescente in senso lato in $I$ se:
-        \begin{equation}
-            x_1<x_2\implies f(x_1)\leq f(x_2)\quad \forall x_1,x_2\in I
-        \end{equation}
-        \item $f$ si dice decrescente in senso lato in $I$ se:
-        \begin{equation}
-            x_1<x_2\implies f(x_1)\geq f(x_2)\quad \forall x_1,x_2\in I
-        \end{equation}
-    \end{enumerate}
-\end{definizione}
-\begin{definizione}
-    Una funzione crescente o decrescente in un insieme $I$ viene detta monotòna in $I$.
-\end{definizione}
-\newpage
-\subsection{Funzioni iniettive, suriettive, biiettive}
-Le funzioni si possono classificare in base al loro comportamento rispetto al codominio.
-\begin{definizione}
-    Una funzione $f:X\to Y$ si dice iniettiva se ogni elemento di $Y$ ha al massimo una controimmagine in $X$.
-\end{definizione}
-\begin{figure}[htbp]
-  \centering
-
-  \begin{minipage}[t]{0.45\textwidth}
-    \centering
-    \begin{tikzpicture}[scale=0.45, >=Latex]
-
-      \draw[thick, ->] (-6.5, 0) -- (2.2, 0) node[below left] {$x$};
-      \draw[thick, ->] (0, -2.5) -- (0, 5.5) node[below left] {$y$};
-      \node[below left] at (0, 0) {$O$};
-
-      \draw[dashed, thick] (-6.5, -1.5) -- (1.8, -1.5);
-      \draw[dashed, thick] (-6.5, 2.0) -- (1.8, 2.0);
-      \draw[dashed, thick] (-6.5, 3.5) -- (1.8, 3.5);
-
-      \draw[very thick, domain=-5.5:1.6, samples=100] plot (\x, {2.5 * (1.4^\x)});
-
-      \draw[very thick, dashed, domain=-6.3:-5.5, samples=20] plot (\x, {2.5 * (1.4^\x)});
-      \draw[very thick, dashed, domain=1.6:1.95, samples=20] plot (\x, {2.5 * (1.4^\x)});
-
-      \node at (-3.8, 1.3) {$y = f(x)$};
-    \end{tikzpicture}
-    \caption{La funzione $f(x)$ è iniettiva.}
-  \end{minipage}
-  \hfill
-
-  \begin{minipage}[t]{0.45\textwidth}
-    \centering
-    \begin{tikzpicture}[scale=0.45, >=Latex]
-
-      \draw[thick, ->] (-4.5, 0) -- (4.5, 0) node[below left] {$x$};
-      \draw[thick, ->] (0, -3.8) -- (0, 4.5) node[below left] {$y$};
-      \node[below left] at (0, 0) {$O$};
-
-      \draw[dashed, thick] (-4.3, 2.0) -- (4.3, 2.0);
-      \draw[dashed, thick] (-4.3, -2.0) -- (4.3, -2.0);
-      \draw[dashed, thick] (-4.3, -3.0) -- (4.3, -3.0);
-
-      \draw[very thick, smooth, domain=-2.1:2.1, samples=150] plot (\x, {0.8 * \x * \x});
-
-      \draw[very thick, dashed, smooth, domain=-2.3:-2.1, samples=20] plot (\x, {0.8 * \x * \x});
-      \draw[very thick, dashed, smooth, domain=2.1:2.3, samples=20] plot (\x, {0.8 * \x * \x});
-
-      \node at (2.8, 1.0) {$y = g(x)$};
-    \end{tikzpicture}
-    \caption{La funzione $g(x)$ non è iniettiva.}
-  \end{minipage}
-\end{figure}
-\begin{definizione}
-    Una funzione $f:X\to Y$ si dice suriettiva se ogni elemento di $Y$ ha almeno una controimmagine in $X$.
-\end{definizione}
-\begin{figure}[htbp]
-  \centering
-
-  \begin{minipage}[t]{0.45\textwidth}
-    \centering
-    \begin{tikzpicture}[scale=0.45, >=Latex]
-
-      \draw[thick, ->] (-4.5, 0) -- (4.5, 0) node[below left] {$x$};
-      \draw[thick, ->] (0, -4.5) -- (0, 4.5) node[below left] {$y$};
-      \node[above left] at (0, 0) {$O$};
-
-      \draw[dashed, thick] (-4.3, 1.5) -- (4.3, 1.5);
-      \draw[dashed, thick] (-4.3, -0.5) -- (4.3, -0.5);
-      \draw[dashed, thick] (-4.3, -3.5) -- (4.3, -3.5);
-
-      \draw[very thick, smooth, domain=-1.95:3.8, samples=150] plot (\x, {0.25 * \x * \x * \x - 0.75 * \x * \x});
-
-      \draw[very thick, dashed, smooth, domain=-2.15:-1.95, samples=20] plot (\x, {0.25 * \x * \x * \x - 0.75 * \x * \x});
-      \draw[very thick, dashed, smooth, domain=3.8:4.0, samples=20] plot (\x, {0.25 * \x * \x * \x - 0.75 * \x * \x});
-
-      \fill (3.47, 1.5) circle (3.5pt);
-      \fill (-0.73, -0.5) circle (3.5pt);
-      \fill (1.0, -0.5) circle (3.5pt);
-      \fill (2.73, -0.5) circle (3.5pt);
-      \fill (-1.78, -3.5) circle (3.5pt);
-
-      \node at (-3.1, -1.8) {$y = f(x)$};
-    \end{tikzpicture}
-    \caption{La funzione $f(x)$ è suriettiva.}
-  \end{minipage}
-  \hfill
-
-  \begin{minipage}[t]{0.45\textwidth}
-    \centering
-    \begin{tikzpicture}[scale=0.45, >=Latex]
-
-      \draw[thick, ->] (-4.5, 0) -- (4.5, 0) node[below left] {$x$};
-      \draw[thick, ->] (0, -3.8) -- (0, 4.5) node[below left] {$y$};
-      \node[below left] at (0, 0) {$O$};
-
-      \draw[dashed, thick] (-4.3, 2.0) -- (4.3, 2.0);
-      \draw[dashed, thick] (-4.3, -2.0) -- (4.3, -2.0);
-      \draw[dashed, thick] (-4.3, -3.0) -- (4.3, -3.0);
-
-      \draw[very thick, smooth, domain=-2.1:2.1, samples=150] plot (\x, {0.8 * \x * \x});
-
-      \draw[very thick, dashed, smooth, domain=-2.3:-2.1, samples=20] plot (\x, {0.8 * \x * \x});
-      \draw[very thick, dashed, smooth, domain=2.1:2.3, samples=20] plot (\x, {0.8 * \x * \x});
-
-      \fill (-1.58, 2.0) circle (3.5pt);
-      \fill (1.58, 2.0) circle (3.5pt);
-
-      \node at (2.8, 1.0) {$y = g(x)$};
-    \end{tikzpicture}
-    \caption{La funzione $g(x)$ non è suriettiva.}
-  \end{minipage}
-\end{figure}
-\begin{definizione}
-    Una funzione $f:X\to Y$ che è sia iniettiva sia suriettiva si dice biiettiva.
-\end{definizione}
-\begin{figure}[htbp]
-  \centering
-
-  \begin{minipage}[t]{0.45\textwidth}
-    \centering
-    \begin{tikzpicture}[scale=0.45, >=Latex]
-
-      \draw[thick, ->] (-4.5, 0) -- (4.5, 0) node[below left] {$x$};
-      \draw[thick, ->] (0, -4.5) -- (0, 4.5) node[below left] {$y$};
-      \node[below left] at (0, 0) {$O$};
-
-      \draw[dashed, thick] (-4.3, 3.0) -- (4.3, 3.0);
-      \draw[dashed, thick] (-4.3, 1.8) -- (4.3, 1.8);
-      \draw[dashed, thick] (-4.3, -2.5) -- (4.3, -2.5);
-
-      \draw[very thick, smooth, domain=-3.0:3.0, samples=150] plot (\x, {0.15 * \x * \x * \x});
-
-      \draw[very thick, dashed, smooth, domain=-3.15:-3.0, samples=20] plot (\x, {0.15 * \x * \x * \x});
-      \draw[very thick, dashed, smooth, domain=3.0:3.15, samples=20] plot (\x, {0.15 * \x * \x * \x});
-
-      \node at (2.5, -1.2) {$y = f(x)$};
-    \end{tikzpicture}
-    \caption{La funzione $f(x)$ è biiettiva.}
-  \end{minipage}
-  \hfill
-
-  \begin{minipage}[t]{0.45\textwidth}
-    \centering
-    \begin{tikzpicture}[scale=0.45, >=Latex]
-
-      \draw[thick, ->] (-4.5, 0) -- (4.5, 0) node[below left] {$x$};
-      \draw[thick, ->] (0, -4.5) -- (0, 4.5) node[below left] {$y$};
-      \node[below left] at (0, 0) {$O$};
-
-      \draw[dashed, thick] (-4.3, 1.8) -- (4.3, 1.8);
-      \draw[dashed, thick] (-4.3, -1.8) -- (4.3, -1.8);
-
-      \draw[very thick, smooth, domain=-2.25:2.25, samples=150] plot (\x, {0.7 * \x * \x * \x - 2.6 * \x});
-
-      \draw[very thick, dashed, smooth, domain=-2.35:-2.25, samples=20] plot (\x, {0.7 * \x * \x * \x - 2.6 * \x});
-      \draw[very thick, dashed, smooth, domain=2.25:2.35, samples=20] plot (\x, {0.7 * \x * \x * \x - 2.6 * \x});
-
-      \node at (2.8, -3.1) {$y = g(x)$};
-    \end{tikzpicture}
-    \caption{La funzione $g(x)$ non è biiettiva.}
-  \end{minipage}
-\end{figure}
-\newpage
-Questa classificazione può essere vista anche mediante la seguente rappresentazione insiemistica.
-\begin{figure}[htbp]
-  \centering
-  \begin{tikzpicture}[scale=0.85]
-
-    \draw[thick] (-4.5, -2.5) rectangle (4.5, 2.5);
-    \node at (0, 2.8) {\textbf{Funzioni}};
-
-    \draw[thick] (-1.2, 0) ellipse (2.4cm and 1.5cm);
-    \draw[thick] (1.2, 0) ellipse (2.4cm and 1.5cm);
-
-    \node at (-2.3, 0) {iniettive};
-    \node at (0, 0) {biiettive};
-    \node at (2.3, 0) {suriettive};
-    \node at (0, -1.9) {né iniettive né suriettive};
-  \end{tikzpicture}
-  \caption{Diagramma di Venn delle funzioni.}
-\end{figure}
-\newpage
-\subsection{Funzioni composte}
-\begin{definizione}
-    Date due funzioni $f$ e $g$, si dice funzione composta di $f$ e $g$, e si indica con il simbolo $g\circ f$, la funzione definita da:
-    \begin{equation}
-        (g\circ f)(x)=g(f(x))
-    \end{equation}
-\end{definizione}
-Il dominio di $g\circ f$ è costituito da tutti gli elementi appartenenti al dominio di $f$ tali che $f(x)$ appartiene al dominio di $g$.
-
-ESEMPIO: $f(x)=x-1\quad g(x)=\sqrt{x+3}$
-
-$\begin{array}{ll}
-    (g\circ f)(x)=g(f(x))=g(x-1)=\sqrt{(x-1)+3}=\sqrt{x+2} & D=[-2,+\infty[ \\
-    (f\circ g)(x)=f(g(x))=f(\sqrt{x+3})=\sqrt{x+3}-1 & D=[-3,+\infty[
-\end{array}$
-
-Ciò mostra che $f\circ g\ne g\circ f$, quindi la composizione di due funzioni non è commutativa.
-\newpage
-\subsection{Funzione inversa}
-
-\noindent
-\begin{minipage}[t]{0.32\textwidth}
-\vspace{0pt}
-\centering
-\begin{tikzpicture}[scale=0.78, >=Stealth, thick]
-
-    \draw[->] (-0.3,0) -- (4.1,0) node[right] {$x$};
-    \draw[->] (0,-0.3) -- (0,3.5) node[above] {$y$};
-    \node[below left] at (0,0) {$O$};
-
-    \node at (2,4.5) {$f:[a,b]\longrightarrow\mathbb{R}$};
-
-    \draw plot[smooth] coordinates {
-        (0.6,3) (1.1,2.9) (1.6,2.6)
-        (2.1,2.0) (2.6,1.2) (3.2,0.5)
-    };
-
-    \fill (0.6,3) circle (2pt);
-    \fill (3.2,0.5) circle (2pt);
-    \fill (2.1,2.0) circle (2pt);
-
-    \draw[dashed] (0.6,3) -- (0.6,0);
-    \draw[dashed] (0,3) -- (0.6,3);
-    \draw[dashed] (3.2,0.5) -- (3.2,0);
-    \draw[dashed] (0,0.5) -- (3.2,0.5);
-
-    \draw[->] (2.1,0) -- (2.1,2.0);
-    \draw[->] (2.1,2.0) -- (0,2.0);
-
-    \node[left] at (0,3) {$d$};
-    \node[left] at (0,2.0) {$y_0$};
-    \node[left] at (0,0.5) {$c$};
-
-    \node[below] at (0.6,0) {$a$};
-    \node[below] at (2.1,0) {$x_0$};
-    \node[below] at (3.2,0) {$b$};
-
-\end{tikzpicture}
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.32\textwidth}
-\vspace{0pt}
-\centering
-\begin{tikzpicture}[scale=0.78, >=Stealth, thick]
-
-    \draw[->] (-0.3,0) -- (4.1,0) node[right] {$x$};
-    \draw[->] (0,-0.3) -- (0,3.5) node[above] {$y$};
-    \node[below left] at (0,0) {$O$};
-
-    \node at (2,4.5) {$f^{-1}:[c,d]\longrightarrow[a,b]$};
-
-    \draw[decorate,decoration={brace,amplitude=4pt,mirror}]
-        (0.8,4.1) -- (3.2,4.1);
-    \node at (2,3.7) {\small è una funzione};
-
-    \draw plot[smooth] coordinates {
-        (0.6,3) (1.1,2.9) (1.6,2.6)
-        (2.1,2.0) (2.6,1.2) (3.2,0.5)
-    };
-
-    \fill (0.6,3) circle (2pt);
-    \fill (3.2,0.5) circle (2pt);
-    \fill (2.1,2.0) circle (2pt);
-
-    \draw[dashed] (0.6,3) -- (0.6,0);
-    \draw[dashed] (0,3) -- (0.6,3);
-    \draw[dashed] (3.2,0.5) -- (3.2,0);
-    \draw[dashed] (0,0.5) -- (3.2,0.5);
-
-    \draw[->] (0,2.0) -- (2.1,2.0);
-    \draw[->] (2.1,2.0) -- (2.1,0);
-
-    \node[left] at (0,3) {$d$};
-    \node[left] at (0,2.0) {$y_0$};
-    \node[left] at (0,0.5) {$c$};
-
-    \node[below] at (0.6,0) {$a$};
-    \node[below] at (2.1,0) {$x_0$};
-    \node[below] at (3.2,0) {$b$};
-
-\end{tikzpicture}
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.32\textwidth}
-\vspace{0pt}
-\centering
-\begin{tikzpicture}[scale=0.78, >=Stealth, thick]
-
-    \draw[->] (-0.3,0) -- (4.1,0) node[right] {$x$};
-    \draw[->] (0,-0.3) -- (0,3.5) node[above] {$y$};
-    \node[below left] at (0,0) {$O$};
-
-    \node at (2,4.5) {$f^{-1}:[c,d]\longrightarrow[a,b]$};
-
-    \draw[decorate,decoration={brace,amplitude=4pt,mirror}]
-        (0.8,4.1) -- (3.2,4.1);
-    \node at (2,3.7) {\small non è una funzione};
-
-    \draw plot[smooth] coordinates {
-        (0.6,3)
-        (0.85,2.2)
-        (1.1,1.5)
-        (1.4,1.1)
-        (1.7,1.15)
-        (1.9,1.5)
-        (2.2,1.85)
-        (2.4,1.85)
-        (2.6,1.5)
-        (2.9,0.9)
-        (3.2,0.5)
-    };
-
-    \fill (0.6,3) circle (2pt);
-    \fill (3.2,0.5) circle (2pt);
-
-    \draw[dashed] (0.6,3) -- (0.6,0);
-    \draw[dashed] (0,3) -- (0.6,3);
-    \draw[dashed] (3.2,0.5) -- (3.2,0);
-    \draw[dashed] (0,0.5) -- (3.2,0.5);
-
-    \draw[->] (0,1.5) -- (1.1,1.5);
-    \draw[->] (1.1,1.5) -- (1.9,1.5);
-    \draw[->] (1.9,1.5) -- (2.6,1.5);
-
-    \draw[->] (1.1,1.5) -- (1.1,0);
-    \draw[->] (1.9,1.5) -- (1.9,0);
-    \draw[->] (2.6,1.5) -- (2.6,0);
-
-    \node[left] at (0,3) {$d$};
-    \node[left] at (0,1.5) {$y_0$};
-    \node[left] at (0,0.5) {$c$};
-
-    \node[below] at (0.6,0) {$a$};
-    \node[below] at (1.1,0) {$x_0$};
-    \node[below] at (1.9,0) {$x_1$};
-    \node[below] at (2.6,0) {$x_2$};
-    \node[below] at (3.2,0) {$b$};
-
-\end{tikzpicture}
-\end{minipage}
-\par
-\begin{definizione}[Funzione invertibile\footnote{Il simbolo $f^{-1}$ indica la funzione inversa di $f$, non ha il significato di $f$ elevato alla $-1$, cioè di $\dfrac{1}{f}$.}]
-    Una funzione $f$ si dice invertibile se e solo se definisce una corrispondenza biunivoca tra il suo dominio e il suo insieme immagine: in tal caso, si chiama funzione inversa di $f$, e si indica con il simbolo $f^{-1}$, la funzione che associa a ciascun elemento di $f$ la sua controimmagine.
-\end{definizione}
-La condizione di invertibilità equivale a richiedere che la funzione sia iniettiva, cioè che ogni retta orizzontale intersechi il grafico in uno e un solo punto.
-
-Si consideri $P(a,b)$ un punto appartenente al grafico della funzione $f$. Ciò significa che $f(a)=b$, vale a dire $f^{-1}(b)=a$. Dunque se $P(a,b)$ appartiene al grafico di $f$, allora $P'(b,a)$ appartiene al grafico di $f^{-1}$.
-
-\begin{center}
-
-\begin{tikzpicture}[scale=1.1, >=stealth]
-
-    \draw[->] (-0.5,0) -- (4.5,0) node[right] {$x$};
-    \draw[->] (0,-0.5) -- (0,4.5) node[above] {$y$};
-    \node[below left] at (0,0) {$O$};
-
-    \draw[thick, dashed] (-0.5,-0.5) -- (4.3,4.3);
-    \node[above right] at (3.2,3.2) {$y=x$};
-
-    \coordinate (O) at (0,0);
-    \coordinate (P) at (3,1.5);
-    \coordinate (Pp) at (1.5,3);
-
-    \coordinate (A) at (3,0);
-    \coordinate (B) at (0,3);
-
-    \draw (O) -- (B) -- (Pp) -- cycle;
-    \draw (O) -- (A) -- (P) -- cycle;
-
-    \draw (Pp) -- (P);
-
-    \draw[thick] (O) -- (P);
-    \draw[thick] (O) -- (Pp);
-
-    \draw (0,2.8) -- (0.2,2.8) -- (0.2,3);
-    \draw (2.8,0) -- (2.8,0.2) -- (3,0.2);
-
-    \draw (2.12,2.12) -- (2.26,1.98) -- (2.40,2.12);
-
-    \node[above left] at (Pp) {$P'(b,a)$};
-    \node[right] at (P) {$P(a,b)$};
-
-\end{tikzpicture}
-
-\end{center}
-\begin{osservazione}
-    Il grafico della funzione $f^{-1}$, inversa della funzione $f$, è il simmetrico del grafico di $f$ rispetto alla bisettrice del primo e del terzo quadrante.
-\end{osservazione}
-ESEMPIO:
-\begin{center}
-    \begin{tikzpicture}
-  \begin{axis}[
-    axis lines=middle,
-    axis line style={-Stealth},
-    axis equal,
-    xmin=-6, xmax=8,
-    ymin=-6, ymax=8,
-    grid=none,
-    major grid style={gray!25},
-    minor tick num=0,
-    xtick=\empty,
-    ytick=\empty,
-    xlabel={$x$},
-    ylabel={$y$},
-    legend style={
-      at={(0.02,0.98)},
-      anchor=north west,
-      draw=none,
-      fill=white,
-      cells={align=left}
-    },
-    clip=false,
-    every axis plot/.append style={line cap=round, line join=round}
-  ]
-
-    \addplot[
-      black,
-      dashed,
-      thick,
-      domain=-6:8,
-      samples=2
-    ] {x};
-    \node[font=\small, anchor=west, inner sep=3pt] at (axis cs:8,8) {$y=x$};
-
-    \addplot[
-      black,
-      very thick,
-      mark=*,
-      mark size=2.3pt
-    ] coordinates {
-      (-5,-5)
-      (1,-2)
-      (3,1)
-      (7,3)
-    };
-    \node[font=\small, anchor=north, inner sep=2pt] at (axis cs:7,2.2) {$y=f(x)$};
-
-    \foreach \x/\y/\pos in {
-      -5/-5/below left,
-       1/-2/below right,
-       3/ 1/below right,
-       7/ 3/above right
-    }{
-      \edef\tmp{\noexpand\node[font=\noexpand\footnotesize, inner sep=1pt] at (axis cs:\x,\y) [\pos] {$(\x,\y)$};}\tmp
-    }
-
-    \addplot[
-      black,
-      very thick,
-      mark=*,
-      mark size=2.3pt
-    ] coordinates {
-      (-5,-5)
-      (-2,1)
-      (1,3)
-      (3,7)
-    };
-    \node[font=\small, anchor=east, inner sep=2pt] at (axis cs:2,6) {$y=f^{-1}(x)$};
-
-    \foreach \x/\y/\pos in {
-      -2/ 1/above left,
-       1/ 3/above left,
-       3/ 7/right
-    }{
-      \edef\tmp{\noexpand\node[font=\noexpand\footnotesize, inner sep=1pt] at (axis cs:\x,\y) [\pos] {$(\x,\y)$};}\tmp
-    }
-
-    
-
-  \end{axis}
-\end{tikzpicture}
-
-\end{center}
-Se $f$ è definita dall'equazione $y=f(x)$ allora $f^{-1}$ è definita dall'equazione: $x=f(y)$.
-
-ESEMPIO: $f(x)=\sqrt[3]{x}-1$
-
-$\begin{array}{l}
-    y=\sqrt[3]{x}-1\\
-    x=\sqrt[3]{y}-1\\
-    \sqrt[3]{y}-1=x\\
-    \sqrt[3]{y}=x+1\\
-    y=(x+1)^3\\
-    f^{-1}(x)=(x+1)^3
-\end{array}$
-\newpage
-\section{Piano cartesiano, retta e trasformazioni}
-\subsection{Piano cartesiano e distanza fra due punti}
-Il piano cartesiano è un piano riferito a un sistema di riferimento cartesiano ortogonale, nel quale ogni punto è identificato da una coppia di numeri reali, detti coordinate. La coordinata $x$ rappresenta l’ascissa del punto, mentre la coordinata $y$ rappresenta l’ordinata. I due assi sono perpendicolari tra loro e sono caratterizzati da una direzione, un verso e un nome. L’asse delle ascisse ($x$) è una retta orizzontale orientata verso destra, mentre l’asse delle ordinate ($y$) è una retta verticale orientata verso l’alto. Il punto di intersezione dei due assi si chiama origine ed è indicato con la lettera $O$. I due assi suddividono il piano in quattro quadranti, nei quali le coordinate $x$ e $y$ possono assumere valori strettamente positivi o strettamente negativi, a seconda del quadrante.
-\begin{figure}[htpb]
-	\begin{center}
-		
-		
-		\begin{tikzpicture}[scale=1.1, >=stealth]
-			
-			% Quadranti
-			\node[font=\Large\bfseries, blue!70] at (2,1.5) {I};
-			\node[font=\Large\bfseries, blue!70] at (-2,1.5) {II};
-			\node[font=\Large\bfseries, blue!70] at (-2,-1.5) {III};
-			\node[font=\Large\bfseries, blue!70] at (2,-1.5) {IV};
-			
-			% Assi cartesiani
-			\draw[->, thick] (-4.3,0) -- (4.5,0)
-			node[right] {$x$ (ascisse)};
-			\draw[->, thick] (0,-3.3) -- (0,3.5)
-			node[above] {$y$ (ordinate)};
-			
-			% Origine
-			\fill (0,0) circle (2pt);
-			\node[below left] at (0,0) {$O$};
-			
-			% Segni delle coordinate
-			\node at (2.8,2.4) {$x>0,\ y>0$};
-			\node at (-2.8,2.4) {$x<0,\ y>0$};
-			\node at (-2.8,-2.4) {$x<0,\ y<0$};
-			\node at (2.8,-2.4) {$x>0,\ y<0$};
-			
-			% Versi positivi
-			\node[below] at (3.2,0) {\small verso positivo};
-			\node[rotate=90] at (0.45,2.5) {\small verso positivo};
-			
-		\end{tikzpicture}
-		
-		\caption{Elementi del piano cartesiano.}
-	\end{center}
-\end{figure}
-\newline
-Per calcolare la distanza tra due punti del piano cartesiano, si utilizzano formule diverse a seconda delle coordinate dei punti e della loro posizione.
-
-\begin{prop}[Distanza fra due punti aventi la stessa ascissa]
-	Dati due punti $A(x_A,y_A)$ e $B(x_B,y_B)$, se
-	$x_A=x_B$, il segmento $AB$ è parallelo all'asse
-	delle ordinate. La distanza tra i due punti si
-	ottiene calcolando il valore assoluto della
-	differenza delle loro ordinate. In simboli:
-	\begin{equation}
-		AB=|y_A-y_B|.
-	\end{equation}
-\end{prop}
-
-
-\begin{prop}[Distanza fra due punti aventi la stessa ordinata]
-	Dati due punti $A(x_A,y_A)$ e $B(x_B,y_B)$,
-	se $y_A=y_B$, il segmento $AB$ è parallelo
-	all'asse delle ascisse. La distanza tra i due
-	punti si calcola come il valore assoluto della
-	differenza delle loro ascisse. In simboli:
-	\begin{equation}
-		AB=|x_A-x_B|.
-	\end{equation}
-\end{prop}
-\newpage
-
-\begin{prop}[Distanza fra due punti nel piano cartesiano]
-	Dati due punti $A(x_A,y_A)$ e $B(x_B,y_B)$,
-	la distanza tra essi si determina applicando il
-	teorema di Pitagora al triangolo rettangolo avente
-	$AB$ come ipotenusa. Si ottiene quindi:
-	\begin{equation}
-		AB=\sqrt{(x_A-x_B)^2+(y_A-y_B)^2}.
-	\end{equation}
-\end{prop}
-
-\begin{figure}[htpb]
-	\begin{center}
-		
-		
-		
-		
-		\begin{tikzpicture}[scale=1.1, >=stealth]
-			
-			% Coordinate dei punti
-			\coordinate (A) at (2,1.3);
-			\coordinate (B) at (5,3.8);
-			\coordinate (H) at (5,1.3);
-			
-			% Assi cartesiani
-			\draw[->, thick, gray!70] (0,-0.5) -- (0,4.8)
-			node[above] {$y$};
-			\draw[->, thick, gray!70] (-0.5,0) -- (7,0)
-			node[right] {$x$};
-			
-			% Proiezioni tratteggiate corrette
-			\draw[dashed, gray!70] (0,1.3) -- (A);
-			\draw[dashed, gray!70] (0,3.8) -- (B);
-			\draw[dashed, gray!70] (2,0) -- (A);
-			\draw[dashed, gray!70] (5,0) -- (B);
-			
-			% Triangolo rettangolo ABH
-			\draw[thick, blue!70!black] (A) -- (B);
-			\draw[thick, gray!70!black] (A) -- (H);
-			\draw[thick, gray!70!black] (H) -- (B);
-			
-			% Angolo retto in H
-			\draw (H) ++(-0.25,0) -- ++(0,0.25)
-			-- ++(0.25,0);
-			
-			% Punti
-			\fill (A) circle (1.5pt);
-			\fill (B) circle (1.5pt);
-			\fill (H) circle (1.5pt);
-			
-			% Etichette dei punti
-			\node[above left] at (A) {$A(x_A,y_A)$};
-			\node[above right] at (B) {$B(x_B,y_B)$};
-			\node[below right] at (H) {$H(x_B,y_A)$};
-			
-			% Coordinate sugli assi
-			\node[below] at (2,0) {$x_A$};
-			\node[below] at (5,0) {$x_B$};
-			
-			\node[left] at (0,1.3) {$y_A$};
-			\node[left] at (0,3.8) {$y_B$};
-			
-			% Lunghezza del cateto orizzontale
-			\node[below] at (3.5,1.3)
-			{$|x_A-x_B|$};
-			
-			% Lunghezza del cateto verticale
-			\node[right] at (5,2.55)
-			{$|y_A-y_B|$};
-			
-			% Etichetta AB senza valore assoluto
-			\node[blue!70!black] at (3.1,2.8)
-			{$AB$};
-			
-		\end{tikzpicture}
-		
-		
-		
-		\caption{Rappresentazione grafica dell'applicazione del Teorema di Pitagora.}
-	\end{center}
-\end{figure}
-\clearpage
-\subsection{Punto medio di un segmento e baricentro di un triangolo}
-
-\begin{reg}[Punto medio di un segmento nel piano cartesiano]
-	Dati due punti $A(x_A,y_A)$ e $B(x_B,y_B)$ nel piano cartesiano, il punto medio $M(x_M,y_M)$ del segmento $AB$ ha coordinate pari alla semisomma delle coordinate dei due estremi. In particolare, l'ascissa di $M$ si ottiene calcolando la semisomma delle ascisse di $A$ e $B$ mentre l'ordinata si ottiene calcolando la semisomma delle rispettive ordinate. In simboli:
-	\begin{equation}
-		M\left(\frac{x_A+x_B}{2},\frac{y_A+y_B}{2}\right).
-	\end{equation}
-\end{reg}
-
-\begin{prop}[Baricentro di un triangolo nel piano cartesiano]
-	Dato il triangolo $A\triacc{B}C$, avente vertici $A(x_A,y_A)$, $B(x_B,y_B)$ e $C(x_C,y_C)$, il suo baricentro $G(x_G,y_G)$ è il punto di intersezione delle tre mediane. Le coordinate del baricentro si ottengono calcolando la media aritmetica delle ascisse e delle ordinate dei vertici del triangolo. In simboli:
-	\begin{equation}
-		G\left(\frac{x_A+x_B+x_C}{3},\frac{y_A+y_B+y_C}{3}\right).
-	\end{equation}
-\end{prop}
-
-\begin{figure}[htpb]
-	\centering
 	
-	% Disegno del punto medio
-	\begin{minipage}[t]{0.48\textwidth}
-		\centering
-		\begin{tikzpicture}[scale=0.75, >=stealth]
-			
-			% Punti
-			\coordinate (A) at (1,1);
-			\coordinate (B) at (5,3);
-			\coordinate (M) at (3,2);
-			
-			% Assi cartesiani neri
-			\draw[->, thick, black] (-0.5,0) -- (6,0)
-			node[right] {$x$};
-			\draw[->, thick, black] (0,-0.5) -- (0,4)
-			node[above] {$y$};
-			
-			% Segmento AB
-			\draw[thick, blue!70!black] (A) -- (B);
-			
-			% Punti
-			\fill (A) circle (2pt);
-			\fill (B) circle (2pt);
-			\fill (M) circle (2.5pt);
-			
-			% Etichette
-			\node[below right=3pt] at (A) {$A(x_A,y_A)$};
-			\node[above right=3pt] at (B) {$B(x_B,y_B)$};
-			\node[above left=3pt] at (M) {$M(x_M,y_M)$};
-			
-		\end{tikzpicture}
-		
-		\caption{Punto medio di un segmento.}
-	\end{minipage}
-	\hfill
-	% Disegno del baricentro
-	\begin{minipage}[t]{0.48\textwidth}
-		\centering
-		\begin{tikzpicture}[scale=0.75, >=stealth]
-			
-			% Vertici del triangolo
-			\coordinate (A) at (0.8,0.6);
-			\coordinate (B) at (5.5,1);
-			\coordinate (C) at (2.5,4.2);
-			
-			% Punti medi dei lati
-			\coordinate (D) at ($(B)!0.5!(C)$);
-			\coordinate (E) at ($(A)!0.5!(C)$);
-			\coordinate (F) at ($(A)!0.5!(B)$);
-			
-			% Baricentro
-			\coordinate (G) at (2.933,1.933);
-			
-			% Assi cartesiani neri
-			\draw[->, thick, black] (-0.5,0) -- (6.2,0)
-			node[right] {$x$};
-			\draw[->, thick, black] (0,-0.5) -- (0,4.8)
-			node[above] {$y$};
-			
-			% Triangolo
-			\draw[thick, blue!70!black] (A) -- (B) -- (C) -- cycle;
-			
-			% Mediane
-			\draw[dashed, red!70!black] (A) -- (D);
-			\draw[dashed, red!70!black] (B) -- (E);
-			\draw[dashed, red!70!black] (C) -- (F);
-			
-			% Punti
-			\fill (A) circle (2pt);
-			\fill (B) circle (2pt);
-			\fill (C) circle (2pt);
-			\fill (D) circle (2pt);
-			\fill (E) circle (2pt);
-			\fill (F) circle (2pt);
-			\fill[red!70!black] (G) circle (2.5pt);
-			
-			% Etichette dei vertici
-			\node[below left=3pt] at (A) {$A$};
-			\node[below right=3pt] at (B) {$B$};
-			\node[above=4pt] at (C) {$C$};
-			
-			% Etichette dei punti medi
-			\node[right=4pt] at (D) {$D$};
-			\node[left=4pt] at (E) {$E$};
-			\node[below=4pt] at (F) {$F$};
-			
-			% Etichetta del baricentro
-			\node[below left=4pt, red!70!black] at (G) {$G$};
-			
-		\end{tikzpicture}
-		
-		\caption{Baricentro di un triangolo.}
-	\end{minipage}
+	\maketitle
+	\tableofcontents
 	
-\end{figure}
-\clearpage
-
-\subsection{Funzioni lineari}
-
-Una funzione lineare è una funzione la cui rappresentazione grafica nel piano cartesiano è una retta. L'equazione di una retta può essere espressa in due forme principali:
-\begin{itemize}
-	\item Forma implicita: $ax+by+c=0$, con $a$, $b$ e $c$ coefficienti reali, dove $a$ e $b$ non sono entrambi nulli;
-	\item Forma esplicita: $y=mx+q$, dove $m$ rappresenta il coefficiente angolare e $q$ l'ordinata all'origine.
-\end{itemize}
-
-Per determinare i punti di intersezione della retta con gli assi cartesiani, si impone rispettivamente $y=0$ per l'intersezione con l'asse $x$ e $x=0$ per l'intersezione con l'asse $y$. Si ottengono quindi i seguenti sistemi:
-\begin{equation}
-	\begin{aligned}
-		\text{Intersezione con l'asse } x:\quad
-		&\begin{cases}
-			y=mx+q\\
-			y=0
+	\newpage
+	\section{Equazioni e disequazioni di grado superiore al secondo}
+	\subsection{Equazioni monomie, binomie e trinomie}
+	\begin{definizione}
+		Un'equazione nell'incognita $x$ si dice monomia se è riconducibile alla forma
+		\begin{equation}
+			ax^n=0
+		\end{equation}
+		dove $a\in\R\setminus\set{0}$ ed $n\in\Z^+$.
+	\end{definizione}
+	Esempio: $3x^2=0\implies x=0$
+	\begin{definizione}
+		Un'equazione nell'incognita $x$ si dice binomia se è riconducibile alla forma:
+		\begin{equation}
+			ax^n+b=0
+		\end{equation}
+		dove $a,b\in\R\setminus\set{0}$ ed $n\in\Z^+$.
+	\end{definizione}
+	L'equazione si riconduce a $x^n=-\dfrac{b}{a}$.
+	
+	Esempio 1: $(x+10)^3=-8$
+	
+	$\begin{array}{l}
+		(x+10)^3=-8\\
+		x+10=\sqrt[3]{-8}\\
+		x+10=-2\\
+		x=-12
+	\end{array}$
+	
+	Esempio 2: $4(x-1)^4=25$
+	
+	$\begin{array}{l}
+		4(x-1)^4=25\\
+		(x-1)^4=\dfrac{25}{4}\\
+		x-1=\pm\sqrt[4]{\dfrac{25}{4}}\\
+		x=1\pm\sqrt{\dfrac{5}{2}}=1\pm\dfrac{\sqrt{10}}{2}
+	\end{array}$
+	\begin{definizione}
+		Un'equazione nell'incognita $x$ si dice trinomia se è riconducibile alla forma:
+		\begin{equation}
+			ax^{2n}+bx^n+c=0
+		\end{equation}
+		dove $a,b,c\in\R\setminus\set{0}$ ed $n\in\Z^+$.
+	\end{definizione}
+	Se $n=1$ l'equazione trinomia è riconducibile a un'equazione di $\mathrm{II}^\circ$ grado.
+	
+	Se $n=2$ l'equazione trinomia è nella forma $ax^4+bx^2+c=0$ ed è detta biquadratica.
+	
+	Per $n\geq2$ si pone $x^n=t$, riconducendo l'equazione trinomia in $at^2+bt+c=0$.
+	
+	L'equazione si risolve in $t$ e poi si pone $x^n=t_1$ e $x^n=t_2$ per risolvere l'equazione in $x$.
+	\newpage
+	Esempio 1: $x^4+2x^2-3=0$
+	
+	$\begin{array}{l}
+		x^4+2x^2-3=0\quad x^2=t\\
+		t^2+2t-3=0\\
+		t=-3\lor t=1\\
+		x^2=-3\lor x^2=1\\
+		\nexists x\in\R\lor x=\pm1\\
+		x=\pm1
+	\end{array}$
+	
+	Esempio 2: $x^4+2x^2+3=0$
+	
+	$\begin{array}{l}
+		x^4+2x^2+3=0\quad x^2=t\\
+		t^2+2t+3=0\\
+		\Delta<0\implies\nexists t\in\R\\
+		\nexists x\in\R
+	\end{array}$
+	
+	Esempio 3: $x^6+3x^3+2=0$
+	
+	$\begin{array}{l}
+		x^6+3x^3+2=0\quad x^3=t\\
+		t^2+3t+2=0\\
+		t=-2\lor t=-1\\
+		x^3=-2\lor x^3=-1\\
+		x=\sqrt[3]{-2}=-\sqrt[3]{2}\lor x=\sqrt[3]{-1}=-1\\
+		x=-\sqrt[3]{2}\lor x=-1
+	\end{array}$
+	
+	Esempio 4: $x^8-5x^4+4=0$
+	
+	$\begin{array}{l}
+		x^8-5x^4+4=0\quad x^4=t\\
+		t^2-5t+4=0\\
+		t=1\lor t=4\\
+		x^4=1\lor x^4=4\\
+		x=\pm\sqrt[4]{1}=\pm1\lor x=\pm\sqrt[4]{4}=\pm\sqrt{2}\\
+		x=\pm1\lor x=\pm\sqrt{2}
+	\end{array}$
+	\newpage
+	\subsection{Equazioni risolvibili mediante scomposizione in fattori}
+	Un'equazione nella forma $P(x)=0$, dove $P(x)$ è un polinomio nella variabile $x$, può essere risolta ponendo ogni fattore uguale a $0$ sfruttando la legge di annullamento del prodotto.
+	
+	Esempio 1: $x^3+8=0$
+	
+	$\begin{array}{l}
+		x^3+8=0\\
+		(x+2)(x^2-2x+4)=0\\
+		x+2=0\lor x^2-2x+4=0\\
+		x=-2\lor\nexists x\in\R\quad(\Delta<0)\\
+		x=-2
+	\end{array}$
+	
+	Esempio 2: $x^4-3x^2+2=0$
+	
+	$\begin{array}{l}
+		x^4-3x^2+2=0\\
+		(x^2-1)(x^2-2)=0\\
+		x^2-1=0\lor x^2-2=0\\
+		x=\pm1\lor x=\pm\sqrt{2}
+	\end{array}$
+	
+	\newpage
+	\subsection{Disequazioni intere di grado superiore al secondo}
+	Si chiamano monomie le disequazioni nelle seguenti forme, con $a\ne0$ ed $n\in\N\setminus\set{0}$:
+	\begin{equation}
+		ax^n<0\quad ax^n>0\quad ax^n\leq0\quad ax^n\geq0
+	\end{equation}
+	
+	Esempio 1: $3x^4>0$
+	
+	Il primo membro è sempre positivo, eccetto che per il valore $x=0$ per cui si annulla.
+	
+	Di conseguenza la disequazione è verificata $\forall x\in\R\setminus\set{0}$.
+	
+	Esempio 2: $8x^5\leq0$
+	
+	Poiché una potenza di esponente dispari ha sempre lo stesso segno della base, la disequazione è verificata per $x\leq0$.
+	
+	Si chiamano binomie le disequazioni nelle seguenti forme, con $a\neq0$, $b\neq0$ ed $n\in\N\setminus\set{0}$:
+	\begin{equation}
+		ax^n+b<0\quad ax^n+b>0\quad ax^n+b\leq0\quad ax^n+b\geq0
+	\end{equation}
+	
+	Formule risolutive di $ax^n+b>0$ con $a>0$ e $b\ne0$:
+	\begin{enumerate}
+		\item $n$ dispari: $x>\sqrt[n]{-\dfrac{b}{a}}$
+		\item $n$ pari:
+		\begin{enumerate}
+			\item $b>0$: $\forall x\in\R$
+			\item $b<0$: $x<-\sqrt[n]{-\dfrac{b}{a}}\lor x>\sqrt[n]{-\dfrac{b}{a}}$
+		\end{enumerate}
+	\end{enumerate}
+	Formule risolutive di $ax^n+b<0$ con $a>0$ e $b\ne0$:
+	\begin{enumerate}
+		\item $n$ dispari: $x<\sqrt[n]{-\dfrac{b}{a}}$
+		\item $n$ pari:
+		\begin{enumerate}
+			\item $b>0$: $\nexists x\in\R$
+			\item $b<0$: $-\sqrt[n]{-\dfrac{b}{a}}<x<\sqrt[n]{-\dfrac{b}{a}}$
+		\end{enumerate}
+	\end{enumerate}
+	Esempio 1: $3x^5+1>0\implies 3x^5>-1\implies x^5>-\dfrac{1}{3}\implies x>\sqrt[5]{-\dfrac{1}{3}}\implies x>-\dfrac{1}{\sqrt[5]{3}}$
+	
+	Esempio 2: $-8x^3+1>0\implies -8x^3>-1\implies x^3<\dfrac{1}{8}\implies x<\sqrt[3]{\dfrac{1}{8}}\implies x<\dfrac{1}{2}$
+	
+	Si chiamano trinomie le disequazioni nelle seguenti forme:
+	\begin{equation}
+		ax^{2n}+bx^n+c<0\quad ax^{2n}+bx^n+c>0\quad ax^{2n}+bx^n+c\leq0\quad ax^{2n}+bx^n+c\geq0
+	\end{equation}
+	
+	Per risolvere queste disequazioni si pone $x^n=t$ e ci si riconduce a una disequazione di $\mathrm{II}^\circ$ grado.
+	
+	Esempio 1: $x^4-3x^2+4\leq0$
+	
+	$\begin{array}{l}
+		x^2=t\quad x^4=t^2\\
+		t^2-3t+4\leq0\\
+		\Delta<0\land a>0\implies t^2-3t+4>0\ \ \forall t\in\R\\
+		\text{diseq. }\nexists x\in\R
+	\end{array}$
+	
+	Esempio 2: $x^6-3x^3+2\geq0$
+	
+	$\begin{array}{l}
+		x^3=t\quad x^6=t^2 \\
+		t^2-3t+2\geq0\\
+		t\leq1\lor t\geq2\\
+		x^3\leq1\lor x^3\geq2\\
+		x\leq1\lor x\geq\sqrt[3]{2}
+	\end{array}$
+	
+	Per la risoluzione di una disequazione nelle forme, dove $P(x)$ è un polinomio nella variabile $x$:
+	\begin{equation}
+		P(x)>0\quad P(x)<0\quad P(x)\geq0\quad P(x)\leq0
+	\end{equation}
+	si può ricorrere alla scomposizione in fattori e allo sfruttamento della legge di annullamento del prodotto.
+	
+	Esempio: $x^3-x^2\leq 4x-4$
+	
+	$\begin{array}{l}
+		x^3-x^2-4x+4\leq0\\
+		x^2(x-1)-4(x-1)\leq0\\
+		(x-1)(x^2-4)\leq0\\
+		F_1>0\quad x-1>0\implies x>1\\
+		F_2>0\quad x^2-4>0\implies x<-2\lor x>2
+	\end{array}$
+	
+	\begin{tikzpicture}[x=0.5cm,y=0.5cm,font=\footnotesize]
+		
+		\def\xa{1.5}
+		\def\xb{5.5}
+		\def\xc{8.5}
+		
+		\draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (11,0) node[below left] {$x$};
+		
+		\node[above] at (\xa,0.15) {$-2$};
+		\node[above] at (\xb,0.15) {$1$};
+		\node[above] at (\xc,0.15) {$2$};
+		
+		\foreach \x in {\xa,\xb,\xc}
+		\draw[thick] (\x,0.2) -- (\x,-0.2);
+		
+		\draw (-0.5,-1) -- (10,-1);
+		\draw (-0.5,-2) -- (10,-2);
+		\draw (-0.5,-3) -- (10,-3);
+		
+		\draw[very thick] (\xa,0) -- (\xa,-1);
+		\draw[very thick] (\xc,0) -- (\xc,-1);
+		\draw[very thick] (\xb,-1) -- (\xb,-2);
+		
+		\foreach \x in {\xa,\xb,\xc}
+		\draw[very thick] (\x,-3) -- (\x,-3.5);
+		
+		\node at (0.5,-0.5) {$-$};
+		\node at (3.5,-0.5) {$-$};
+		\node at (\xb,-0.5) {$0$};
+		\node at (7,-0.5)   {$+$};
+		\node at (9.5,-0.5) {$+$};
+		
+		\node at (0.5,-1.5) {$+$};
+		\node at (\xa,-1.5) {$0$};
+		\node at (3.5,-1.5) {$-$};
+		\node at (7,-1.5)   {$-$};
+		\node at (\xc,-1.5) {$0$};
+		\node at (9.5,-1.5) {$+$};
+		
+		\node at (0.5,-2.5) {$-$};
+		\node at (\xa,-2.5) {$0$};
+		\node at (3.5,-2.5) {$+$};
+		\node at (\xb,-2.5) {$0$};
+		\node at (7,-2.5)   {$-$};
+		\node at (\xc,-2.5) {$0$};
+		\node at (9.5,-2.5) {$+$};
+		
+	\end{tikzpicture}
+	
+	$x\leq-2\lor1\leq x\leq2$
+	
+	Si chiamano fratte le disequazioni nelle seguenti forme, dove $A(x)$ e $B(x)$ sono polinomi nella variabile $x$:
+	\begin{equation}
+		\dfrac{A(x)}{B(x)}<0\quad \dfrac{A(x)}{B(x)}>0\quad \dfrac{A(x)}{B(x)}\leq0\quad \dfrac{A(x)}{B(x)}\geq0
+	\end{equation}
+	
+	Esempio: $\dfrac{x-5}{4-x^2}\leq0$
+	
+	$\begin{array}{l}
+		N>0\quad x-5>0\implies x>5\\
+		D>0\quad 4-x^2>0\implies -2<x<2
+	\end{array}$
+	
+	\begin{tikzpicture}[x=0.5cm,y=0.5cm,font=\footnotesize,
+		v/.style={fill=white,inner sep=1pt}]
+		
+		\def\xa{3}
+		\def\xb{7}
+		\def\xc{11}
+		
+		\draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (14.5,0) node[below left] {$x$};
+		
+		\node[above] at (\xa,0.15) {$-2$};
+		\node[above] at (\xb,0.15) {$2$};
+		\node[above] at (\xc,0.15) {$5$};
+		
+		\draw (-0.5,-1) -- (13.5,-1);
+		\draw (-0.5,-2) -- (13.5,-2);
+		\draw (-0.5,-3) -- (13.5,-3);
+		
+		\foreach \x in {\xa,\xb,\xc}
+		\draw[very thick] (\x,0.2) -- (\x,-3.5);
+		
+		\node at (1,-0.5)   {$-$};
+		\node at (5,-0.5)   {$-$};
+		\node at (9,-0.5)   {$-$};
+		\node[v] at (\xc,-0.5) {$0$};
+		\node at (13,-0.5)  {$+$};
+		
+		\node at (1,-1.5)   {$-$};
+		\node[v] at (\xa,-1.5) {$0$};
+		\node at (5,-1.5)   {$+$};
+		\node[v] at (\xb,-1.5) {$0$};
+		\node at (9,-1.5)   {$-$};
+		\node at (13,-1.5)  {$-$};
+		
+		\node at (1,-2.5)   {$+$};
+		\node[v] at (\xa,-2.5) {$\nexists$};
+		\node at (5,-2.5)   {$-$};
+		\node[v] at (\xb,-2.5) {$\nexists$};
+		\node at (9,-2.5)   {$+$};
+		\node[v] at (\xc,-2.5) {$0$};
+		\node at (13,-2.5)  {$-$};
+		
+	\end{tikzpicture}
+	
+	$-2<x<2\lor x\geq5$
+	\begin{definizione}
+		Un insieme di $2$ o più disequazioni, tutte nella stessa incognita, che si vuole siano soddisfatte contemporaneamente, si chiama sistema di disequazioni.
+	\end{definizione}
+	Esempio: $\begin{cases}
+		\dfrac{5-x}{x+2}\geq0\\
+		\dfrac{1}{2}x^2+x>4
+	\end{cases}$
+	
+	$\begin{array}{l}
+		N>0\quad 5-x>0\implies -x>-5\implies x<5\\
+		D>0\quad x+2>0\implies x>-2
+	\end{array}$
+	
+	\begin{tikzpicture}[x=0.5cm,y=0.5cm,font=\footnotesize,
+		v/.style={fill=white,inner sep=1pt}]
+		
+		\def\xa{3}
+		\def\xb{9}
+		
+		\draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (13,0) node[below left] {$x$};
+		
+		\node[above] at (\xa,0.15) {$-2$};
+		\node[above] at (\xb,0.15) {$5$};
+		
+		\draw (-0.5,-1) -- (12,-1);
+		\draw (-0.5,-2) -- (12,-2);
+		\draw (-0.5,-3) -- (12,-3);
+		
+		\foreach \x in {\xa,\xb}
+		\draw[very thick] (\x,0.2) -- (\x,-3.5);
+		
+		\node at (1,-0.5)   {$+$};
+		\node at (6,-0.5)   {$+$};
+		\node[v] at (\xb,-0.5) {$0$};
+		\node at (11,-0.5)  {$-$};
+		
+		\node at (1,-1.5)   {$-$};
+		\node[v] at (\xa,-1.5) {$0$};
+		\node at (6,-1.5)   {$+$};
+		\node at (11,-1.5)  {$+$};
+		
+		\node at (1,-2.5)   {$-$};
+		\node[v] at (\xa,-2.5) {$\nexists$};
+		\node at (6,-2.5)   {$+$};
+		\node[v] at (\xb,-2.5) {$0$};
+		\node at (11,-2.5)  {$-$};
+		
+	\end{tikzpicture}
+	
+	$\begin{array}{l}
+		-2<x\leq5\\
+		\dfrac{1}{2}x^2+x>4\implies x^2+2x>8\implies x^2+2x-8>0\\
+		x<-4\lor x>2
+	\end{array}$
+	
+	\begin{tikzpicture}[x=0.5cm,y=0.5cm,font=\footnotesize,
+		open/.style={draw,fill=white,circle,inner sep=0pt,minimum size=4pt},
+		closed/.style={draw,fill=black,circle,inner sep=0pt,minimum size=4pt}]
+		
+		\def\xa{3}
+		\def\xb{7}
+		\def\xc{11}
+		\def\xd{15}
+		
+		\fill[gray!20] (\xc,0) rectangle (\xd,-7);
+		
+		\draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (19.5,0) node[below left] {$x$};
+		
+		\node[above] at (\xa,0.15) {$-4$};
+		\node[above] at (\xb,0.15) {$-2$};
+		\node[above] at (\xc,0.15) {$2$};
+		\node[above] at (\xd,0.15) {$5$};
+		
+		\foreach \x in {\xa,\xb,\xc,\xd}
+		\draw[very thick] (\x,0.2) -- (\x,-7);
+		
+		\draw[thick,dashed] (-0.5,-2) -- (\xb,-2);
+		\draw[thick]        (\xb,-2) -- (\xd,-2);
+		\draw[thick,dashed] (\xd,-2) -- (19,-2);
+		\node[open]   at (\xb,-2) {};
+		\node[closed] at (\xd,-2) {};
+		
+		\draw[thick]        (-0.5,-4) -- (\xa,-4);
+		\draw[thick,dashed] (\xa,-4) -- (\xc,-4);
+		\draw[thick]        (\xc,-4) -- (19,-4);
+		\node[open] at (\xa,-4) {};
+		\node[open] at (\xc,-4) {};
+		
+		\draw[thick,dashed] (-0.5,-6) -- (\xc,-6);
+		\draw[thick]        (\xc,-6) -- (\xd,-6);
+		\draw[thick,dashed] (\xd,-6) -- (19,-6);
+		\node[open]   at (\xc,-6) {};
+		\node[closed] at (\xd,-6) {};
+		
+	\end{tikzpicture}
+	
+	$2<x\leq5$
+	\newpage
+	\section{Equazioni e disequazioni irrazionali}
+	\begin{definizione}
+		Un'equazione o una disequazione si chiama irrazionale quando contiene almeno un radicale nel cui radicando compare l'incognita.
+	\end{definizione}
+	Se l'indice del radicale è dispari, sia in un'equazione sia in una disequazione, elevando all'indice entrambi i membri si ottiene un'equazione, o una disequazione, equivalente.
+	Se invece l'indice è pari allora si procede nel seguente modo, chiamato $n$ l'indice, con $n\in\N$ e $n\geq2$:
+	\begin{equation}
+		\sqrt[n]{A(x)}=B(x)\iff\begin{cases}
+			B(x)\geq0\\
+			A(x)=B^n(x)
 		\end{cases}
-		\\[1em]
-		\text{Intersezione con l'asse } y:\quad
-		&\begin{cases}
-			y=mx+q\\
-			x=0
-		\end{cases}
-	\end{aligned}
-\end{equation}
-
-Nell'equazione esplicita della retta $y=mx+q$, i parametri $m$ e $q$ descrivono le caratteristiche geometriche della retta. In particolare, $m$ è detto coefficiente angolare e determina l'inclinazione della retta rispetto all'asse $x$, oltre a indicarne l'andamento. Se $m>0$, la retta è crescente; se $m<0$, è decrescente; se $m=0$, è orizzontale. All'aumentare del valore assoluto di $m$, la retta diventa più inclinata rispetto all'asse $x$, avvicinandosi alla direzione dell'asse $y$.
-
-Il parametro $q$ è detto ordinata all'origine e rappresenta l'ordinata del punto in cui la retta interseca l'asse $y$. Di conseguenza, la retta passa per il punto di coordinate $(0,q)$.
-
-Una funzione può essere definita a tratti quando la sua espressione analitica varia in corrispondenza di determinati intervalli del dominio. Un esempio è la funzione valore assoluto, detta anche funzione modulo, che associa a ogni numero reale il suo valore assoluto. Essa è definita nel seguente modo:
-\begin{equation}
-	f(x)=|x|=
-	\begin{cases}
-		x & \text{se } x\geq 0,\\
-		-x & \text{se } x<0.
-	\end{cases}
-\end{equation}
-
-La funzione valore assoluto è costituita da due tratti lineari: una semiretta di equazione $y=x$ per $x\geq 0$ e una semiretta di equazione $y=-x$ per $x<0$. La sua rappresentazione grafica è una curva a forma di V, con vertice nell'origine.
-
-\begin{figure}[htbp]
-	\centering
-	\begin{minipage}{0.48\textwidth}
-		\centering
-		\begin{tikzpicture}
-			\begin{axis}[
-				axis lines=middle,
-				xlabel={$x$},
-				ylabel={$y$},
-				xmin=-2, xmax=3,
-				ymin=-3, ymax=6,
-				width=\textwidth,
-				height=6cm,
-				title={$y=2x+1$},
-				ticks=none
-				]
-				\addplot[blue, thick, domain=-1.5:2.5] {2*x+1};
-				\addplot[only marks, mark=*, blue] coordinates {(0,1)};
-				\node[above left] at (axis cs:0,1) {$q=1$};
-				\addplot[dashed, gray] coordinates {(0,1) (1,1)};
-				\addplot[dashed, gray] coordinates {(1,1) (1,3)};
-				\node[right] at (axis cs:1,2) {$m=2$};
-			\end{axis}
-		\end{tikzpicture}
-		\captionof{figure}{Grafico di una funzione lineare.}
-		\label{fig:funzione-lineare}
-	\end{minipage}
-	\hfill
-	\begin{minipage}{0.48\textwidth}
-		\centering
-		\begin{tikzpicture}
-			\begin{axis}[
-				axis lines=middle,
-				xlabel={$x$},
-				ylabel={$y$},
-				xmin=-3, xmax=3,
-				ymin=-1, ymax=4,
-				width=\textwidth,
-				height=6cm,
-				title={$f(x)=|x|$},
-				ticks=none
-				]
-				\addplot[red, thick, domain=-3:3] {abs(x)};
-				\addplot[only marks, mark=*, red] coordinates {(0,0)};
-				\node[below right] at (axis cs:0,0) {$O$};
-			\end{axis}
-		\end{tikzpicture}
-		\captionof{figure}{Grafico della funzione valore assoluto.}
-		\label{fig:valore-assoluto}
-	\end{minipage}
-\end{figure}
-
-\clearpage
-\subsection{Equazione generale della retta nel piano cartesiano}
-Una retta parallela all'asse delle ordinate è descritta da un'equazione della forma
-\begin{equation}
-	x=c, \qquad c\in\mathbb{R}.
-\end{equation}
-
-Analogamente, una retta parallela all'asse delle ascisse è descritta da un'equazione della forma
-\begin{equation}
-	y=c, \qquad c\in\mathbb{R}.
-\end{equation}
-
-In particolare, gli assi cartesiani rappresentano due casi speciali:
-\begin{itemize}
-	\item l'asse delle ordinate, la cui equazione è $x=0$;
-	\item l'asse delle ascisse, la cui equazione è $y=0$.
-\end{itemize} 
-\begin{prop}[Retta passante per l'origine]
-	Una retta $r$ passante per l'origine, distinta dall'asse delle ordinate, è rappresentata da un'equazione della forma
-	\begin{equation}
-		r:\ y=mx, \qquad m\in\R.
 	\end{equation}
-\end{prop}
-
-In particolare, le bisettrici dei quadranti sono rette passanti per l'origine e hanno rispettivamente equazioni:
-\begin{equation}
-	\begin{aligned}
-		y=x &\qquad \text{(bisettrice del I e III quadrante)},\\
-		y=-x &\qquad \text{(bisettrice del II e IV quadrante)}.
-	\end{aligned}
-\end{equation}
-\begin{prop}[Retta non parallela all'asse delle ordinate]
-	Ogni retta $r$ non parallela all'asse delle ordinate è rappresentata da un'equazione della forma
-	\begin{equation}
-		r:\ y=mx+q, \qquad m,q\in\R.
-	\end{equation}
-\end{prop}
-Una retta $r$ del piano cartesiano non parallela all'asse delle ordinate può essere espressa anche in forma implicita mediante un'equazione lineare del tipo
-\begin{equation}
-	r:\ ax+by+c=0, \qquad a,c\in\R,\ b\in\R\setminus\set{0}.
-\end{equation}
-\begin{figure}[htbp]
-	\centering
+	In questo sistema è esclusa la condizione di esistenza del radicale, $A(x)\geq0$, poiché è già soddisfatta nella seconda equazione, dovendo $A(x)$ essere uguale a una potenza di esponente pari. $B(x)\ge0$ è la concordanza del segno, dovendo un radicale con indice pari essere uguale a una quantità non negativa.
 	
-	% Prima immagine
-	\begin{minipage}{0.48\textwidth}
-		\centering
-		\begin{tikzpicture}[scale=0.85]
-			% Assi cartesiani
-			\draw[->] (-2.5,0) -- (2.5,0) node[right] {$x$};
-			\draw[->] (0,-2.5) -- (0,2.5) node[above] {$y$};
-			
-			% Retta x=c
-			\draw[blue, thick]
-			(1.3,-2.3) -- (1.3,2.3);
-			\node[blue] at (2.0,-0.85) {$x=c$};
-			
-			% Retta y=c
-			\draw[red, thick]
-			(-2.3,1.3) -- (2.3,1.3)
-			node[above right] {$y=c$};
-			
-			% Bisettrice y=x
-			\draw[green!50!black, thick, dashed]
-			(-2.2,-2.2) -- (2.2,2.2)
-			node[above right] {$y=x$};
-			
-			% Bisettrice y=-x
-			\draw[orange, thick, dashed]
-			(-2.2,2.2) -- (2.2,-2.2)
-			node[below right] {$y=-x$};
-			
-			% Origine
-			\node at (0.35,-0.55) {$O$};
-			
-		\end{tikzpicture}
-		\caption{Rette parallele agli assi e bisettrici.}
-		\label{fig:rette_particolari}
-	\end{minipage}
-	\hfill
-	% Seconda immagine
-	\begin{minipage}{0.48\textwidth}
-		\centering
-		\begin{tikzpicture}[scale=0.85]
-			% Assi cartesiani
-			\draw[->] (-2.5,0) -- (2.5,0) node[right] {$x$};
-			\draw[->] (0,-2.5) -- (0,2.5) node[above] {$y$};
-			
-			% Retta passante per l'origine
-			\draw[blue, thick]
-			(-2.2,-1.1) -- (2.2,1.1)
-			node[above right] {$y=mx$};
-			
-			% Retta in forma esplicita
-			\draw[red, thick]
-			(-2.2,-0.3) -- (2.2,1.9)
-			node[above right] {$y=mx+q$};
-			
-			% Forma implicita
-			\node[align=center] at (-1.5,-1.8)
-			{$ax+by+c=0$};
-			
-			% Origine
-			\node[below left=5pt] at (0,0) {$O$};
-		\end{tikzpicture}
-		\caption{Retta in forma esplicita e implicita.}
-		\label{fig:retta_generale}
-	\end{minipage}
+	Esempio: $\sqrt{x^2+4}=2x-2$
 	
-\end{figure}
-\clearpage
-\subsection{Rette parallele e perpendicolari}
-\begin{teorema}[Condizione di parallelismo tra due rette]
-	Siano $r_1$ e $r_2$ due rette del piano cartesiano, di equazioni
-	\begin{equation}
-		r_1:\ y=m_1x+q_1,
-		\qquad
-		r_2:\ y=m_2x+q_2.
-	\end{equation}
-	Le due rette sono parallele se e solo se hanno lo stesso coefficiente angolare. In simboli:
-	\begin{equation}
-		r_1\parallel r_2 \iff m_1=m_2.
-	\end{equation}
-\end{teorema}
-
-\begin{proof}
-	Le rette $r_1$ e $r_2$ sono parallele se e solo se non hanno punti di intersezione oppure coincidono. Ciò equivale a dire che il sistema costituito dalle loro equazioni è impossibile oppure indeterminato:
-	\begin{equation}
+	$\begin{array}{l}
 		\begin{cases}
-			m_1x-y=-q_1,\\
-			m_2x-y=-q_2.
+			2x-2\geq0\\
+			x^2+4=(2x-2)^2
+		\end{cases}\\
+		\begin{cases}
+			x\geq1\\
+			3x^2-8x=0
+		\end{cases}\\
+		\begin{cases}
+			x\geq1\\
+			x=0\lor x=\dfrac{8}{3}
+		\end{cases} \\
+		x=\dfrac{8}{3}
+	\end{array}$
+	
+	Se il secondo membro è un numero $k\in\R$ allora esistono delle tecniche per sveltire i calcoli:
+	\begin{enumerate}
+		\item $k<0$: $\nexists x\in\R$
+		\item $k\geq0$: $A(x)=k^n$
+	\end{enumerate}
+	Se in un'equazione compare più di un radicale si procede nel seguente modo:
+	\begin{enumerate}
+		\item Si determina il dominio dell'equazione ponendo ogni radicando non negativo e ogni denominatore non nullo;
+		\item Dopo aver isolato i radicali in modo che entrambi i membri siano non negativi, si elevano entrambi i membri all'indice comune dei radicali che vi compaiono.
+	\end{enumerate}
+	Esempio: $\sqrt{x}-\sqrt{x+5}=-\sqrt{x-3}$
+	
+	Condizioni di esistenza: $\begin{cases}
+		x\geq0\\
+		x+5\geq0\\
+		x-3\geq0
+	\end{cases}\implies x\geq3$
+	
+	$\begin{array}{l}
+		\sqrt{x}+\sqrt{x-3}=\sqrt{x+5}\\
+		\left(\sqrt{x}+\sqrt{x-3}\right)^2=\left(\sqrt{x+5}\right)^2\\
+		x+x-3+2\sqrt{x^2-3x}=x+5\\
+		2\sqrt{x^2-3x}=8-x\\
+		\begin{cases}
+			8-x\geq0\\
+			4(x^2-3x)=(8-x)^2
+		\end{cases}\\
+		x=-\dfrac{16}{3}\lor x=4\\
+		\begin{cases}
+			3\leq x\leq8\\
+			x=-\dfrac{16}{3}\lor x=4
+		\end{cases} \implies x=4
+	\end{array}$
+	\newpage
+	Per risolvere disequazioni irrazionali nella forma $\sqrt[n]{A(x)}<B(x)$ con $n$ pari si riconducono al seguente metodo:
+	\begin{equation}
+		\sqrt[n]{A(x)}<B(x)\iff\begin{cases}
+			A(x)\geq0\\
+			B(x)>0\\
+			A(x)<B^n(x)
 		\end{cases}
 	\end{equation}
-	Per il criterio dei determinanti, affinché il sistema sia impossibile o indeterminato, è necessario e sufficiente che il determinante della matrice dei coefficienti sia nullo. Pertanto:
+	In caso venisse presa in considerazione anche l'uguaglianza si ricorre al seguente metodo:
 	\begin{equation}
-		\begin{vmatrix}
-			m_1 & -1\\
-			m_2 & -1
-		\end{vmatrix}=0.
+		\sqrt[n]{A(x)}\leq B(x)\iff\begin{cases}
+			A(x)\geq0\\
+			B(x)\geq0\\
+			A(x)\leq B^n(x)
+		\end{cases}
 	\end{equation}
-	Calcolando il determinante, si ottiene
-	\begin{equation}
-		-m_1+m_2=0.
-	\end{equation}
-	Da cui segue
-	\begin{equation}
-		m_1=m_2.
-	\end{equation}
-	Quindi le due rette sono parallele se e solo se hanno lo stesso coefficiente angolare.
-\end{proof}
-La posizione reciproca di due rette può essere determinata a partire dai coefficienti delle loro equazioni.
-
-Nel caso di rette espresse in forma esplicita, siano
-\begin{equation}
-	r_1:y=m_1x+q_1,\qquad
-	r_2:y=m_2x+q_2.
-\end{equation}
-Si distinguono i seguenti casi:
-\begin{itemize}
-	\item \textbf{Rette incidenti:} se e solo se $m_1\neq m_2$;
-	\item \textbf{Rette parallele distinte:} se e solo se $m_1=m_2$ e $q_1\neq q_2$;
-	\item \textbf{Rette coincidenti:} se e solo se $m_1=m_2$ e $q_1=q_2$.
-\end{itemize}
-
-Nel caso di rette espresse in forma implicita, siano
-\begin{equation}
-	r_1:a_1x+b_1y+c_1=0,\qquad
-	r_2:a_2x+b_2y+c_2=0.
-\end{equation}
-La loro posizione reciproca può essere determinata mediante il criterio dei rapporti:
-\begin{itemize}
-	\item \textbf{Rette incidenti:}
-	\begin{equation}
-		\frac{a_1}{a_2}\neq\frac{b_1}{b_2};
-	\end{equation}
-	\item \textbf{Rette parallele distinte:}
+	Esempio: $\sqrt{x}<x-2$
 	
+	$\begin{array}{l}
+		\begin{cases}
+			x\geq0\\
+			x-2>0\\
+			x<(x-2)^2
+		\end{cases}\implies\begin{cases}
+			x\geq0\\
+			x>2\\
+			x<1\lor x>4
+		\end{cases}
+	\end{array}$
+	
+	\begin{tikzpicture}[x=0.5cm,y=0.5cm,font=\footnotesize,
+		open/.style={draw,fill=white,circle,inner sep=0pt,minimum size=4pt},
+		closed/.style={draw,fill=black,circle,inner sep=0pt,minimum size=4pt}]
+		
+		\def\xa{3}
+		\def\xb{7}
+		\def\xc{11}
+		\def\xd{15}
+		\def\xe{19}
+		
+		\fill[gray!20] (\xd,0) rectangle (\xe,-7);
+		
+		\draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (20,0) node[below left] {$x$};
+		
+		\node[above] at (\xa,0.15) {$0$};
+		\node[above] at (\xb,0.15) {$1$};
+		\node[above] at (\xc,0.15) {$2$};
+		\node[above] at (\xd,0.15) {$4$};
+		
+		\foreach \x in {\xa,\xb,\xc,\xd}
+		\draw[very thick] (\x,0.2) -- (\x,-7);
+		
+		\draw[thick,dashed] (-0.5,-2) -- (\xa,-2);
+		\draw[thick]        (\xa,-2) -- (\xe,-2);
+		\node[closed] at (\xa,-2) {};
+		
+		\draw[thick,dashed] (-0.5,-4) -- (\xc,-4);
+		\draw[thick]        (\xc,-4) -- (\xe,-4);
+		\node[open] at (\xc,-4) {};
+		
+		\draw[thick]        (-0.5,-6) -- (\xb,-6);
+		\draw[thick,dashed] (\xb,-6) -- (\xd,-6);
+		\draw[thick]        (\xd,-6) -- (\xe,-6);
+		\node[open] at (\xb,-6) {};
+		\node[open] at (\xd,-6) {};
+		
+	\end{tikzpicture}$\implies x>4$
+	
+	Se il secondo membro è un numero $k\in\R$ allora esistono delle tecniche per sveltire i calcoli:
+	\begin{enumerate}
+		\item $\sqrt{A(x)}<k$, con $k<0$: $\nexists x\in\R$
+		\item $\sqrt{A(x)}\leq k$, con $k=0$: $\sqrt{A(x)}=0$
+		\item $\sqrt{A(x)}<k$, con $k>0$: $\begin{cases}
+			A(x)\geq0\\
+			A(x)<k^2
+		\end{cases}$
+	\end{enumerate}
+	Per risolvere disequazioni irrazionali nella forma $\sqrt[n]{A(x)}>B(x)$ con $n$ pari si riconducono al seguente metodo:
 	\begin{equation}
-		\frac{a_1}{a_2}=\frac{b_1}{b_2}
-		\neq\frac{c_1}{c_2};
+		\sqrt[n]{A(x)}>B(x)\iff\begin{cases}
+			B(x)<0\\
+			A(x)\geq0
+		\end{cases}\cup\begin{cases}
+			B(x)\geq0\\
+			A(x)>B^n(x)
+		\end{cases}
 	\end{equation}
-	
-	\item \textbf{Rette coincidenti:}
+	In caso venisse presa in considerazione anche l'uguaglianza si ricorre al seguente metodo:
 	\begin{equation}
-		\frac{a_1}{a_2}=\frac{b_1}{b_2}
-		=\frac{c_1}{c_2}.
+		\sqrt[n]{A(x)}\geq B(x)\iff\begin{cases}
+			B(x)<0\\
+			A(x)\geq0
+		\end{cases}\cup\begin{cases}
+			B(x)\geq0\\
+			A(x)\geq B^n(x)
+		\end{cases}
 	\end{equation}
-\end{itemize}
-\begin{teorema}[Condizione di perpendicolarità tra due rette]
-	Siano $r_1$ e $r_2$ due rette del piano cartesiano, di equazioni
+	Esempio: $\sqrt{9-x^2}>x+3$
+	
+	$\begin{array}{l}
+		\begin{cases}
+			x+3<0\\
+			9-x^2\geq0
+		\end{cases}\cup\begin{cases}
+			x+3\geq0\\
+			9-x^2>(x+3)^2
+		\end{cases}\\
+		\begin{cases}
+			x<-3\\
+			-3\leq x\leq3
+		\end{cases}\cup\begin{cases}
+			x\geq-3\\
+			-3<x<0
+		\end{cases}
+	\end{array}$
+	
+	\begin{tikzpicture}[x=0.5cm,y=0.5cm,font=\footnotesize,
+		open/.style={draw,fill=white,circle,inner sep=0pt,minimum size=4pt},
+		closed/.style={draw,fill=black,circle,inner sep=0pt,minimum size=4pt}]
+		
+		\begin{scope}
+			\def\xa{3}
+			\def\xb{7}
+			
+			\draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (9.5,0) node[below left] {$x$};
+			
+			\node[above] at (\xa,0.15) {$-3$};
+			\node[above] at (\xb,0.15) {$3$};
+			
+			\foreach \x in {\xa,\xb}
+			\draw[very thick] (\x,0.2) -- (\x,-5);
+			
+			\draw[thick,dashed] (-0.5,-2) -- (\xa,-2);
+			\draw[thick]        (\xa,-2) -- (\xb,-2);
+			\draw[thick,dashed] (\xb,-2) -- (9,-2);
+			\node[closed] at (\xa,-2) {};
+			\node[closed] at (\xb,-2) {};
+			
+			\draw[thick]        (-0.5,-4) -- (\xa,-4);
+			\draw[thick,dashed] (\xa,-4) -- (9,-4);
+			\node[open] at (\xa,-4) {};
+			
+			\node at (4.25,-6.5) {Primo sistema};
+		\end{scope}
+		
+		\begin{scope}[xshift=7cm]
+			\def\xa{3}
+			\def\xb{7}
+			
+			\fill[gray!20] (\xa,0) rectangle (\xb,-5);
+			
+			\draw[-{Stealth[length=2mm]}, thick] (-0.5,0) -- (9.5,0) node[below left] {$x$};
+			
+			\node[above] at (\xa,0.15) {$-3$};
+			\node[above] at (\xb,0.15) {$0$};
+			
+			\foreach \x in {\xa,\xb}
+			\draw[very thick] (\x,0.2) -- (\x,-5);
+			
+			\draw[thick,dashed] (-0.5,-2) -- (\xa,-2);
+			\draw[thick]        (\xa,-2) -- (9,-2);
+			\node[closed] at (\xa,-2) {};
+			
+			\draw[thick,dashed] (-0.5,-4) -- (\xa,-4);
+			\draw[thick]        (\xa,-4) -- (\xb,-4);
+			\draw[thick,dashed] (\xb,-4) -- (9,-4);
+			\node[open] at (\xa,-4) {};
+			\node[open] at (\xb,-4) {};
+			
+			\node at (4.25,-6.5) {Secondo sistema};
+		\end{scope}
+		
+	\end{tikzpicture}
+	
+	$\implies-3<x<0$
+	
+	Se il secondo membro è un numero $k\in\R$ allora esistono delle tecniche per sveltire i calcoli:
+	\begin{enumerate}
+		\item $\sqrt{A(x)}>k$, con $k<0$: $A(x)\geq0$
+		\item $\sqrt{A(x)}>k$, con $k=0$: $A(x)>0$
+		\item $\sqrt{A(x)}>k$, con $k>0$: $A(x)>k^2$
+	\end{enumerate}
+	In caso compaia più di un radicale occorre procedere nello stesso modo delle equazioni.
+	\newpage
+	\section{Equazioni e disequazioni con valori assoluti}
+	\begin{definizione}
+		Dato $x\in \R$, si chiama valore assoluto di $x$, e si indica con il simbolo $|x|$, il numero reale così definito:
+		\begin{equation}
+			|x|=\begin{cases}
+				x&\text{se }x\geq0\\
+				-x&\text{se }x<0
+			\end{cases}
+		\end{equation}
+	\end{definizione}
+	\begin{definizione}
+		Data un'espressione algebrica $f(x)$, si chiama valore assoluto di $f(x)$, e si indica con il simbolo $|f(x)|$, l'espressione così definita:
+		\begin{equation}
+			|f(x)|=\begin{cases}
+				f(x)&\text{se }f(x)\geq0\\
+				-f(x)&\text{se }f(x)<0
+			\end{cases}
+		\end{equation}
+	\end{definizione}
+	Di seguito sono elencate le principali proprietà del valore assoluto:
+	\begin{enumerate}
+		\item $|-x|=|x|\quad \forall x\in\R$
+		\item $|x|^2=x^2\quad \forall x\in\R$
+		\item $\sqrt{x^2}=|x|\quad \forall x\in\R$
+		\item $|x+y|\leq|x|+|y|\quad\forall x,y\in\R$
+		\item $|xy|=|x||y|\quad\forall x,y\in\R$
+		\item $\left|\dfrac{x}{y}\right|=\dfrac{|x|}{|y|}\quad\forall x,y\in\R\land y\ne0$
+		\item $|x|=|y|\iff x=\pm y\quad\forall x,y\in\R$
+	\end{enumerate}
+	Per risolvere equazioni del tipo $|A(x)|=B(x)$ si ricorre al seguente metodo:
 	\begin{equation}
-		r_1:\ y=m_1x+q_1,\qquad
-		r_2:\ y=m_2x+q_2.
+		|A(x)|=B(x)\iff\begin{cases}
+			A(x)\geq0\\
+			A(x)=B(x)
+		\end{cases}\cup\begin{cases}
+			A(x)<0\\
+			-A(x)=B(x)
+		\end{cases}
 	\end{equation}
-	Le due rette sono perpendicolari se e solo se i loro coefficienti angolari sono l'uno l'antireciproco dell'altro. In simboli:
+	Se il secondo membro è un numero $k\in\R$ allora esistono delle tecniche per sveltire i calcoli:
+	\begin{enumerate}
+		\item $|A(x)|=k$, con $k<0$: $\nexists x\in\R$
+		\item $|A(x)|=k$, con $k=0$: $A(x)=0$
+		\item $|A(x)|=k$, con $k>0$: $A(x)=\pm k$
+	\end{enumerate}
+	Per risolvere equazioni del tipo $|A(x)|=|B(x)|$ si sfrutta la $7^a$ proprietà dei moduli:
 	\begin{equation}
-		r_1\perp r_2 \iff m_1m_2=-1
-		\iff m_1=-\frac{1}{m_2}.
+		|A(x)|=|B(x)|\iff A(x)=B(x)\lor A(x)=-B(x)
 	\end{equation}
-\end{teorema}
-
-\begin{proof}
-	Consideriamo due rette $r_1'$ e $r_2'$ passanti per l'origine e parallele rispettivamente a $r_1$ e $r_2$. Poiché il parallelismo conserva l'ampiezza degli angoli, si ha
+	Se invece compare più di un modulo in un'equazione bisogna studiare il segno di ogni modulo e costruire tanti sistemi quanti sono gli intervalli trovati dallo studio.
+	
+	Per risolvere disequazioni del tipo $|A(x)|<B(x)$ si ricorre al seguente metodo:
 	\begin{equation}
-		r_1\perp r_2 \iff r_1'\perp r_2'.
+		|A(x)|<B(x)\iff \begin{cases}
+			A(x)<B(x)\\
+			A(x)>-B(x)
+		\end{cases}
 	\end{equation}
-	
-	
-	
-	Sulle rette $r_1'$ e $r_2'$ individuiamo rispettivamente i punti $P(1,m_1)$ e $Q(1,m_2)$. Le rette $r_1'$ e $r_2'$ sono perpendicolari se e solo se il triangolo $OPQ$ è rettangolo in $O$, con $PQ$ come ipotenusa.
-	
-	Per il teorema di Pitagora, tale condizione equivale a
+	Per risolvere disequazioni del tipo $|A(x)|>B(x)$ si ricorre al seguente metodo:
 	\begin{equation}
-		\overline{OP}^{\,2}+\overline{OQ}^{\,2}
-		=\overline{PQ}^{\,2}.
+		|A(x)|>B(x)\iff A(x)<-B(x)\lor A(x)>B(x)
 	\end{equation}
-	
-	Esprimendo le lunghezze mediante la formula della distanza tra due punti, otteniamo
+	Per risolvere disequazioni del tipo $|A(x)|\lessgtr|B(x)|$ si sfrutta la $2^a$ proprietà dei moduli:
 	\begin{equation}
-		(1+m_1^2)+(1+m_2^2)=(m_1-m_2)^2.
+		|A(x)|\lessgtr|B(x)|\iff A^2(x)\lessgtr B^2(x)
 	\end{equation}
+	Se invece compare più di un modulo bisogna ricondursi allo stesso metodo delle equazioni con più moduli.
+	\newpage
+	\section{Funzioni}
+	\subsection{Introduzione alle funzioni}
+	\begin{definizione}
+		Siano $X$ e $Y$ due insiemi; si dice funzione da $X$ a $Y$ una relazione che associa a ogni elemento di $X$ un solo elemento di $Y$.
+	\end{definizione}
+	L'insieme di partenza $X$ si chiama dominio, mentre l'insieme di arrivo $Y$ si chiama codominio. Una funzione $f$ con dominio $X$ e codominio $Y$ si definisce tramite la scrittura $f:X\to Y$. L'immagine di un elemento $x$, l'elemento nel codominio che tramite $f$ corrisponde a $x$, viene indicata con $f(x)$. Simmetricamente si può dire che $x$ è la controimmagine di $y$, se $y$ è l'immagine di $x$. L'insieme immagine di una funzione viene indicato con $f(X)$.
 	
-	Sviluppando i calcoli:
-	\begin{align}
-		2+m_1^2+m_2^2
-		&=m_1^2-2m_1m_2+m_2^2\\
-		2&=-2m_1m_2\\
-		m_1m_2&=-1.
-	\end{align}
-	
-	Di conseguenza,
+	Le funzioni reali di variabile reale si possono indicare tramite un'equazione del tipo:
 	\begin{equation}
-		m_1=-\frac{1}{m_2}.
+		y=f(x)
 	\end{equation}
+	dove $f(x)$ è l'espressione analitica della funzione, oppure mediante la seguente scrittura:
+	\begin{equation}
+		f(x)=\dots
+	\end{equation}
+	dove al posto dei puntini c'è l'espressione analitica della funzione.
 	
-	Pertanto, due rette sono perpendicolari se e solo se i loro coefficienti angolari sono l'uno l'antireciproco dell'altro.
-\end{proof}
-
-\begin{figure}[htbp]
-	\centering
-	\begin{minipage}{0.48\textwidth}
+	Esempio 1: $f:\R\to\R_0^+$, funzione che associa a ogni numero reale il suo quadrato, può essere definita in una delle seguenti forme:
+	
+	$y=x^2\quad f(x)=x^2$
+	
+	Esempio 2: $f:\R\to\R$, funzione che associa a ogni numero reale sé stesso, detta funzione identità, può essere definita in una delle seguenti forme:
+	
+	$y=x\quad f(x)=x$
+	
+	In un'equazione $y=f(x)$, $x$ è la variabile indipendente e $y$ la variabile dipendente da $x$.
+	
+	Di seguito è riportata la suddivisione delle funzioni reali di variabile reale:
+	\begin{enumerate}
+		\item Algebriche
+		\begin{enumerate}
+			\item Intere
+			\begin{enumerate}
+				\item Razionali, es: $y=x^4-x^2$
+				\item Irrazionali, es: $y=\sqrt{x^2+3x}$
+			\end{enumerate}
+			\item Frazionarie
+			\begin{enumerate}
+				\item Razionali, es: $y=\dfrac{1}{x^4-x^2}$
+				\item Irrazionali, es: $y=\dfrac{1}{\sqrt[3]{x+1}}$
+			\end{enumerate}
+		\end{enumerate}
+		\item Trascendenti, es: $y=x\cdot 6^x$
+	\end{enumerate}
+	Per calcolare il dominio di una funzione reale di variabile reale bisogna porre ogni denominatore diverso da $0$ e ogni radicando, di radicale con indice pari, maggiore o uguale a $0$.
+	
+	Esempio 1: $y=x^4-x^2$
+	
+	Non ci sono né denominatori né radicali con indici pari, quindi il dominio della funzione è $\R$.
+	
+	Esempio 2: $y=\dfrac{\sqrt{x-2}}{x^2+x+1}$
+	
+	Bisogna porre $x-2\geq0$ e $x^2+x+1\ne0$ contemporaneamente ricorrendo quindi a un sistema:
+	
+	$\begin{cases}
+		x-2\geq0\\
+		x^2+x+1\ne0
+	\end{cases}\implies x\geq2$
+	
+	Quindi il dominio della funzione è l'intervallo $[2,+\infty[$.
+	
+	Il grafico di una funzione $f:X\to Y$ è l'insieme $\set{(x,f(x)):x\in X}$.
+	
+	Per capire se un grafico è un grafico di una funzione bisogna tracciare delle rette parallele all'asse $y$. Se almeno una retta interseca il grafico in più di un punto allora il grafico non rappresenta una funzione.
+	\newpage
+	Esempio 1: Grafico di una funzione
+	
+	\begin{center}
+		\begin{tikzpicture}[scale=0.6, >=Stealth]
+			
+			\draw[->] (-2.2,0) -- (4.6,0) node[below] {$x$};
+			\draw[->] (0,-2.8) -- (0,3.6) node[left] {$y$};
+			\node[above left] at (0,0) {$O$};
+			
+			\begin{scope}
+				\clip (-2.1,-2.7) rectangle (4.5,3.5);
+				\draw[thick, smooth, samples=100, domain=-1.5:4.5]
+				plot (\x, {0.5*\x*\x*(\x-3)});
+			\end{scope}
+			
+			\foreach \a in {-1,1,2}{
+				\draw[dashed] (\a,-2.8) -- (\a,3.6);
+			}
+			
+			\foreach \a in {-1,1,2}{
+				\fill (\a, {0.5*\a*\a*(\a-3)}) circle (2pt);
+			}
+			
+		\end{tikzpicture}
+	\end{center}
+	Esempio 2: Grafico che non rappresenta una funzione
+	
+	\begin{center}
+		\begin{tikzpicture}[scale=0.6, >=Stealth]
+			
+			\draw[->] (-4.2,0) -- (4.6,0) node[below] {$x$};
+			\draw[->] (0,-4.2) -- (0,4.4) node[left] {$y$};
+			\node[below left, inner sep=2pt] at (0,0) {$O$};
+			
+			\begin{scope}
+				\clip (-4.1,-4.1) rectangle (4.1,4.1);
+				\draw[thick, smooth, samples=100, domain=-4.2:4.2]
+				plot (\x, {sqrt(1+\x*\x)});
+				\draw[thick, smooth, samples=100, domain=-4.2:4.2]
+				plot (\x, {-sqrt(1+\x*\x)});
+			\end{scope}
+			
+			\draw[dashed] (-2,-4.2) -- (-2,4.2);
+			
+			\fill (-2, {sqrt(5)})  circle (2pt);
+			\fill (-2, {-sqrt(5)}) circle (2pt);
+			
+		\end{tikzpicture}
+	\end{center}
+	Per tracciare un grafico sapendo l'espressione analitica della funzione si può procedere a punti sostituendo alla $x$ dei valori opportuni alla costruzione del grafico.
+	
+	\begin{definizione}
+		Due funzioni $f$ e $g$ sono uguali se hanno lo stesso dominio $X$ e inoltre risulta:
+		\begin{equation}
+			f(x)=g(x)\quad\forall x\in X
+		\end{equation}
+	\end{definizione}
+	Esempio 1: $f(x)=x^2-1$ e $g(x)=\dfrac{x^4-1}{x^2+1}$
+	
+	Il dominio è uguale tra le due funzioni, il dominio è $\R$.
+	
+	Se poniamo $f(x)=g(x)$:
+	
+	$\begin{array}{l}
+		x^2-1=\dfrac{x^4-1}{x^2+1}\\
+		x^2-1=\dfrac{(x^2+1)(x^2-1)}{x^2+1}\\
+		x^2-1=x^2-1\\
+		\forall x\in\R
+	\end{array}$
+	
+	Le due funzioni sono uguali per ogni $x$ nel dominio, quindi $f=g$.
+	
+	Esempio 2: $f(x)=x+1$ e $g(x)=\dfrac{x^2-1}{x-1}$
+	
+	Il dominio di $f(x)$ è $\R$, mentre il dominio di $g(x)$ è $\R\setminus\set{1}$ quindi $f\ne g$.
+	\newpage
+	\subsection{Prime proprietà delle funzioni reali di variabile reale}
+	Studiare il segno di una funzione $f$ significa stabilire per quali valori del dominio $f(x)>0$, $f(x)=0$ e $f(x)<0$. Per i valori di $x$ tali che $f(x)>0$ la funzione si trova al di sopra dell'asse delle ascisse, per $f(x)=0$ si trovano gli zeri della funzione e per $f(x)<0$ la funzione si trova sotto l'asse delle ascisse.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.55]
+			
+			\fill[pattern=north east lines, pattern color=gray!65] (-4.5,0) rectangle (-4,3.5);
+			\fill[pattern=north east lines, pattern color=gray!65] (-4,-2.5) rectangle (1,0);
+			\fill[pattern=north east lines, pattern color=gray!65] (1,0) rectangle (3,3.5);
+			\fill[pattern=north east lines, pattern color=gray!65] (3,-2.5) rectangle (4.2,0);
+			
+			\draw[dashed, thick, black!80] (-4,-2.5) -- (-4,3.5);
+			\draw[dashed, thick, black!80] (1,-2.5) -- (1,3.5);
+			\draw[dashed, thick, black!80] (3,-2.5) -- (3,3.5);
+			
+			\draw[-{Stealth[length=2.5mm]}, thick] (-4.8,0) -- (4.8,0) node[below left, font=\small] {$x$};
+			\draw[-{Stealth[length=2.5mm]}, thick] (0,-2.8) -- (0,4.0) node[below left, font=\small] {$y$};
+			
+			\draw[very thick, black, smooth, samples=100, domain=-4.1:3.15]
+			plot (\x, {0.1*(\x+4)*(\x-1)*(\x-3)});
+			
+			\draw[very thick, dashed, black, smooth, samples=15, domain=-4.2:-4.1]
+			plot (\x, {0.1*(\x+4)*(\x-1)*(\x-3)});
+			\draw[very thick, dashed, black, smooth, samples=15, domain=3.15:3.25]
+			plot (\x, {0.1*(\x+4)*(\x-1)*(\x-3)});
+			
+			\fill (-4, 0) circle (3pt);
+			\fill ( 1, 0) circle (3pt);
+			\fill ( 3, 0) circle (3pt);
+			
+			\node[below left, fill=white, inner sep=1pt, font=\small] at (-4,-0.1) {$-4$};
+			\node[below left, fill=white, inner sep=1pt, font=\small] at (0,-0.1) {$O$};
+			\node[below right, fill=white, inner sep=1pt, font=\small] at (1,-0.1) {$1$};
+			\node[below right, fill=white, inner sep=1pt, font=\small] at (3,-0.1) {$3$};
+			
+			\node[above left, font=\small] at (2.5, 2.2) {$y = f(x)$};
+			
+		\end{tikzpicture}
+	\end{center}
+	
+	Le funzioni inoltre possono essere pari o dispari o nessuna delle due.
+	\begin{definizione}
+		Una funzione definita da $y=f(x)$ si dice pari se per ogni $x$ appartenente al dominio della funzione anche $-x$ vi appartiene e risulta:
+		\begin{equation}
+			f(-x)=f(x)
+		\end{equation}
+		In tal caso, il grafico della funzione risulta simmetrico rispetto all'asse $y$.
+	\end{definizione}
+	\begin{definizione}
+		Una funzione definita da $y=f(x)$ si dice dispari se per ogni $x$ appartenente al dominio della funzione anche $-x$ vi appartiene e risulta:
+		\begin{equation}
+			f(-x)=-f(x)
+		\end{equation}
+		In tal caso, il grafico della funzione risulta simmetrico rispetto all'origine.
+	\end{definizione}
+	\begin{center}
+		\begin{tikzpicture}[scale=0.55]
+			
+			\begin{scope}
+				\draw[-{Stealth[length=2.5mm]}, thick] (-3.2,0) -- (3.2,0) node[below left, font=\small] {$x$};
+				\draw[-{Stealth[length=2.5mm]}, thick] (0,-2.2) -- (0,4.5) node[below left, font=\small] {$y$};
+				\node[above left, font=\small] at (0,0) {$O$};
+				
+				\draw[very thick, black, smooth, samples=100, domain=-1.9:1.9]
+				plot (\x, {0.35*(\x)^4 - 1.4*(\x)^2});
+				\draw[very thick, dashed, black, smooth, samples=15, domain=-2.05:-1.9]
+				plot (\x, {0.35*(\x)^4 - 1.4*(\x)^2});
+				\draw[very thick, dashed, black, smooth, samples=15, domain=1.9:2.05]
+				plot (\x, {0.35*(\x)^4 - 1.4*(\x)^2});
+				
+				\coordinate (P) at (1.6, {0.35*(1.6)^4 - 1.4*(1.6)^2});
+				\coordinate (P1) at (-1.6, {0.35*(-1.6)^4 - 1.4*(-1.6)^2});
+				
+				\draw[dashed, thick] (P1) -- (P);
+				\fill (P) circle (3pt) node[right, font=\small] {$P$};
+				\fill (P1) circle (3pt) node[left, font=\small] {$P'$};
+				
+				\node[font=\bfseries] at (0, -3.2) {funzione pari};
+			\end{scope}
+			
+			\begin{scope}[xshift=9cm]
+				\draw[-{Stealth[length=2.5mm]}, thick] (-3.2,0) -- (3.2,0) node[below left, font=\small] {$x$};
+				\draw[-{Stealth[length=2.5mm]}, thick] (0,-3.2) -- (0,3.2) node[below left, font=\small] {$y$};
+				\node[above left, font=\small] at (0,0) {$O$};
+				
+				\draw[very thick, black, smooth, samples=100, domain=-2.1:2.1]
+				plot (\x, {0.35*(\x)^3 - 1.5*(\x)});
+				\draw[very thick, dashed, black, smooth, samples=15, domain=-2.25:-2.1]
+				plot (\x, {0.35*(\x)^3 - 1.5*(\x)});
+				\draw[very thick, dashed, black, smooth, samples=15, domain=2.1:2.25]
+				plot (\x, {0.35*(\x)^3 - 1.5*(\x)});
+				
+				\coordinate (Q) at (1.7, {0.35*(1.7)^3 - 1.5*(1.7)});
+				\coordinate (Q1) at (-1.7, {0.35*(-1.7)^3 - 1.5*(-1.7)});
+				
+				\draw[dashed, thick] (Q1) -- (Q);
+				\fill (Q) circle (3pt) node[right, font=\small] {$P$};
+				\fill (Q1) circle (3pt) node[left, font=\small] {$P'$};
+				
+				\node[font=\bfseries] at (0, -4.2) {funzione dispari};
+			\end{scope}
+			
+		\end{tikzpicture}
+	\end{center}
+	\newpage
+	Inoltre si può anche studiare la monotonia di una funzione.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.55]
+			
+			\draw[-{Stealth[length=2.5mm]}, thick] (-8.5,0) -- (11.5,0) node[below left, font=\small] {$x$};
+			\draw[-{Stealth[length=2.5mm]}, thick] (0,-2.5) -- (0,7.5) node[below left, font=\small] {$y$};
+			\node[above left, font=\small] at (0,0) {$O$};
+			
+			\draw[dashed, thin, black!60] (-7,0) -- (-7, 1);
+			\draw[dashed, thin, black!60] (-4,0) -- (-4, 5);
+			\draw[dashed, thin, black!60] (2,0)  -- (2, -1);
+			\draw[dashed, thin, black!60] (5,0)  -- (5, 6);
+			\draw[dashed, thin, black!60] (10,0) -- (10, 6);
+			
+			\draw[very thick, black, ->-={0.5}] (-7, 1) -- (-4, 5);
+			
+			\draw[very thick, black, smooth, samples=100, domain=-4:2]
+			plot (\x, { (1/18)*(\x)^3 + (1/6)*(\x)^2 - (4/3)*(\x) + (5/9) });
+			\draw[very thick, black, -{Stealth[length=2.5mm]}, samples=5, domain=-1.1:-1]
+			plot (\x, { (1/18)*(\x)^3 + (1/6)*(\x)^2 - (4/3)*(\x) + (5/9) });
+			
+			\draw[very thick, black, smooth, samples=100, domain=2:5]
+			plot (\x, { (-14/27)*(\x-2)^3 + (7/3)*(\x-2)^2 - 1 });
+			\draw[very thick, black, -{Stealth[length=2.5mm]}, samples=5, domain=3.4:3.5]
+			plot (\x, { (-14/27)*(\x-2)^3 + (7/3)*(\x-2)^2 - 1 });
+			
+			\draw[very thick, black, ->-={0.5}] (5, 6) -- (10, 6);
+			
+			\fill (-7, 1)  circle (3pt) node[above left, font=\small] {$A$};
+			\fill (-4, 5)  circle (3pt) node[above, font=\small] {$B$};
+			\fill ( 2, -1) circle (3pt) node[below left, font=\small] {$C$};
+			\fill ( 5, 6)  circle (3pt) node[above left, font=\small] {$D$};
+			\fill (10, 6)  circle (3pt) node[above, font=\small] {$E$};
+			
+			\node[below left, fill=white, inner sep=1pt, font=\small] at (-7,-0.1) {$-7$};
+			\node[below left, fill=white, inner sep=1pt, font=\small] at (-4,-0.1) {$-4$};
+			\node[above left, fill=white, inner sep=1pt, font=\small] at (2,0) {$2$};
+			\node[below right, fill=white, inner sep=1pt, font=\small] at (5,-0.1) {$5$};
+			\node[below right, fill=white, inner sep=1pt, font=\small] at (10,-0.1) {$10$};
+			
+		\end{tikzpicture}
+	\end{center}
+	Questa funzione è strettamente crescente in $[A,B]$, strettamente decrescente in $[B,C]$, strettamente crescente in $[C,D]$ e costante in $[D,E]$.
+	\begin{definizione}
+		Considerando una funzione $f$, sia $I\subseteq D_f$.
+		\begin{enumerate}
+			\item $f$ si dice strettamente crescente in $I$ se:
+			\begin{equation}
+				x_1<x_2\implies f(x_1)<f(x_2)\quad \forall x_1,x_2\in I
+			\end{equation}
+			\item $f$ si dice strettamente decrescente in $I$ se:
+			\begin{equation}
+				x_1<x_2\implies f(x_1)>f(x_2)\quad \forall x_1,x_2\in I
+			\end{equation}
+			\item $f$ si dice costante in $I$ se:
+			\begin{equation}
+				f(x_1)=f(x_2)\quad \forall x_1,x_2\in I
+			\end{equation}
+		\end{enumerate}
+	\end{definizione}
+	\begin{definizione}
+		Considerando una funzione $f$, sia $I\subseteq D_f$.
+		\begin{enumerate}
+			\item $f$ si dice crescente in senso lato in $I$ se:
+			\begin{equation}
+				x_1<x_2\implies f(x_1)\leq f(x_2)\quad \forall x_1,x_2\in I
+			\end{equation}
+			\item $f$ si dice decrescente in senso lato in $I$ se:
+			\begin{equation}
+				x_1<x_2\implies f(x_1)\geq f(x_2)\quad \forall x_1,x_2\in I
+			\end{equation}
+		\end{enumerate}
+	\end{definizione}
+	\begin{definizione}
+		Una funzione crescente o decrescente in un insieme $I$ viene detta monotòna in $I$.
+	\end{definizione}
+	\newpage
+	\subsection{Funzioni iniettive, suriettive, biiettive}
+	Le funzioni si possono classificare in base al loro comportamento rispetto al codominio.
+	\begin{definizione}
+		Una funzione $f:X\to Y$ si dice iniettiva se ogni elemento di $Y$ ha al massimo una controimmagine in $X$.
+	\end{definizione}
+	\begin{figure}[htbp]
 		\centering
-		\begin{tikzpicture}[scale=0.8, >=stealth]
-			% Assi cartesiani
-			\draw[->] (-3.2,0) -- (3.2,0) node[right] {$x$};
-			\draw[->] (0,-2.5) -- (0,3.2) node[above] {$y$};
+		
+		\begin{minipage}[t]{0.45\textwidth}
+			\centering
+			\begin{tikzpicture}[scale=0.45, >=Latex]
+				
+				\draw[thick, ->] (-6.5, 0) -- (2.2, 0) node[below left] {$x$};
+				\draw[thick, ->] (0, -2.5) -- (0, 5.5) node[below left] {$y$};
+				\node[below left] at (0, 0) {$O$};
+				
+				\draw[dashed, thick] (-6.5, -1.5) -- (1.8, -1.5);
+				\draw[dashed, thick] (-6.5, 2.0) -- (1.8, 2.0);
+				\draw[dashed, thick] (-6.5, 3.5) -- (1.8, 3.5);
+				
+				\draw[very thick, domain=-5.5:1.6, samples=100] plot (\x, {2.5 * (1.4^\x)});
+				
+				\draw[very thick, dashed, domain=-6.3:-5.5, samples=20] plot (\x, {2.5 * (1.4^\x)});
+				\draw[very thick, dashed, domain=1.6:1.95, samples=20] plot (\x, {2.5 * (1.4^\x)});
+				
+				\node at (-3.8, 1.3) {$y = f(x)$};
+			\end{tikzpicture}
+			\caption{La funzione $f(x)$ è iniettiva.}
+		\end{minipage}
+		\hfill
+		
+		\begin{minipage}[t]{0.45\textwidth}
+			\centering
+			\begin{tikzpicture}[scale=0.45, >=Latex]
+				
+				\draw[thick, ->] (-4.5, 0) -- (4.5, 0) node[below left] {$x$};
+				\draw[thick, ->] (0, -3.8) -- (0, 4.5) node[below left] {$y$};
+				\node[below left] at (0, 0) {$O$};
+				
+				\draw[dashed, thick] (-4.3, 2.0) -- (4.3, 2.0);
+				\draw[dashed, thick] (-4.3, -2.0) -- (4.3, -2.0);
+				\draw[dashed, thick] (-4.3, -3.0) -- (4.3, -3.0);
+				
+				\draw[very thick, smooth, domain=-2.1:2.1, samples=150] plot (\x, {0.8 * \x * \x});
+				
+				\draw[very thick, dashed, smooth, domain=-2.3:-2.1, samples=20] plot (\x, {0.8 * \x * \x});
+				\draw[very thick, dashed, smooth, domain=2.1:2.3, samples=20] plot (\x, {0.8 * \x * \x});
+				
+				\node at (2.8, 1.0) {$y = g(x)$};
+			\end{tikzpicture}
+			\caption{La funzione $g(x)$ non è iniettiva.}
+		\end{minipage}
+	\end{figure}
+	\begin{definizione}
+		Una funzione $f:X\to Y$ si dice suriettiva se ogni elemento di $Y$ ha almeno una controimmagine in $X$.
+	\end{definizione}
+	\begin{figure}[htbp]
+		\centering
+		
+		\begin{minipage}[t]{0.45\textwidth}
+			\centering
+			\begin{tikzpicture}[scale=0.45, >=Latex]
+				
+				\draw[thick, ->] (-4.5, 0) -- (4.5, 0) node[below left] {$x$};
+				\draw[thick, ->] (0, -4.5) -- (0, 4.5) node[below left] {$y$};
+				\node[above left] at (0, 0) {$O$};
+				
+				\draw[dashed, thick] (-4.3, 1.5) -- (4.3, 1.5);
+				\draw[dashed, thick] (-4.3, -0.5) -- (4.3, -0.5);
+				\draw[dashed, thick] (-4.3, -3.5) -- (4.3, -3.5);
+				
+				\draw[very thick, smooth, domain=-1.95:3.8, samples=150] plot (\x, {0.25 * \x * \x * \x - 0.75 * \x * \x});
+				
+				\draw[very thick, dashed, smooth, domain=-2.15:-1.95, samples=20] plot (\x, {0.25 * \x * \x * \x - 0.75 * \x * \x});
+				\draw[very thick, dashed, smooth, domain=3.8:4.0, samples=20] plot (\x, {0.25 * \x * \x * \x - 0.75 * \x * \x});
+				
+				\fill (3.47, 1.5) circle (3.5pt);
+				\fill (-0.73, -0.5) circle (3.5pt);
+				\fill (1.0, -0.5) circle (3.5pt);
+				\fill (2.73, -0.5) circle (3.5pt);
+				\fill (-1.78, -3.5) circle (3.5pt);
+				
+				\node at (-3.1, -1.8) {$y = f(x)$};
+			\end{tikzpicture}
+			\caption{La funzione $f(x)$ è suriettiva.}
+		\end{minipage}
+		\hfill
+		
+		\begin{minipage}[t]{0.45\textwidth}
+			\centering
+			\begin{tikzpicture}[scale=0.45, >=Latex]
+				
+				\draw[thick, ->] (-4.5, 0) -- (4.5, 0) node[below left] {$x$};
+				\draw[thick, ->] (0, -3.8) -- (0, 4.5) node[below left] {$y$};
+				\node[below left] at (0, 0) {$O$};
+				
+				\draw[dashed, thick] (-4.3, 2.0) -- (4.3, 2.0);
+				\draw[dashed, thick] (-4.3, -2.0) -- (4.3, -2.0);
+				\draw[dashed, thick] (-4.3, -3.0) -- (4.3, -3.0);
+				
+				\draw[very thick, smooth, domain=-2.1:2.1, samples=150] plot (\x, {0.8 * \x * \x});
+				
+				\draw[very thick, dashed, smooth, domain=-2.3:-2.1, samples=20] plot (\x, {0.8 * \x * \x});
+				\draw[very thick, dashed, smooth, domain=2.1:2.3, samples=20] plot (\x, {0.8 * \x * \x});
+				
+				\fill (-1.58, 2.0) circle (3.5pt);
+				\fill (1.58, 2.0) circle (3.5pt);
+				
+				\node at (2.8, 1.0) {$y = g(x)$};
+			\end{tikzpicture}
+			\caption{La funzione $g(x)$ non è suriettiva.}
+		\end{minipage}
+	\end{figure}
+	\begin{definizione}
+		Una funzione $f:X\to Y$ che è sia iniettiva sia suriettiva si dice biiettiva.
+	\end{definizione}
+	\begin{figure}[htbp]
+		\centering
+		
+		\begin{minipage}[t]{0.45\textwidth}
+			\centering
+			\begin{tikzpicture}[scale=0.45, >=Latex]
+				
+				\draw[thick, ->] (-4.5, 0) -- (4.5, 0) node[below left] {$x$};
+				\draw[thick, ->] (0, -4.5) -- (0, 4.5) node[below left] {$y$};
+				\node[below left] at (0, 0) {$O$};
+				
+				\draw[dashed, thick] (-4.3, 3.0) -- (4.3, 3.0);
+				\draw[dashed, thick] (-4.3, 1.8) -- (4.3, 1.8);
+				\draw[dashed, thick] (-4.3, -2.5) -- (4.3, -2.5);
+				
+				\draw[very thick, smooth, domain=-3.0:3.0, samples=150] plot (\x, {0.15 * \x * \x * \x});
+				
+				\draw[very thick, dashed, smooth, domain=-3.15:-3.0, samples=20] plot (\x, {0.15 * \x * \x * \x});
+				\draw[very thick, dashed, smooth, domain=3.0:3.15, samples=20] plot (\x, {0.15 * \x * \x * \x});
+				
+				\node at (2.5, -1.2) {$y = f(x)$};
+			\end{tikzpicture}
+			\caption{La funzione $f(x)$ è biiettiva.}
+		\end{minipage}
+		\hfill
+		
+		\begin{minipage}[t]{0.45\textwidth}
+			\centering
+			\begin{tikzpicture}[scale=0.45, >=Latex]
+				
+				\draw[thick, ->] (-4.5, 0) -- (4.5, 0) node[below left] {$x$};
+				\draw[thick, ->] (0, -4.5) -- (0, 4.5) node[below left] {$y$};
+				\node[below left] at (0, 0) {$O$};
+				
+				\draw[dashed, thick] (-4.3, 1.8) -- (4.3, 1.8);
+				\draw[dashed, thick] (-4.3, -1.8) -- (4.3, -1.8);
+				
+				\draw[very thick, smooth, domain=-2.25:2.25, samples=150] plot (\x, {0.7 * \x * \x * \x - 2.6 * \x});
+				
+				\draw[very thick, dashed, smooth, domain=-2.35:-2.25, samples=20] plot (\x, {0.7 * \x * \x * \x - 2.6 * \x});
+				\draw[very thick, dashed, smooth, domain=2.25:2.35, samples=20] plot (\x, {0.7 * \x * \x * \x - 2.6 * \x});
+				
+				\node at (2.8, -3.1) {$y = g(x)$};
+			\end{tikzpicture}
+			\caption{La funzione $g(x)$ non è biiettiva.}
+		\end{minipage}
+	\end{figure}
+	\newpage
+	Questa classificazione può essere vista anche mediante la seguente rappresentazione insiemistica.
+	\begin{figure}[htbp]
+		\centering
+		\begin{tikzpicture}[scale=0.85]
 			
-			% Rette parallele
-			\draw[thick, blue] (-2.5,-0.5) -- (2.5,2.5)
-			node[above right] {$r_1$};
-			\draw[thick, red] (-2.5,-1.5) -- (2.5,1.5)
-			node[right] {$r_2$};
+			\draw[thick] (-4.5, -2.5) rectangle (4.5, 2.5);
+			\node at (0, 2.8) {\textbf{Funzioni}};
 			
-			% Titolo
-			\node[above] at (0,3.5) {\textbf{Rette parallele}};
+			\draw[thick] (-1.2, 0) ellipse (2.4cm and 1.5cm);
+			\draw[thick] (1.2, 0) ellipse (2.4cm and 1.5cm);
 			
-			% Condizione
-			\node[below, align=center] at (0,-2.8)
-			{$r_1\parallel r_2 \iff m_1=m_2$};
-			\node[below, align=center] at (0,-3.5)
-			{$q_1\neq q_2 \quad \text{(distinte)}$};
+			\node at (-2.3, 0) {iniettive};
+			\node at (0, 0) {biiettive};
+			\node at (2.3, 0) {suriettive};
+			\node at (0, -1.9) {né iniettive né suriettive};
+		\end{tikzpicture}
+		\caption{Diagramma di Venn delle funzioni.}
+	\end{figure}
+	\newpage
+	\subsection{Funzioni composte}
+	\begin{definizione}
+		Date due funzioni $f$ e $g$, si dice funzione composta di $f$ e $g$, e si indica con il simbolo $g\circ f$, la funzione definita da:
+		\begin{equation}
+			(g\circ f)(x)=g(f(x))
+		\end{equation}
+	\end{definizione}
+	Il dominio di $g\circ f$ è costituito da tutti gli elementi appartenenti al dominio di $f$ tali che $f(x)$ appartiene al dominio di $g$.
+	
+	ESEMPIO: $f(x)=x-1\quad g(x)=\sqrt{x+3}$
+	
+	$\begin{array}{ll}
+		(g\circ f)(x)=g(f(x))=g(x-1)=\sqrt{(x-1)+3}=\sqrt{x+2} & D=[-2,+\infty[ \\
+		(f\circ g)(x)=f(g(x))=f(\sqrt{x+3})=\sqrt{x+3}-1 & D=[-3,+\infty[
+	\end{array}$
+	
+	Ciò mostra che $f\circ g\ne g\circ f$, quindi la composizione di due funzioni non è commutativa.
+	\newpage
+	\subsection{Funzione inversa}
+	
+	\noindent
+	\begin{minipage}[t]{0.32\textwidth}
+		\vspace{0pt}
+		\centering
+		\begin{tikzpicture}[scale=0.78, >=Stealth, thick]
+			
+			\draw[->] (-0.3,0) -- (4.1,0) node[right] {$x$};
+			\draw[->] (0,-0.3) -- (0,3.5) node[above] {$y$};
+			\node[below left] at (0,0) {$O$};
+			
+			\node at (2,4.5) {$f:[a,b]\longrightarrow\mathbb{R}$};
+			
+			\draw plot[smooth] coordinates {
+				(0.6,3) (1.1,2.9) (1.6,2.6)
+				(2.1,2.0) (2.6,1.2) (3.2,0.5)
+			};
+			
+			\fill (0.6,3) circle (2pt);
+			\fill (3.2,0.5) circle (2pt);
+			\fill (2.1,2.0) circle (2pt);
+			
+			\draw[dashed] (0.6,3) -- (0.6,0);
+			\draw[dashed] (0,3) -- (0.6,3);
+			\draw[dashed] (3.2,0.5) -- (3.2,0);
+			\draw[dashed] (0,0.5) -- (3.2,0.5);
+			
+			\draw[->] (2.1,0) -- (2.1,2.0);
+			\draw[->] (2.1,2.0) -- (0,2.0);
+			
+			\node[left] at (0,3) {$d$};
+			\node[left] at (0,2.0) {$y_0$};
+			\node[left] at (0,0.5) {$c$};
+			
+			\node[below] at (0.6,0) {$a$};
+			\node[below] at (2.1,0) {$x_0$};
+			\node[below] at (3.2,0) {$b$};
+			
 		\end{tikzpicture}
 	\end{minipage}
 	\hfill
-	\begin{minipage}{0.48\textwidth}
+	\begin{minipage}[t]{0.32\textwidth}
+		\vspace{0pt}
 		\centering
-		\begin{tikzpicture}[scale=0.8, >=stealth]
-			% Assi cartesiani
-			\draw[->] (-3.2,0) -- (3.2,0) node[right] {$x$};
-			\draw[->] (0,-3.2) -- (0,3.2) node[above] {$y$};
+		\begin{tikzpicture}[scale=0.78, >=Stealth, thick]
 			
-			% Rette perpendicolari
-			\draw[thick, blue] (-2.5,-2.5) -- (2.5,2.5)
-			node[above right] {$r_1$};
-			\draw[thick, red] (-2.5,2.5) -- (2.5,-2.5)
-			node[below right] {$r_2$};
-			
-			% Punto di intersezione
-			\fill (0,0) circle (2pt);
+			\draw[->] (-0.3,0) -- (4.1,0) node[right] {$x$};
+			\draw[->] (0,-0.3) -- (0,3.5) node[above] {$y$};
 			\node[below left] at (0,0) {$O$};
 			
-			% Angolo retto
-			\draw (0.25,0) -- (0.25,0.25) -- (0,0.25);
+			\node at (2,4.5) {$f^{-1}:[c,d]\longrightarrow[a,b]$};
 			
-			% Titolo
-			\node[above] at (0,3.5) {\textbf{Rette perpendicolari}};
+			\draw[decorate,decoration={brace,amplitude=4pt,mirror}]
+			(0.8,4.1) -- (3.2,4.1);
+			\node at (2,3.7) {\small è una funzione};
 			
-			% Condizione
-			\node[below, align=center] at (0,-3.5)
-			{$r_1\perp r_2 \iff m_1m_2=-1$};
-			\node[below, align=center] at (0,-4.2)
-			{$m_1=-\dfrac{1}{m_2}$};
+			\draw plot[smooth] coordinates {
+				(0.6,3) (1.1,2.9) (1.6,2.6)
+				(2.1,2.0) (2.6,1.2) (3.2,0.5)
+			};
+			
+			\fill (0.6,3) circle (2pt);
+			\fill (3.2,0.5) circle (2pt);
+			\fill (2.1,2.0) circle (2pt);
+			
+			\draw[dashed] (0.6,3) -- (0.6,0);
+			\draw[dashed] (0,3) -- (0.6,3);
+			\draw[dashed] (3.2,0.5) -- (3.2,0);
+			\draw[dashed] (0,0.5) -- (3.2,0.5);
+			
+			\draw[->] (0,2.0) -- (2.1,2.0);
+			\draw[->] (2.1,2.0) -- (2.1,0);
+			
+			\node[left] at (0,3) {$d$};
+			\node[left] at (0,2.0) {$y_0$};
+			\node[left] at (0,0.5) {$c$};
+			
+			\node[below] at (0.6,0) {$a$};
+			\node[below] at (2.1,0) {$x_0$};
+			\node[below] at (3.2,0) {$b$};
+			
 		\end{tikzpicture}
 	\end{minipage}
-	\caption{Condizioni di parallelismo e perpendicolarità tra rette.}
-\end{figure}
-\clearpage
-\subsection{Come determinare l'equazione di una retta}
-
-\begin{prop}[Retta passante per un punto e di assegnato coefficiente angolare]
-	Conoscendo un punto $P(x_0,y_0)$ appartenente a una retta e il suo coefficiente angolare $m$, è possibile determinarne l'equazione mediante la seguente formula:
-	\begin{equation}
-		y-y_0=m(x-x_0)
-	\end{equation}
-\end{prop}
-
-Questa equazione prende il nome di \textit{equazione della retta in forma punto-coefficiente angolare}.
-
-Consideriamo ora $m$ come un parametro reale variabile. Al variare di $m$, l'equazione $y-y_0=m(x-x_0)$ genera un \textbf{fascio proprio di rette} avente centro $P(x_0,y_0)$. Si ottengono, infatti, tutte le rette passanti per $P$, ad eccezione della retta verticale di equazione $x=x_0$, che non può essere rappresentata mediante tale formula, poiché non possiede un coefficiente angolare finito.
-
-\medskip
-
-\noindent\textbf{Retta passante per due punti}
-
-Per determinare l'equazione della retta passante per due punti distinti $A(x_1,y_1)$ e $B(x_2,y_2)$, si procede in due passaggi:
-\begin{enumerate}
-	\item Si calcola il coefficiente angolare della retta utilizzando le coordinate dei due punti.
-	\item Si sostituiscono il coefficiente angolare ottenuto e le coordinate di uno dei due punti nella formula punto-coefficiente angolare.
-\end{enumerate}
-
-\begin{prop}[Coefficiente angolare della retta passante per due punti]
-	Il coefficiente angolare $m$ della retta passante per due punti distinti $A(x_1,y_1)$ e $B(x_2,y_2)$, con $x_1\ne x_2$, è dato dal rapporto tra la differenza delle ordinate e la differenza delle ascisse dei due punti:
-	\begin{equation}
-		m=\frac{y_2-y_1}{x_2-x_1}
-	\end{equation}
-\end{prop}
-
-Una volta calcolato il coefficiente angolare, l'equazione della retta si ottiene sostituendo le coordinate di uno dei due punti nella formula punto-coefficiente angolare:
-\begin{equation}
-	y-y_1=\frac{y_2-y_1}{x_2-x_1}(x-x_1)
-\end{equation}
-
-\begin{osservazione}
-	Se invece $x_1=x_2$, i due punti hanno la stessa ascissa e individuano una retta verticale, la cui equazione è:
-	\begin{equation}
-		x=x_1
-	\end{equation}
-	In questo caso il coefficiente angolare non è definito.
-\end{osservazione}
-\begin{figure}[htbp]
-	\centering
-	% --- Figura 1: forma punto-coefficiente angolare e fascio proprio ---
-	\begin{minipage}[t]{0.48\linewidth}
+	\hfill
+	\begin{minipage}[t]{0.32\textwidth}
+		\vspace{0pt}
 		\centering
-		\begin{tikzpicture}[scale=0.8, >=stealth, font=\small]
-			\draw[->] (-0.6,0) -- (5.6,0) node[below] {$x$};
-			\draw[->] (0,-0.6) -- (0,5.4) node[left] {$y$};
-			\begin{scope}
-				\clip (0.1,0.1) rectangle (4.9,4.8);
-				\foreach \m in {-2,-0.7,0,2}
-				\draw[gray] plot[domain=0:5] (\x,{2.5+\m*(\x-2.5)});
-				\draw[blue, very thick] plot[domain=0:5] (\x,{2.5+0.6*(\x-2.5)});
-			\end{scope}
-			\draw[red, thick, dashed] (2.5,0) -- (2.5,5);
-			\node[red, above] at (2.5,5) {$x=x_0$ (esclusa)};
-			\draw[dotted] (0,2.5) node[left] {$y_0$} -- (2.5,2.5);
-			\node[below] at (2.5,0) {$x_0$};
-			\fill (2.5,2.5) circle (2.5pt) node[above left=1pt] {$P$};
-			\node[blue, right] at (4.9,3.95) {$m$};
+		\begin{tikzpicture}[scale=0.78, >=Stealth, thick]
+			
+			\draw[->] (-0.3,0) -- (4.1,0) node[right] {$x$};
+			\draw[->] (0,-0.3) -- (0,3.5) node[above] {$y$};
+			\node[below left] at (0,0) {$O$};
+			
+			\node at (2,4.5) {$f^{-1}:[c,d]\longrightarrow[a,b]$};
+			
+			\draw[decorate,decoration={brace,amplitude=4pt,mirror}]
+			(0.8,4.1) -- (3.2,4.1);
+			\node at (2,3.7) {\small non è una funzione};
+			
+			\draw plot[smooth] coordinates {
+				(0.6,3)
+				(0.85,2.2)
+				(1.1,1.5)
+				(1.4,1.1)
+				(1.7,1.15)
+				(1.9,1.5)
+				(2.2,1.85)
+				(2.4,1.85)
+				(2.6,1.5)
+				(2.9,0.9)
+				(3.2,0.5)
+			};
+			
+			\fill (0.6,3) circle (2pt);
+			\fill (3.2,0.5) circle (2pt);
+			
+			\draw[dashed] (0.6,3) -- (0.6,0);
+			\draw[dashed] (0,3) -- (0.6,3);
+			\draw[dashed] (3.2,0.5) -- (3.2,0);
+			\draw[dashed] (0,0.5) -- (3.2,0.5);
+			
+			\draw[->] (0,1.5) -- (1.1,1.5);
+			\draw[->] (1.1,1.5) -- (1.9,1.5);
+			\draw[->] (1.9,1.5) -- (2.6,1.5);
+			
+			\draw[->] (1.1,1.5) -- (1.1,0);
+			\draw[->] (1.9,1.5) -- (1.9,0);
+			\draw[->] (2.6,1.5) -- (2.6,0);
+			
+			\node[left] at (0,3) {$d$};
+			\node[left] at (0,1.5) {$y_0$};
+			\node[left] at (0,0.5) {$c$};
+			
+			\node[below] at (0.6,0) {$a$};
+			\node[below] at (1.1,0) {$x_0$};
+			\node[below] at (1.9,0) {$x_1$};
+			\node[below] at (2.6,0) {$x_2$};
+			\node[below] at (3.2,0) {$b$};
+			
 		\end{tikzpicture}
-		
-		\smallskip
-		$y-y_0=m(x-x_0)$\\
-		\footnotesize Fascio proprio di centro $P$
-	\end{minipage}\hfill
-	% --- Figura 2: retta per due punti ---
-	\begin{minipage}[t]{0.48\linewidth}
-		\centering
-		\begin{tikzpicture}[scale=0.8, >=stealth, font=\small]
-			\draw[->] (-0.6,0) -- (5.6,0) node[below] {$x$};
-			\draw[->] (0,-0.6) -- (0,5.4) node[left] {$y$};
-			\draw[blue, very thick] (0.3,0.8) -- (5,4.56);
-			\draw[orange!90!black, thick] (1.5,1.76) -- node[below] {$x_2-x_1$} (4,1.76)
-			-- node[right] {$y_2-y_1$} (4,3.76);
-			\draw[red, thick, dashed] (1.5,0) -- (1.5,5);
-			\node[red, above] at (1.5,5) {$x=x_1$};
-			\draw[dotted] (4,0) -- (4,1.76);
-			\node[below] at (1.5,0) {$x_1$};
-			\node[below] at (4,0) {$x_2$};
-			\fill (1.5,1.76) circle (2.5pt) node[above left] {$A$};
-			\fill (4,3.76) circle (2.5pt) node[above left] {$B$};
-			\fill[red] (1.5,4) circle (2.5pt) node[right] {$B'$};
-		\end{tikzpicture}
-		
-		\smallskip
-		$m=\dfrac{y_2-y_1}{x_2-x_1}$, \quad $x_1\neq x_2$\\
-		\footnotesize Se $B'$ ha ascissa $x_1$, la retta $AB'$ è $x=x_1$
 	\end{minipage}
-	\caption{Equazione di una retta: per un punto con coefficiente angolare $m$ (a sinistra) e per due punti (a destra).}
-	\label{fig:equazione-retta}
-\end{figure}
-
-\newpage
-\begin{thebibliography}{9}
-\bibitem{articolo1}
-L. Sasso, E. Zoli,
-\emph{Colori della Matematica, EDIZIONE VERDE, VOLUME 2},
-DEASCUOLA, Petrini, 2022.
-
-\bibitem{articolo2}
-L. Sasso, E. Zoli,
-\emph{Colori della Matematica, EDIZIONE VERDE, VOLUME 3},
-DEASCUOLA, Petrini, 2022.
-\end{thebibliography}
+	\par
+	\begin{definizione}[Funzione invertibile\footnote{Il simbolo $f^{-1}$ indica la funzione inversa di $f$, non ha il significato di $f$ elevato alla $-1$, cioè di $\dfrac{1}{f}$.}]
+		Una funzione $f$ si dice invertibile se e solo se definisce una corrispondenza biunivoca tra il suo dominio e il suo insieme immagine: in tal caso, si chiama funzione inversa di $f$, e si indica con il simbolo $f^{-1}$, la funzione che associa a ciascun elemento di $f$ la sua controimmagine.
+	\end{definizione}
+	La condizione di invertibilità equivale a richiedere che la funzione sia iniettiva, cioè che ogni retta orizzontale intersechi il grafico in uno e un solo punto.
+	
+	Si consideri $P(a,b)$ un punto appartenente al grafico della funzione $f$. Ciò significa che $f(a)=b$, vale a dire $f^{-1}(b)=a$. Dunque se $P(a,b)$ appartiene al grafico di $f$, allora $P'(b,a)$ appartiene al grafico di $f^{-1}$.
+	
+	\begin{center}
+		
+		\begin{tikzpicture}[scale=1.1, >=stealth]
+			
+			\draw[->] (-0.5,0) -- (4.5,0) node[right] {$x$};
+			\draw[->] (0,-0.5) -- (0,4.5) node[above] {$y$};
+			\node[below left] at (0,0) {$O$};
+			
+			\draw[thick, dashed] (-0.5,-0.5) -- (4.3,4.3);
+			\node[above right] at (3.2,3.2) {$y=x$};
+			
+			\coordinate (O) at (0,0);
+			\coordinate (P) at (3,1.5);
+			\coordinate (Pp) at (1.5,3);
+			
+			\coordinate (A) at (3,0);
+			\coordinate (B) at (0,3);
+			
+			\draw (O) -- (B) -- (Pp) -- cycle;
+			\draw (O) -- (A) -- (P) -- cycle;
+			
+			\draw (Pp) -- (P);
+			
+			\draw[thick] (O) -- (P);
+			\draw[thick] (O) -- (Pp);
+			
+			\draw (0,2.8) -- (0.2,2.8) -- (0.2,3);
+			\draw (2.8,0) -- (2.8,0.2) -- (3,0.2);
+			
+			\draw (2.12,2.12) -- (2.26,1.98) -- (2.40,2.12);
+			
+			\node[above left] at (Pp) {$P'(b,a)$};
+			\node[right] at (P) {$P(a,b)$};
+			
+		\end{tikzpicture}
+		
+	\end{center}
+	\begin{osservazione}
+		Il grafico della funzione $f^{-1}$, inversa della funzione $f$, è il simmetrico del grafico di $f$ rispetto alla bisettrice del primo e del terzo quadrante.
+	\end{osservazione}
+	ESEMPIO:
+	\begin{center}
+		\begin{tikzpicture}
+			\begin{axis}[
+				axis lines=middle,
+				axis line style={-Stealth},
+				axis equal,
+				xmin=-6, xmax=8,
+				ymin=-6, ymax=8,
+				grid=none,
+				major grid style={gray!25},
+				minor tick num=0,
+				xtick=\empty,
+				ytick=\empty,
+				xlabel={$x$},
+				ylabel={$y$},
+				legend style={
+					at={(0.02,0.98)},
+					anchor=north west,
+					draw=none,
+					fill=white,
+					cells={align=left}
+				},
+				clip=false,
+				every axis plot/.append style={line cap=round, line join=round}
+				]
+				
+				\addplot[
+				black,
+				dashed,
+				thick,
+				domain=-6:8,
+				samples=2
+				] {x};
+				\node[font=\small, anchor=west, inner sep=3pt] at (axis cs:8,8) {$y=x$};
+				
+				\addplot[
+				black,
+				very thick,
+				mark=*,
+				mark size=2.3pt
+				] coordinates {
+					(-5,-5)
+					(1,-2)
+					(3,1)
+					(7,3)
+				};
+				\node[font=\small, anchor=north, inner sep=2pt] at (axis cs:7,2.2) {$y=f(x)$};
+				
+				\foreach \x/\y/\pos in {
+					-5/-5/below left,
+					1/-2/below right,
+					3/ 1/below right,
+					7/ 3/above right
+				}{
+					\edef\tmp{\noexpand\node[font=\noexpand\footnotesize, inner sep=1pt] at (axis cs:\x,\y) [\pos] {$(\x,\y)$};}\tmp
+				}
+				
+				\addplot[
+				black,
+				very thick,
+				mark=*,
+				mark size=2.3pt
+				] coordinates {
+					(-5,-5)
+					(-2,1)
+					(1,3)
+					(3,7)
+				};
+				\node[font=\small, anchor=east, inner sep=2pt] at (axis cs:2,6) {$y=f^{-1}(x)$};
+				
+				\foreach \x/\y/\pos in {
+					-2/ 1/above left,
+					1/ 3/above left,
+					3/ 7/right
+				}{
+					\edef\tmp{\noexpand\node[font=\noexpand\footnotesize, inner sep=1pt] at (axis cs:\x,\y) [\pos] {$(\x,\y)$};}\tmp
+				}
+				
+				
+				
+			\end{axis}
+		\end{tikzpicture}
+		
+	\end{center}
+	Se $f$ è definita dall'equazione $y=f(x)$ allora $f^{-1}$ è definita dall'equazione: $x=f(y)$.
+	
+	ESEMPIO: $f(x)=\sqrt[3]{x}-1$
+	
+	$\begin{array}{l}
+		y=\sqrt[3]{x}-1\\
+		x=\sqrt[3]{y}-1\\
+		\sqrt[3]{y}-1=x\\
+		\sqrt[3]{y}=x+1\\
+		y=(x+1)^3\\
+		f^{-1}(x)=(x+1)^3
+	\end{array}$
+	\newpage
+	\section{Piano cartesiano, retta e trasformazioni}
+	\subsection{Piano cartesiano e distanza fra due punti}
+	Il piano cartesiano è un piano riferito a un sistema di riferimento cartesiano ortogonale, nel quale ogni punto è identificato da una coppia di numeri reali, detti coordinate. La coordinata $x$ rappresenta l’ascissa del punto, mentre la coordinata $y$ rappresenta l’ordinata. I due assi sono perpendicolari tra loro e sono caratterizzati da una direzione, un verso e un nome. L’asse delle ascisse ($x$) è una retta orizzontale orientata verso destra, mentre l’asse delle ordinate ($y$) è una retta verticale orientata verso l’alto. Il punto di intersezione dei due assi si chiama origine ed è indicato con la lettera $O$. I due assi suddividono il piano in quattro quadranti, nei quali le coordinate $x$ e $y$ possono assumere valori strettamente positivi o strettamente negativi, a seconda del quadrante.
+	\begin{figure}[htpb]
+		\begin{center}
+			
+			
+			\begin{tikzpicture}[scale=1.1, >=stealth]
+				
+				% Quadranti
+				\node[font=\Large\bfseries, blue!70] at (2,1.5) {I};
+				\node[font=\Large\bfseries, blue!70] at (-2,1.5) {II};
+				\node[font=\Large\bfseries, blue!70] at (-2,-1.5) {III};
+				\node[font=\Large\bfseries, blue!70] at (2,-1.5) {IV};
+				
+				% Assi cartesiani
+				\draw[->, thick] (-4.3,0) -- (4.5,0)
+				node[right] {$x$ (ascisse)};
+				\draw[->, thick] (0,-3.3) -- (0,3.5)
+				node[above] {$y$ (ordinate)};
+				
+				% Origine
+				\fill (0,0) circle (2pt);
+				\node[below left] at (0,0) {$O$};
+				
+				% Segni delle coordinate
+				\node at (2.8,2.4) {$x>0,\ y>0$};
+				\node at (-2.8,2.4) {$x<0,\ y>0$};
+				\node at (-2.8,-2.4) {$x<0,\ y<0$};
+				\node at (2.8,-2.4) {$x>0,\ y<0$};
+				
+				% Versi positivi
+				\node[below] at (3.2,0) {\small verso positivo};
+				\node[rotate=90] at (0.45,2.5) {\small verso positivo};
+				
+			\end{tikzpicture}
+			
+			\caption{Elementi del piano cartesiano.}
+		\end{center}
+	\end{figure}
+	\newline
+	Per calcolare la distanza tra due punti del piano cartesiano, si utilizzano formule diverse a seconda delle coordinate dei punti e della loro posizione.
+	
+	\begin{prop}[Distanza fra due punti aventi la stessa ascissa]
+		Dati due punti $A(x_A,y_A)$ e $B(x_B,y_B)$, se
+		$x_A=x_B$, il segmento $AB$ è parallelo all'asse
+		delle ordinate. La distanza tra i due punti si
+		ottiene calcolando il valore assoluto della
+		differenza delle loro ordinate. In simboli:
+		\begin{equation}
+			AB=|y_A-y_B|.
+		\end{equation}
+	\end{prop}
+	
+	
+	\begin{prop}[Distanza fra due punti aventi la stessa ordinata]
+		Dati due punti $A(x_A,y_A)$ e $B(x_B,y_B)$,
+		se $y_A=y_B$, il segmento $AB$ è parallelo
+		all'asse delle ascisse. La distanza tra i due
+		punti si calcola come il valore assoluto della
+		differenza delle loro ascisse. In simboli:
+		\begin{equation}
+			AB=|x_A-x_B|.
+		\end{equation}
+	\end{prop}
+	\newpage
+	
+	\begin{prop}[Distanza fra due punti nel piano cartesiano]
+		Dati due punti $A(x_A,y_A)$ e $B(x_B,y_B)$,
+		la distanza tra essi si determina applicando il
+		teorema di Pitagora al triangolo rettangolo avente
+		$AB$ come ipotenusa. Si ottiene quindi:
+		\begin{equation}
+			AB=\sqrt{(x_A-x_B)^2+(y_A-y_B)^2}.
+		\end{equation}
+	\end{prop}
+	
+	\begin{figure}[htpb]
+		\begin{center}
+			
+			
+			
+			
+			\begin{tikzpicture}[scale=1.1, >=stealth]
+				
+				% Coordinate dei punti
+				\coordinate (A) at (2,1.3);
+				\coordinate (B) at (5,3.8);
+				\coordinate (H) at (5,1.3);
+				
+				% Assi cartesiani
+				\draw[->, thick, gray!70] (0,-0.5) -- (0,4.8)
+				node[above] {$y$};
+				\draw[->, thick, gray!70] (-0.5,0) -- (7,0)
+				node[right] {$x$};
+				
+				% Proiezioni tratteggiate corrette
+				\draw[dashed, gray!70] (0,1.3) -- (A);
+				\draw[dashed, gray!70] (0,3.8) -- (B);
+				\draw[dashed, gray!70] (2,0) -- (A);
+				\draw[dashed, gray!70] (5,0) -- (B);
+				
+				% Triangolo rettangolo ABH
+				\draw[thick, blue!70!black] (A) -- (B);
+				\draw[thick, gray!70!black] (A) -- (H);
+				\draw[thick, gray!70!black] (H) -- (B);
+				
+				% Angolo retto in H
+				\draw (H) ++(-0.25,0) -- ++(0,0.25)
+				-- ++(0.25,0);
+				
+				% Punti
+				\fill (A) circle (1.5pt);
+				\fill (B) circle (1.5pt);
+				\fill (H) circle (1.5pt);
+				
+				% Etichette dei punti
+				\node[above left] at (A) {$A(x_A,y_A)$};
+				\node[above right] at (B) {$B(x_B,y_B)$};
+				\node[below right] at (H) {$H(x_B,y_A)$};
+				
+				% Coordinate sugli assi
+				\node[below] at (2,0) {$x_A$};
+				\node[below] at (5,0) {$x_B$};
+				
+				\node[left] at (0,1.3) {$y_A$};
+				\node[left] at (0,3.8) {$y_B$};
+				
+				% Lunghezza del cateto orizzontale
+				\node[below] at (3.5,1.3)
+				{$|x_A-x_B|$};
+				
+				% Lunghezza del cateto verticale
+				\node[right] at (5,2.55)
+				{$|y_A-y_B|$};
+				
+				% Etichetta AB senza valore assoluto
+				\node[blue!70!black] at (3.1,2.8)
+				{$AB$};
+				
+			\end{tikzpicture}
+			
+			
+			
+			\caption{Rappresentazione grafica dell'applicazione del Teorema di Pitagora.}
+		\end{center}
+	\end{figure}
+	\clearpage
+	\subsection{Punto medio di un segmento e baricentro di un triangolo}
+	
+	\begin{reg}[Punto medio di un segmento nel piano cartesiano]
+		Dati due punti $A(x_A,y_A)$ e $B(x_B,y_B)$ nel piano cartesiano, il punto medio $M(x_M,y_M)$ del segmento $AB$ ha coordinate pari alla semisomma delle coordinate dei due estremi. In particolare, l'ascissa di $M$ si ottiene calcolando la semisomma delle ascisse di $A$ e $B$ mentre l'ordinata si ottiene calcolando la semisomma delle rispettive ordinate. In simboli:
+		\begin{equation}
+			M\left(\frac{x_A+x_B}{2},\frac{y_A+y_B}{2}\right).
+		\end{equation}
+	\end{reg}
+	
+	\begin{prop}[Baricentro di un triangolo nel piano cartesiano]
+		Dato il triangolo $A\triacc{B}C$, avente vertici $A(x_A,y_A)$, $B(x_B,y_B)$ e $C(x_C,y_C)$, il suo baricentro $G(x_G,y_G)$ è il punto di intersezione delle tre mediane. Le coordinate del baricentro si ottengono calcolando la media aritmetica delle ascisse e delle ordinate dei vertici del triangolo. In simboli:
+		\begin{equation}
+			G\left(\frac{x_A+x_B+x_C}{3},\frac{y_A+y_B+y_C}{3}\right).
+		\end{equation}
+	\end{prop}
+	
+	\begin{figure}[htpb]
+		\centering
+		
+		% Disegno del punto medio
+		\begin{minipage}[t]{0.48\textwidth}
+			\centering
+			\begin{tikzpicture}[scale=0.75, >=stealth]
+				
+				% Punti
+				\coordinate (A) at (1,1);
+				\coordinate (B) at (5,3);
+				\coordinate (M) at (3,2);
+				
+				% Assi cartesiani neri
+				\draw[->, thick, black] (-0.5,0) -- (6,0)
+				node[right] {$x$};
+				\draw[->, thick, black] (0,-0.5) -- (0,4)
+				node[above] {$y$};
+				
+				% Segmento AB
+				\draw[thick, blue!70!black] (A) -- (B);
+				
+				% Punti
+				\fill (A) circle (2pt);
+				\fill (B) circle (2pt);
+				\fill (M) circle (2.5pt);
+				
+				% Etichette
+				\node[below right=3pt] at (A) {$A(x_A,y_A)$};
+				\node[above right=3pt] at (B) {$B(x_B,y_B)$};
+				\node[above left=3pt] at (M) {$M(x_M,y_M)$};
+				
+			\end{tikzpicture}
+			
+			\caption{Punto medio di un segmento.}
+		\end{minipage}
+		\hfill
+		% Disegno del baricentro
+		\begin{minipage}[t]{0.48\textwidth}
+			\centering
+			\begin{tikzpicture}[scale=0.75, >=stealth]
+				
+				% Vertici del triangolo
+				\coordinate (A) at (0.8,0.6);
+				\coordinate (B) at (5.5,1);
+				\coordinate (C) at (2.5,4.2);
+				
+				% Punti medi dei lati
+				\coordinate (D) at ($(B)!0.5!(C)$);
+				\coordinate (E) at ($(A)!0.5!(C)$);
+				\coordinate (F) at ($(A)!0.5!(B)$);
+				
+				% Baricentro
+				\coordinate (G) at (2.933,1.933);
+				
+				% Assi cartesiani neri
+				\draw[->, thick, black] (-0.5,0) -- (6.2,0)
+				node[right] {$x$};
+				\draw[->, thick, black] (0,-0.5) -- (0,4.8)
+				node[above] {$y$};
+				
+				% Triangolo
+				\draw[thick, blue!70!black] (A) -- (B) -- (C) -- cycle;
+				
+				% Mediane
+				\draw[dashed, red!70!black] (A) -- (D);
+				\draw[dashed, red!70!black] (B) -- (E);
+				\draw[dashed, red!70!black] (C) -- (F);
+				
+				% Punti
+				\fill (A) circle (2pt);
+				\fill (B) circle (2pt);
+				\fill (C) circle (2pt);
+				\fill (D) circle (2pt);
+				\fill (E) circle (2pt);
+				\fill (F) circle (2pt);
+				\fill[red!70!black] (G) circle (2.5pt);
+				
+				% Etichette dei vertici
+				\node[below left=3pt] at (A) {$A$};
+				\node[below right=3pt] at (B) {$B$};
+				\node[above=4pt] at (C) {$C$};
+				
+				% Etichette dei punti medi
+				\node[right=4pt] at (D) {$D$};
+				\node[left=4pt] at (E) {$E$};
+				\node[below=4pt] at (F) {$F$};
+				
+				% Etichetta del baricentro
+				\node[below left=4pt, red!70!black] at (G) {$G$};
+				
+			\end{tikzpicture}
+			
+			\caption{Baricentro di un triangolo.}
+		\end{minipage}
+		
+	\end{figure}
+	\clearpage
+	
+	\subsection{Funzioni lineari}
+	
+	Una funzione lineare è una funzione la cui rappresentazione grafica nel piano cartesiano è una retta. L'equazione di una retta può essere espressa in due forme principali:
+	\begin{itemize}
+		\item Forma implicita: $ax+by+c=0$, con $a$, $b$ e $c$ coefficienti reali, dove $a$ e $b$ non sono entrambi nulli;
+		\item Forma esplicita: $y=mx+q$, dove $m$ rappresenta il coefficiente angolare e $q$ l'ordinata all'origine.
+	\end{itemize}
+	
+	Per determinare i punti di intersezione della retta con gli assi cartesiani, si impone rispettivamente $y=0$ per l'intersezione con l'asse $x$ e $x=0$ per l'intersezione con l'asse $y$. Si ottengono quindi i seguenti sistemi:
+	\begin{equation}
+		\begin{aligned}
+			\text{Intersezione con l'asse } x:\quad
+			&\begin{cases}
+				y=mx+q\\
+				y=0
+			\end{cases}
+			\\[1em]
+			\text{Intersezione con l'asse } y:\quad
+			&\begin{cases}
+				y=mx+q\\
+				x=0
+			\end{cases}
+		\end{aligned}
+	\end{equation}
+	
+	Nell'equazione esplicita della retta $y=mx+q$, i parametri $m$ e $q$ descrivono le caratteristiche geometriche della retta. In particolare, $m$ è detto coefficiente angolare e determina l'inclinazione della retta rispetto all'asse $x$, oltre a indicarne l'andamento. Se $m>0$, la retta è crescente; se $m<0$, è decrescente; se $m=0$, è orizzontale. All'aumentare del valore assoluto di $m$, la retta diventa più inclinata rispetto all'asse $x$, avvicinandosi alla direzione dell'asse $y$.
+	
+	Il parametro $q$ è detto ordinata all'origine e rappresenta l'ordinata del punto in cui la retta interseca l'asse $y$. Di conseguenza, la retta passa per il punto di coordinate $(0,q)$.
+	
+	Una funzione può essere definita a tratti quando la sua espressione analitica varia in corrispondenza di determinati intervalli del dominio. Un esempio è la funzione valore assoluto, detta anche funzione modulo, che associa a ogni numero reale il suo valore assoluto. Essa è definita nel seguente modo:
+	\begin{equation}
+		f(x)=|x|=
+		\begin{cases}
+			x & \text{se } x\geq 0,\\
+			-x & \text{se } x<0.
+		\end{cases}
+	\end{equation}
+	
+	La funzione valore assoluto è costituita da due tratti lineari: una semiretta di equazione $y=x$ per $x\geq 0$ e una semiretta di equazione $y=-x$ per $x<0$. La sua rappresentazione grafica è una curva a forma di V, con vertice nell'origine.
+	
+	\begin{figure}[htbp]
+		\centering
+		\begin{minipage}{0.48\textwidth}
+			\centering
+			\begin{tikzpicture}
+				\begin{axis}[
+					axis lines=middle,
+					xlabel={$x$},
+					ylabel={$y$},
+					xmin=-2, xmax=3,
+					ymin=-3, ymax=6,
+					width=\textwidth,
+					height=6cm,
+					title={$y=2x+1$},
+					ticks=none
+					]
+					\addplot[blue, thick, domain=-1.5:2.5] {2*x+1};
+					\addplot[only marks, mark=*, blue] coordinates {(0,1)};
+					\node[above left] at (axis cs:0,1) {$q=1$};
+					\addplot[dashed, gray] coordinates {(0,1) (1,1)};
+					\addplot[dashed, gray] coordinates {(1,1) (1,3)};
+					\node[right] at (axis cs:1,2) {$m=2$};
+				\end{axis}
+			\end{tikzpicture}
+			\captionof{figure}{Grafico di una funzione lineare.}
+			\label{fig:funzione-lineare}
+		\end{minipage}
+		\hfill
+		\begin{minipage}{0.48\textwidth}
+			\centering
+			\begin{tikzpicture}
+				\begin{axis}[
+					axis lines=middle,
+					xlabel={$x$},
+					ylabel={$y$},
+					xmin=-3, xmax=3,
+					ymin=-1, ymax=4,
+					width=\textwidth,
+					height=6cm,
+					title={$f(x)=|x|$},
+					ticks=none
+					]
+					\addplot[red, thick, domain=-3:3] {abs(x)};
+					\addplot[only marks, mark=*, red] coordinates {(0,0)};
+					\node[below right] at (axis cs:0,0) {$O$};
+				\end{axis}
+			\end{tikzpicture}
+			\captionof{figure}{Grafico della funzione valore assoluto.}
+			\label{fig:valore-assoluto}
+		\end{minipage}
+	\end{figure}
+	
+	\clearpage
+	\subsection{Equazione generale della retta nel piano cartesiano}
+	Una retta parallela all'asse delle ordinate è descritta da un'equazione della forma
+	\begin{equation}
+		x=c, \qquad c\in\mathbb{R}.
+	\end{equation}
+	
+	Analogamente, una retta parallela all'asse delle ascisse è descritta da un'equazione della forma
+	\begin{equation}
+		y=c, \qquad c\in\mathbb{R}.
+	\end{equation}
+	
+	In particolare, gli assi cartesiani rappresentano due casi speciali:
+	\begin{itemize}
+		\item l'asse delle ordinate, la cui equazione è $x=0$;
+		\item l'asse delle ascisse, la cui equazione è $y=0$.
+	\end{itemize} 
+	\begin{prop}[Retta passante per l'origine]
+		Una retta $r$ passante per l'origine, distinta dall'asse delle ordinate, è rappresentata da un'equazione della forma
+		\begin{equation}
+			r:\ y=mx, \qquad m\in\R.
+		\end{equation}
+	\end{prop}
+	
+	In particolare, le bisettrici dei quadranti sono rette passanti per l'origine e hanno rispettivamente equazioni:
+	\begin{equation}
+		\begin{aligned}
+			y=x &\qquad \text{(bisettrice del I e III quadrante)},\\
+			y=-x &\qquad \text{(bisettrice del II e IV quadrante)}.
+		\end{aligned}
+	\end{equation}
+	\begin{prop}[Retta non parallela all'asse delle ordinate]
+		Ogni retta $r$ non parallela all'asse delle ordinate è rappresentata da un'equazione della forma
+		\begin{equation}
+			r:\ y=mx+q, \qquad m,q\in\R.
+		\end{equation}
+	\end{prop}
+	Una retta $r$ del piano cartesiano non parallela all'asse delle ordinate può essere espressa anche in forma implicita mediante un'equazione lineare del tipo
+	\begin{equation}
+		r:\ ax+by+c=0, \qquad a,c\in\R,\ b\in\R\setminus\set{0}.
+	\end{equation}
+	\begin{figure}[htbp]
+		\centering
+		
+		% Prima immagine
+		\begin{minipage}{0.48\textwidth}
+			\centering
+			\begin{tikzpicture}[scale=0.85]
+				% Assi cartesiani
+				\draw[->] (-2.5,0) -- (2.5,0) node[right] {$x$};
+				\draw[->] (0,-2.5) -- (0,2.5) node[above] {$y$};
+				
+				% Retta x=c
+				\draw[blue, thick]
+				(1.3,-2.3) -- (1.3,2.3);
+				\node[blue] at (2.0,-0.85) {$x=c$};
+				
+				% Retta y=c
+				\draw[red, thick]
+				(-2.3,1.3) -- (2.3,1.3)
+				node[above right] {$y=c$};
+				
+				% Bisettrice y=x
+				\draw[green!50!black, thick, dashed]
+				(-2.2,-2.2) -- (2.2,2.2)
+				node[above right] {$y=x$};
+				
+				% Bisettrice y=-x
+				\draw[orange, thick, dashed]
+				(-2.2,2.2) -- (2.2,-2.2)
+				node[below right] {$y=-x$};
+				
+				% Origine
+				\node at (0.35,-0.55) {$O$};
+				
+			\end{tikzpicture}
+			\caption{Rette parallele agli assi e bisettrici.}
+			\label{fig:rette_particolari}
+		\end{minipage}
+		\hfill
+		% Seconda immagine
+		\begin{minipage}{0.48\textwidth}
+			\centering
+			\begin{tikzpicture}[scale=0.85]
+				% Assi cartesiani
+				\draw[->] (-2.5,0) -- (2.5,0) node[right] {$x$};
+				\draw[->] (0,-2.5) -- (0,2.5) node[above] {$y$};
+				
+				% Retta passante per l'origine
+				\draw[blue, thick]
+				(-2.2,-1.1) -- (2.2,1.1)
+				node[above right] {$y=mx$};
+				
+				% Retta in forma esplicita
+				\draw[red, thick]
+				(-2.2,-0.3) -- (2.2,1.9)
+				node[above right] {$y=mx+q$};
+				
+				% Forma implicita
+				\node[align=center] at (-1.5,-1.8)
+				{$ax+by+c=0$};
+				
+				% Origine
+				\node[below left=5pt] at (0,0) {$O$};
+			\end{tikzpicture}
+			\caption{Retta in forma esplicita e implicita.}
+			\label{fig:retta_generale}
+		\end{minipage}
+		
+	\end{figure}
+	\clearpage
+	\subsection{Rette parallele e perpendicolari}
+	\begin{teorema}[Condizione di parallelismo tra due rette]
+		Siano $r_1$ e $r_2$ due rette del piano cartesiano, di equazioni
+		\begin{equation}
+			r_1:\ y=m_1x+q_1,
+			\qquad
+			r_2:\ y=m_2x+q_2.
+		\end{equation}
+		Le due rette sono parallele se e solo se hanno lo stesso coefficiente angolare. In simboli:
+		\begin{equation}
+			r_1\parallel r_2 \iff m_1=m_2.
+		\end{equation}
+	\end{teorema}
+	
+	\begin{proof}
+		Le rette $r_1$ e $r_2$ sono parallele se e solo se non hanno punti di intersezione oppure coincidono. Ciò equivale a dire che il sistema costituito dalle loro equazioni è impossibile oppure indeterminato:
+		\begin{equation}
+			\begin{cases}
+				m_1x-y=-q_1,\\
+				m_2x-y=-q_2.
+			\end{cases}
+		\end{equation}
+		Per il criterio dei determinanti, affinché il sistema sia impossibile o indeterminato, è necessario e sufficiente che il determinante della matrice dei coefficienti sia nullo. Pertanto:
+		\begin{equation}
+			\begin{vmatrix}
+				m_1 & -1\\
+				m_2 & -1
+			\end{vmatrix}=0.
+		\end{equation}
+		Calcolando il determinante, si ottiene
+		\begin{equation}
+			-m_1+m_2=0.
+		\end{equation}
+		Da cui segue
+		\begin{equation}
+			m_1=m_2.
+		\end{equation}
+		Quindi le due rette sono parallele se e solo se hanno lo stesso coefficiente angolare.
+	\end{proof}
+	La posizione reciproca di due rette può essere determinata a partire dai coefficienti delle loro equazioni.
+	
+	Nel caso di rette espresse in forma esplicita, siano
+	\begin{equation}
+		r_1:y=m_1x+q_1,\qquad
+		r_2:y=m_2x+q_2.
+	\end{equation}
+	Si distinguono i seguenti casi:
+	\begin{itemize}
+		\item \textbf{Rette incidenti:} se e solo se $m_1\neq m_2$;
+		\item \textbf{Rette parallele distinte:} se e solo se $m_1=m_2$ e $q_1\neq q_2$;
+		\item \textbf{Rette coincidenti:} se e solo se $m_1=m_2$ e $q_1=q_2$.
+	\end{itemize}
+	
+	Nel caso di rette espresse in forma implicita, siano
+	\begin{equation}
+		r_1:a_1x+b_1y+c_1=0,\qquad
+		r_2:a_2x+b_2y+c_2=0.
+	\end{equation}
+	La loro posizione reciproca può essere determinata mediante il criterio dei rapporti:
+	\begin{itemize}
+		\item \textbf{Rette incidenti:}
+		\begin{equation}
+			\frac{a_1}{a_2}\neq\frac{b_1}{b_2};
+		\end{equation}
+		\item \textbf{Rette parallele distinte:}
+		
+		\begin{equation}
+			\frac{a_1}{a_2}=\frac{b_1}{b_2}
+			\neq\frac{c_1}{c_2};
+		\end{equation}
+		
+		\item \textbf{Rette coincidenti:}
+		\begin{equation}
+			\frac{a_1}{a_2}=\frac{b_1}{b_2}
+			=\frac{c_1}{c_2}.
+		\end{equation}
+	\end{itemize}
+	\begin{teorema}[Condizione di perpendicolarità tra due rette]
+		Siano $r_1$ e $r_2$ due rette del piano cartesiano, di equazioni
+		\begin{equation}
+			r_1:\ y=m_1x+q_1,\qquad
+			r_2:\ y=m_2x+q_2.
+		\end{equation}
+		Le due rette sono perpendicolari se e solo se i loro coefficienti angolari sono l'uno l'antireciproco dell'altro. In simboli:
+		\begin{equation}
+			r_1\perp r_2 \iff m_1m_2=-1
+			\iff m_1=-\frac{1}{m_2}.
+		\end{equation}
+	\end{teorema}
+	
+	\begin{proof}
+		Consideriamo due rette $r_1'$ e $r_2'$ passanti per l'origine e parallele rispettivamente a $r_1$ e $r_2$. Poiché il parallelismo conserva l'ampiezza degli angoli, si ha
+		\begin{equation}
+			r_1\perp r_2 \iff r_1'\perp r_2'.
+		\end{equation}
+		
+		
+		
+		Sulle rette $r_1'$ e $r_2'$ individuiamo rispettivamente i punti $P(1,m_1)$ e $Q(1,m_2)$. Le rette $r_1'$ e $r_2'$ sono perpendicolari se e solo se il triangolo $OPQ$ è rettangolo in $O$, con $PQ$ come ipotenusa.
+		
+		Per il teorema di Pitagora, tale condizione equivale a
+		\begin{equation}
+			\overline{OP}^{\,2}+\overline{OQ}^{\,2}
+			=\overline{PQ}^{\,2}.
+		\end{equation}
+		
+		Esprimendo le lunghezze mediante la formula della distanza tra due punti, otteniamo
+		\begin{equation}
+			(1+m_1^2)+(1+m_2^2)=(m_1-m_2)^2.
+		\end{equation}
+		
+		Sviluppando i calcoli:
+		\begin{align}
+			2+m_1^2+m_2^2
+			&=m_1^2-2m_1m_2+m_2^2\\
+			2&=-2m_1m_2\\
+			m_1m_2&=-1.
+		\end{align}
+		
+		Di conseguenza,
+		\begin{equation}
+			m_1=-\frac{1}{m_2}.
+		\end{equation}
+		
+		Pertanto, due rette sono perpendicolari se e solo se i loro coefficienti angolari sono l'uno l'antireciproco dell'altro.
+	\end{proof}
+	
+	\begin{figure}[htbp]
+		\centering
+		\begin{minipage}{0.48\textwidth}
+			\centering
+			\begin{tikzpicture}[scale=0.8, >=stealth]
+				% Assi cartesiani
+				\draw[->] (-3.2,0) -- (3.2,0) node[right] {$x$};
+				\draw[->] (0,-2.5) -- (0,3.2) node[above] {$y$};
+				
+				% Rette parallele
+				\draw[thick, blue] (-2.5,-0.5) -- (2.5,2.5)
+				node[above right] {$r_1$};
+				\draw[thick, red] (-2.5,-1.5) -- (2.5,1.5)
+				node[right] {$r_2$};
+				
+				% Titolo
+				\node[above] at (0,3.5) {\textbf{Rette parallele}};
+				
+				% Condizione
+				\node[below, align=center] at (0,-2.8)
+				{$r_1\parallel r_2 \iff m_1=m_2$};
+				\node[below, align=center] at (0,-3.5)
+				{$q_1\neq q_2 \quad \text{(distinte)}$};
+			\end{tikzpicture}
+		\end{minipage}
+		\hfill
+		\begin{minipage}{0.48\textwidth}
+			\centering
+			\begin{tikzpicture}[scale=0.8, >=stealth]
+				% Assi cartesiani
+				\draw[->] (-3.2,0) -- (3.2,0) node[right] {$x$};
+				\draw[->] (0,-3.2) -- (0,3.2) node[above] {$y$};
+				
+				% Rette perpendicolari
+				\draw[thick, blue] (-2.5,-2.5) -- (2.5,2.5)
+				node[above right] {$r_1$};
+				\draw[thick, red] (-2.5,2.5) -- (2.5,-2.5)
+				node[below right] {$r_2$};
+				
+				% Punto di intersezione
+				\fill (0,0) circle (2pt);
+				\node[below left] at (0,0) {$O$};
+				
+				% Angolo retto
+				\draw (0.25,0) -- (0.25,0.25) -- (0,0.25);
+				
+				% Titolo
+				\node[above] at (0,3.5) {\textbf{Rette perpendicolari}};
+				
+				% Condizione
+				\node[below, align=center] at (0,-3.5)
+				{$r_1\perp r_2 \iff m_1m_2=-1$};
+				\node[below, align=center] at (0,-4.2)
+				{$m_1=-\dfrac{1}{m_2}$};
+			\end{tikzpicture}
+		\end{minipage}
+		\caption{Condizioni di parallelismo e perpendicolarità tra rette.}
+	\end{figure}
+	\clearpage
+	\subsection{Come determinare l'equazione di una retta}
+	
+	\begin{prop}[Retta passante per un punto e di assegnato coefficiente angolare]
+		Conoscendo un punto $P(x_0,y_0)$ appartenente a una retta e il suo coefficiente angolare $m$, è possibile determinarne l'equazione mediante la seguente formula:
+		\begin{equation}
+			y-y_0=m(x-x_0)
+		\end{equation}
+	\end{prop}
+	
+	Questa equazione prende il nome di \textit{equazione della retta in forma punto-coefficiente angolare}.
+	
+	Consideriamo ora $m$ come un parametro reale variabile. Al variare di $m$, l'equazione $y-y_0=m(x-x_0)$ genera un \textbf{fascio proprio di rette} avente centro $P(x_0,y_0)$. Si ottengono, infatti, tutte le rette passanti per $P$, ad eccezione della retta verticale di equazione $x=x_0$, che non può essere rappresentata mediante tale formula, poiché non possiede un coefficiente angolare finito.
+	
+	\medskip
+	
+	\noindent\textbf{Retta passante per due punti}
+	
+	Per determinare l'equazione della retta passante per due punti distinti $A(x_1,y_1)$ e $B(x_2,y_2)$, si procede in due passaggi:
+	\begin{enumerate}
+		\item Si calcola il coefficiente angolare della retta utilizzando le coordinate dei due punti.
+		\item Si sostituiscono il coefficiente angolare ottenuto e le coordinate di uno dei due punti nella formula punto-coefficiente angolare.
+	\end{enumerate}
+	
+	\begin{prop}[Coefficiente angolare della retta passante per due punti]
+		Il coefficiente angolare $m$ della retta passante per due punti distinti $A(x_1,y_1)$ e $B(x_2,y_2)$, con $x_1\ne x_2$, è dato dal rapporto tra la differenza delle ordinate e la differenza delle ascisse dei due punti:
+		\begin{equation}
+			m=\frac{y_2-y_1}{x_2-x_1}
+		\end{equation}
+	\end{prop}
+	
+	Una volta calcolato il coefficiente angolare, l'equazione della retta si ottiene sostituendo le coordinate di uno dei due punti nella formula punto-coefficiente angolare:
+	\begin{equation}
+		y-y_1=\frac{y_2-y_1}{x_2-x_1}(x-x_1)
+	\end{equation}
+	
+	\begin{osservazione}
+		Se invece $x_1=x_2$, i due punti hanno la stessa ascissa e individuano una retta verticale, la cui equazione è:
+		\begin{equation}
+			x=x_1
+		\end{equation}
+		In questo caso il coefficiente angolare non è definito.
+	\end{osservazione}
+	\begin{figure}[htbp]
+		\centering
+		% --- Figura 1: forma punto-coefficiente angolare e fascio proprio ---
+		\begin{minipage}[t]{0.48\linewidth}
+			\centering
+			\begin{tikzpicture}[scale=0.8, >=stealth, font=\small]
+				\draw[->] (-0.6,0) -- (5.6,0) node[below] {$x$};
+				\draw[->] (0,-0.6) -- (0,5.4) node[left] {$y$};
+				\begin{scope}
+					\clip (0.1,0.1) rectangle (4.9,4.8);
+					\foreach \m in {-2,-0.7,0,2}
+					\draw[gray] plot[domain=0:5] (\x,{2.5+\m*(\x-2.5)});
+					\draw[blue, very thick] plot[domain=0:5] (\x,{2.5+0.6*(\x-2.5)});
+				\end{scope}
+				\draw[red, thick, dashed] (2.5,0) -- (2.5,5);
+				\node[red, above] at (2.5,5) {$x=x_0$ (esclusa)};
+				\draw[dotted] (0,2.5) node[left] {$y_0$} -- (2.5,2.5);
+				\node[below] at (2.5,0) {$x_0$};
+				\fill (2.5,2.5) circle (2.5pt) node[above left=1pt] {$P$};
+				\node[blue, right] at (4.9,3.95) {$m$};
+			\end{tikzpicture}
+			
+			\smallskip
+			$y-y_0=m(x-x_0)$\\
+			\footnotesize Fascio proprio di centro $P$
+		\end{minipage}\hfill
+		% --- Figura 2: retta per due punti ---
+		\begin{minipage}[t]{0.48\linewidth}
+			\centering
+			\begin{tikzpicture}[scale=0.8, >=stealth, font=\small]
+				\draw[->] (-0.6,0) -- (5.6,0) node[below] {$x$};
+				\draw[->] (0,-0.6) -- (0,5.4) node[left] {$y$};
+				\draw[blue, very thick] (0.3,0.8) -- (5,4.56);
+				\draw[orange!90!black, thick] (1.5,1.76) -- node[below] {$x_2-x_1$} (4,1.76)
+				-- node[right] {$y_2-y_1$} (4,3.76);
+				\draw[red, thick, dashed] (1.5,0) -- (1.5,5);
+				\node[red, above] at (1.5,5) {$x=x_1$};
+				\draw[dotted] (4,0) -- (4,1.76);
+				\node[below] at (1.5,0) {$x_1$};
+				\node[below] at (4,0) {$x_2$};
+				\fill (1.5,1.76) circle (2.5pt) node[above left] {$A$};
+				\fill (4,3.76) circle (2.5pt) node[above left] {$B$};
+				\fill[red] (1.5,4) circle (2.5pt) node[right] {$B'$};
+			\end{tikzpicture}
+			
+			\smallskip
+			$m=\dfrac{y_2-y_1}{x_2-x_1}$, \quad $x_1\neq x_2$\\
+			\footnotesize Se $B'$ ha ascissa $x_1$, la retta $AB'$ è $x=x_1$
+		\end{minipage}
+		\caption{Equazione di una retta: per un punto con coefficiente angolare $m$ (a sinistra) e per due punti (a destra).}
+		\label{fig:equazione-retta}
+	\end{figure}
+	
+	\newpage
+	\begin{thebibliography}{9}
+		\bibitem{articolo1}
+		L. Sasso, E. Zoli,
+		\emph{Colori della Matematica, EDIZIONE VERDE, VOLUME 2},
+		DEASCUOLA, Petrini, 2022.
+		
+		\bibitem{articolo2}
+		L. Sasso, E. Zoli,
+		\emph{Colori della Matematica, EDIZIONE VERDE, VOLUME 3},
+		DEASCUOLA, Petrini, 2022.
+	\end{thebibliography}
 \end{document} 
